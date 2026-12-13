@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Screen: SuccessScreen - Leave Request Template - Dataverse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">Leave Request Template - Dataverse</div>
+<ul class="nav-list">
+  <li><a href="../solution-LeaveRequestTemplateDataverse.html">Solution</a></li>
+  <li><a href="index-Leave-Request-Template---Dataverse.html">Overview</a></li>
+  <li><a href="appdetails-Leave-Request-Template---Dataverse.html">App Details</a></li>
+  <li><a href="variables-Leave-Request-Template---Dataverse.html">Variables</a></li>
+  <li><a href="datasources-Leave-Request-Template---Dataverse.html">DataSources</a></li>
+  <li><a href="resources-Leave-Request-Template---Dataverse.html">Resources</a></li>
+  <li><a href="controls-Leave-Request-Template---Dataverse.html">Controls</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Power App Documentation - Leave Request Template - Dataverse</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>App Name</td><td>Leave Request Template - Dataverse</td></tr><tr><td>App Logo</td><td><img src="resources/applogoSmall.png" alt="App Logo" /></td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 7:23 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.4.0)</td></tr></tbody></table>
+<h2 id="successscreen">SuccessScreen</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/screen.png" alt="screen" /></td><td>Type: screen</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnVisible</td><td><code>UpdateContext({varTab:{name:&quot;Request Leave&quot;,Screen:Type}});Reset(DatePickerFrom);Reset(DatePickerTo)</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BackgroundImage</td><td><code>&#39;157503709&#39;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>Max(App.Height, App.MinScreenHeight)</code></td></tr><tr><td>ImagePosition</td><td><code>ImagePosition.Fill</code></td></tr><tr><td>LoadingSpinner</td><td><code>LoadingSpinner.None</code></td></tr><tr><td>LoadingSpinnerColor</td><td>RGBA(56, 96, 178, 1) <span class="color-swatch" style="background-color:#3860B2"></span></td></tr><tr><td>Orientation</td><td><code>If(Self.Width &lt; Self.Height, Layout.Vertical, Layout.Horizontal)</code></td></tr><tr><td>Size</td><td><code>1 + CountRows(App.SizeBreakpoints) - CountIf(App.SizeBreakpoints, Value &gt;= Self.Width)</code></td></tr><tr><td>Width</td><td><code>Max(App.Width, App.MinScreenWidth)</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>ScreenContainer1_5</td></tr></tbody></table>
+<h2 id="bottomcontainer1_5">BottomContainer1_5</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/horizontalAutoLayoutContainer.png" alt="horizontalAutoLayoutContainer" /></td><td>Type: horizontalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.None</code></td></tr><tr><td>Height</td><td><code>200</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Stretch</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Horizontal</code></td></tr><tr><td>LayoutGap</td><td><code>16</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Start</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>true</code></td></tr><tr><td>PaddingBottom</td><td><code>2</code></td></tr><tr><td>PaddingLeft</td><td><code>2</code></td></tr><tr><td>PaddingRight</td><td><code>2</code></td></tr><tr><td>PaddingTop</td><td><code>2</code></td></tr><tr><td>Width</td><td><code>500</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>SidebarContainer1_5</td></tr><tr><td>Child Control</td><td>MainContainer1_5</td></tr><tr><td>Parent Control</td><td>ScreenContainer1_5</td></tr></tbody></table>
+<h2 id="container15">Container15</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/manualLayoutContainer.png" alt="manualLayoutContainer" /></td><td>Type: manualLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.Regular</code></td></tr><tr><td>Height</td><td><code>85</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Start</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Horizontal</code></td></tr><tr><td>LayoutGap</td><td><code>0</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Start</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Manual</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>false</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>90</code></td></tr><tr><td>RadiusBottomRight</td><td><code>90</code></td></tr><tr><td>RadiusTopLeft</td><td><code>90</code></td></tr><tr><td>RadiusTopRight</td><td><code>90</code></td></tr><tr><td>Width</td><td><code>85</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td><code>App.Theme.Colors.Lighter10</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>iconCheck1_1</td></tr><tr><td>Parent Control</td><td>Container17_2</td></tr></tbody></table>
+<h2 id="container17_2">Container17_2</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/verticalAutoLayoutContainer.png" alt="verticalAutoLayoutContainer" /></td><td>Type: verticalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.None</code></td></tr><tr><td>Height</td><td><code>200</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Center</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Vertical</code></td></tr><tr><td>LayoutGap</td><td><code>20</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Center</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>false</code></td></tr><tr><td>PaddingLeft</td><td><code>20</code></td></tr><tr><td>PaddingRight</td><td><code>20</code></td></tr><tr><td>Width</td><td><code>500</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>6</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>Container15</td></tr><tr><td>Child Control</td><td>TextCanvas6</td></tr><tr><td>Parent Control</td><td>MainContainer1_5</td></tr></tbody></table>
+<h2 id="container20_1">Container20_1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/horizontalAutoLayoutContainer.png" alt="horizontalAutoLayoutContainer" /></td><td>Type: horizontalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.None</code></td></tr><tr><td>Height</td><td><code>80</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Start</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Horizontal</code></td></tr><tr><td>LayoutGap</td><td><code>10</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.End</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>false</code></td></tr><tr><td>PaddingLeft</td><td><code>10</code></td></tr><tr><td>PaddingRight</td><td><code>10</code></td></tr><tr><td>PaddingTop</td><td><code>10</code></td></tr><tr><td>Width</td><td><code>500</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>5</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>Icon2_1</td></tr><tr><td>Parent Control</td><td>MainContainer1_5</td></tr></tbody></table>
+<h2 id="header1_15">Header1_15</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/Header.png" alt="Header" /></td><td>Type: Header</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelectLogo</td><td><code>false</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BasePaletteColor</td><td></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Logo</td><td><code>stickeromgunicorn</code></td></tr><tr><td>Title</td><td><code>&quot;Success&quot;</code></td></tr><tr><td>TitleFontSize</td><td><code>26</code></td></tr><tr><td>UserEmail</td><td><code>User().Email</code></td></tr><tr><td>UserImage</td><td><code>User().Image</code></td></tr><tr><td>UserName</td><td><code>User().FullName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>75</code></td></tr><tr><td>Width</td><td><code>Parent.Width</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>HeaderContainer1_5</td></tr></tbody></table>
+<h2 id="headercontainer1_5">HeaderContainer1_5</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/horizontalAutoLayoutContainer.png" alt="horizontalAutoLayoutContainer" /></td><td>Type: horizontalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.Light</code></td></tr><tr><td>Height</td><td><code>75</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Start</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Horizontal</code></td></tr><tr><td>LayoutGap</td><td><code>0</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Start</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>true</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>8</code></td></tr><tr><td>RadiusBottomRight</td><td><code>8</code></td></tr><tr><td>RadiusTopLeft</td><td><code>8</code></td></tr><tr><td>RadiusTopRight</td><td><code>8</code></td></tr><tr><td>Width</td><td><code>500</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>Header1_15</td></tr><tr><td>Parent Control</td><td>ScreenContainer1_5</td></tr></tbody></table>
+<h2 id="icon2_1">Icon2_1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/icon.png" alt="icon" /></td><td>Type: icon</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>Navigate(Landing)</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>&quot;Cancel&quot;</code></td></tr><tr><td>ContentLanguage</td><td><code>&quot;&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>0</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>2</code></td></tr><tr><td>Height</td><td><code>35</code></td></tr><tr><td>Icon</td><td><code>Icon.Cancel</code></td></tr><tr><td>TabIndex</td><td><code>4</code></td></tr><tr><td>Width</td><td><code>35</code></td></tr><tr><td>X</td><td><code>1233</code></td></tr><tr><td>Y</td><td><code>122</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Color</td><td><code>App.Theme.Colors.Lighter20</code></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(166, 166, 166, 1) <span class="color-swatch" style="background-color:#A6A6A6"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(244, 244, 244, 1) <span class="color-swatch" style="background-color:#F4F4F4"></span></td></tr><tr><td>DisabledFill</td><td><code>Icon2_1.Fill</code></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Icon2_1.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>ColorFade(Icon2_1.BorderColor, 20%)</code></td></tr><tr><td>HoverColor</td><td><code>ColorFade(Icon2_1.Color, 20%)</code></td></tr><tr><td>HoverFill</td><td><code>Icon2_1.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>ColorFade(Icon2_1.BorderColor, -20%)</code></td></tr><tr><td>PressedColor</td><td><code>ColorFade(Icon2_1.Color, -20%)</code></td></tr><tr><td>PressedFill</td><td><code>Icon2_1.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Container20_1</td></tr></tbody></table>
+<h2 id="iconcheck1_1">iconCheck1_1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/icon.png" alt="icon" /></td><td>Type: icon</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>Navigate(Landing)</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>&quot;Success Icon&quot;</code></td></tr><tr><td>ContentLanguage</td><td><code>&quot;&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>80</code></td></tr><tr><td>Icon</td><td><code>Icon.Check</code></td></tr><tr><td>PaddingBottom</td><td><code>iconCheck1_1.PaddingTop</code></td></tr><tr><td>PaddingLeft</td><td><code>iconCheck1_1.PaddingTop</code></td></tr><tr><td>PaddingRight</td><td><code>iconCheck1_1.PaddingTop</code></td></tr><tr><td>PaddingTop</td><td><code>24</code></td></tr><tr><td>TabIndex</td><td><code>1</code></td></tr><tr><td>Width</td><td><code>80</code></td></tr><tr><td>X</td><td><code>Parent.Width/2 - iconCheck1_1.Width/2</code></td></tr><tr><td>Y</td><td><code>(Parent.Height/2 - iconCheck1_1.Height/2) * .7</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Color</td><td><code>App.Theme.Colors.Lighter80</code></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(166, 166, 166, 1) <span class="color-swatch" style="background-color:#A6A6A6"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(244, 244, 244, 1) <span class="color-swatch" style="background-color:#F4F4F4"></span></td></tr><tr><td>DisabledFill</td><td><code>iconCheck1_1.Fill</code></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>iconCheck1_1.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>ColorFade(iconCheck1_1.BorderColor, 20%)</code></td></tr><tr><td>HoverColor</td><td><code>ColorFade(iconCheck1_1.Color, 20%)</code></td></tr><tr><td>HoverFill</td><td><code>iconCheck1_1.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>ColorFade(iconCheck1_1.BorderColor, -20%)</code></td></tr><tr><td>PressedColor</td><td><code>ColorFade(iconCheck1_1.Color, -20%)</code></td></tr><tr><td>PressedFill</td><td>RGBA(255, 255, 255, 0.3) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Container15</td></tr></tbody></table>
+<h2 id="maincontainer1_5">MainContainer1_5</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/verticalAutoLayoutContainer.png" alt="verticalAutoLayoutContainer" /></td><td>Type: verticalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.Light</code></td></tr><tr><td>Height</td><td><code>Parent.Height</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Stretch</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Vertical</code></td></tr><tr><td>LayoutGap</td><td><code>0</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Start</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Scroll</code></td></tr><tr><td>LayoutWrap</td><td><code>false</code></td></tr><tr><td>PaddingLeft</td><td><code>20</code></td></tr><tr><td>PaddingRight</td><td><code>20</code></td></tr><tr><td>PaddingTop</td><td><code>10</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>8</code></td></tr><tr><td>RadiusBottomRight</td><td><code>8</code></td></tr><tr><td>RadiusTopLeft</td><td><code>8</code></td></tr><tr><td>RadiusTopRight</td><td><code>8</code></td></tr><tr><td>Width</td><td><code>500</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>5</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>Container20_1</td></tr><tr><td>Child Control</td><td>Container17_2</td></tr><tr><td>Parent Control</td><td>BottomContainer1_5</td></tr></tbody></table>
+<h2 id="name1_9">name1_9</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/pcfDataField.png" alt="pcfDataField" /></td><td>Type: pcfDataField</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FieldDisplayName</td><td><code>&quot;name&quot;</code></td></tr><tr><td>FieldName</td><td><code>&quot;name&quot;</code></td></tr><tr><td>FieldType</td><td><code>&quot;s&quot;</code></td></tr><tr><td>FieldVariantName</td><td><code>&quot;textualColumn&quot;</code></td></tr><tr><td>Order</td><td><code>1</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>100</code></td></tr><tr><td>Width</td><td><code>100</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>5</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>TabList1_9</td></tr></tbody></table>
+<h2 id="screencontainer1_5">ScreenContainer1_5</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/verticalAutoLayoutContainer.png" alt="verticalAutoLayoutContainer" /></td><td>Type: verticalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.None</code></td></tr><tr><td>Height</td><td><code>Parent.Height</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Stretch</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Vertical</code></td></tr><tr><td>LayoutGap</td><td><code>16</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Start</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>false</code></td></tr><tr><td>PaddingBottom</td><td><code>16</code></td></tr><tr><td>PaddingLeft</td><td><code>16</code></td></tr><tr><td>PaddingRight</td><td><code>16</code></td></tr><tr><td>PaddingTop</td><td><code>16</code></td></tr><tr><td>Width</td><td><code>Parent.Width</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>HeaderContainer1_5</td></tr><tr><td>Child Control</td><td>BottomContainer1_5</td></tr><tr><td>Parent Control</td><td>SuccessScreen</td></tr></tbody></table>
+<h2 id="sidebarcontainer1_5">SidebarContainer1_5</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/verticalAutoLayoutContainer.png" alt="verticalAutoLayoutContainer" /></td><td>Type: verticalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.Light</code></td></tr><tr><td>Height</td><td><code>If(SuccessScreen.Size = ScreenSize.Small,80,Parent.Height)</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Start</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Vertical</code></td></tr><tr><td>LayoutGap</td><td><code>0</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Start</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>false</code></td></tr><tr><td>PaddingLeft</td><td><code>20</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>8</code></td></tr><tr><td>RadiusBottomRight</td><td><code>8</code></td></tr><tr><td>RadiusTopLeft</td><td><code>8</code></td></tr><tr><td>RadiusTopRight</td><td><code>8</code></td></tr><tr><td>Width</td><td><code>500</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>TabList1_9</td></tr><tr><td>Parent Control</td><td>BottomContainer1_5</td></tr></tbody></table>
+<h2 id="tablist1_9">TabList1_9</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TabList.png" alt="PowerApps_CoreControls_TabList" /></td><td>Type: PowerApps_CoreControls_TabList</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>UpdateContext({varTab: Self.Selected});Navigate(TabList1_9.Selected.Screen)</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>&quot;Navigation Menu&quot;</code></td></tr><tr><td>Alignment</td><td><code>If(SuccessScreen.Size = ScreenSize.Small, &#39;TabList.Alignment&#39;.Horizontal ,&#39;TabList.Alignment&#39;.Vertical)</code></td></tr><tr><td>DefaultSelectedItems</td><td><code>varTab</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>FontSize</td><td><code>0</code></td></tr><tr><td>Items</td><td><code>tabListItems</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>Parent.Height - 20</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 40</code></td></tr><tr><td>X</td><td><code>18</code></td></tr><tr><td>Y</td><td><code>123</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>name1_9</td></tr><tr><td>Parent Control</td><td>SidebarContainer1_5</td></tr></tbody></table>
+<h2 id="textcanvas6">TextCanvas6</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>&#39;TextCanvas.Align&#39;.Center</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Size</td><td><code>18</code></td></tr><tr><td>Text</td><td><code>varMessage</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>32</code></td></tr><tr><td>Width</td><td><code>Parent.Width</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Container17_2</td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

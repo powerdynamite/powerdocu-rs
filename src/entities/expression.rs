@@ -84,6 +84,12 @@ impl Operand {
             _ => None,
         }
     }
+    pub fn as_expr(&self) -> Option<&Expression> {
+        match self {
+            Operand::Expr(e) => Some(e),
+            _ => None,
+        }
+    }
 }
 
 impl std::fmt::Display for Expression {

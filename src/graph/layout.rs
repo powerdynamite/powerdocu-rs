@@ -600,6 +600,26 @@ fn polygon(common: &str, pts: &[(f64, f64)]) -> String {
 }
 
 fn node_label(g: &Graph, n: usize) -> String {
+    if let (Some(h), None) = (
+        &g.nodes[n].html_label,
+        g.nodes[n].attrs.iter().find(|a| a.0 == "label"),
+    ) {
+        // Plain text of a simple HTML-like label.
+        let mut t = String::new();
+        let mut in_tag = false;
+        for ch in h.chars() {
+            match ch {
+                '<' => in_tag = true,
+                '>' => in_tag = false,
+                _ if !in_tag => t.push(ch),
+                _ => {}
+            }
+        }
+        return t
+            .replace("&amp;", "&")
+            .replace("&lt;", "<")
+            .replace("&gt;", ">");
+    }
     match g.nattr(n, "label") {
         Some("\\N") | None => g.nodes[n].name.clone(),
         Some(l) => l.to_string(),

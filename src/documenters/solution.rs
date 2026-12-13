@@ -1260,7 +1260,7 @@ fn order_file(ctx: &Context, folder: &Path) -> Result<()> {
         o.push_str("\r\n");
     }
     for a in &ctx.apps {
-        o.push_str(&get_safe_name(&format!("AppDoc {a}")));
+        o.push_str(&get_safe_name(&format!("AppDoc {}", a.name)));
         o.push_str("\r\n");
     }
     for (_, a) in &ctx.agents {

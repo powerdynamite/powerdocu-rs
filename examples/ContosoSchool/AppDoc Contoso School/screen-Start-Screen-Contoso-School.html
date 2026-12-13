@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Screen: Start Screen - Contoso School</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">Contoso School</div>
+<ul class="nav-list">
+  <li><a href="../solution-ContosoSchool.html">Solution</a></li>
+  <li><a href="index-Contoso-School.html">Overview</a></li>
+  <li><a href="appdetails-Contoso-School.html">App Details</a></li>
+  <li><a href="variables-Contoso-School.html">Variables</a></li>
+  <li><a href="datasources-Contoso-School.html">DataSources</a></li>
+  <li><a href="resources-Contoso-School.html">Resources</a></li>
+  <li><a href="controls-Contoso-School.html">Controls</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Power App Documentation - Contoso School</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>App Name</td><td>Contoso School</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 7:23 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.4.0)</td></tr></tbody></table>
+<h2 id="start-screen">Start Screen</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/screen.png" alt="screen" /></td><td>Type: screen</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>Max(App.Height, App.MinScreenHeight)</code></td></tr><tr><td>ImagePosition</td><td><code>ImagePosition.Fit</code></td></tr><tr><td>LoadingSpinner</td><td><code>LoadingSpinner.None</code></td></tr><tr><td>LoadingSpinnerColor</td><td>RGBA(56, 96, 178, 1) <span class="color-swatch" style="background-color:#3860B2"></span></td></tr><tr><td>Orientation</td><td><code>If(Self.Width &lt; Self.Height, Layout.Vertical, Layout.Horizontal)</code></td></tr><tr><td>Size</td><td><code>1 + CountRows(App.SizeBreakpoints) - CountIf(App.SizeBreakpoints, Value &gt;= Self.Width)</code></td></tr><tr><td>Width</td><td><code>Max(App.Width, App.MinScreenWidth)</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Fill</td><td><code>Color.White</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>rectHeaderBackgroundStart</td></tr><tr><td>Child Control</td><td>lblContosoSchoolStart</td></tr><tr><td>Child Control</td><td>icoContosoSchoolStart</td></tr><tr><td>Child Control</td><td>lblAlertSenderStart</td></tr><tr><td>Child Control</td><td>lblChannelsNeeded</td></tr><tr><td>Child Control</td><td>inpAlertSenderRequest</td></tr><tr><td>Child Control</td><td>lstChannelsNeeded</td></tr><tr><td>Child Control</td><td>btnStart</td></tr></tbody></table>
+<h2 id="btnstart">btnStart</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/button.png" alt="button" /></td><td>Type: button</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>Set(
+    glbChannel,
+    If(
+        CountRows(lstChannelsNeeded.SelectedItems) &gt; 1,
+        &quot;Both&quot;,
+        If(
+            First(lstChannelsNeeded.SelectedItemsText).Value = &quot;Email&quot;,
+            &quot;Email&quot;,
+            First(lstChannelsNeeded.SelectedItems).Value = &quot;SMS&quot;,
+            &quot;SMS&quot;
+        )
+    )
+);
+Set(
+    glbTemplates,
+    CreateTemplate.Run(
+        inpAlertSenderRequest.Text,
+        glbChannel
+    )
+);
+Navigate(
+    &#39;Send Screen&#39;,
+    Transition.Push
+)</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Text</td><td><code>&quot;Start&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Open Sans&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Lighter</code></td></tr><tr><td>Height</td><td><code>51</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>10</code></td></tr><tr><td>RadiusBottomRight</td><td><code>10</code></td></tr><tr><td>RadiusTopLeft</td><td><code>10</code></td></tr><tr><td>RadiusTopRight</td><td><code>10</code></td></tr><tr><td>Size</td><td><code>15</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Width</td><td><code>554</code></td></tr><tr><td>X</td><td><code>406</code></td></tr><tr><td>Y</td><td><code>686</code></td></tr><tr><td>ZIndex</td><td><code>6</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td><code>ColorFade(Self.Fill, -15%)</code></td></tr><tr><td>Color</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(166, 166, 166, 1) <span class="color-swatch" style="background-color:#A6A6A6"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(166, 166, 166, 1) <span class="color-swatch" style="background-color:#A6A6A6"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(244, 244, 244, 1) <span class="color-swatch" style="background-color:#F4F4F4"></span></td></tr><tr><td>Fill</td><td>RGBA(56, 96, 178, 1) <span class="color-swatch" style="background-color:#3860B2"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>ColorFade(Self.BorderColor, 20%)</code></td></tr><tr><td>HoverColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>HoverFill</td><td><code>ColorFade(RGBA(56, 96, 178, 1), -20%)</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.Fill</code></td></tr><tr><td>PressedColor</td><td><code>Self.Fill</code></td></tr><tr><td>PressedFill</td><td><code>Self.Color</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Start Screen</td></tr></tbody></table>
+<h2 id="icocontososchoolstart">icoContosoSchoolStart</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/icon.png" alt="icon" /></td><td>Type: icon</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>0</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>2</code></td></tr><tr><td>Height</td><td><code>64</code></td></tr><tr><td>Icon</td><td><code>Icon.Printing3D</code></td></tr><tr><td>Width</td><td><code>64</code></td></tr><tr><td>X</td><td><code>35</code></td></tr><tr><td>Y</td><td><code>34</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Color</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(166, 166, 166, 1) <span class="color-swatch" style="background-color:#A6A6A6"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(244, 244, 244, 1) <span class="color-swatch" style="background-color:#F4F4F4"></span></td></tr><tr><td>DisabledFill</td><td><code>Self.Fill</code></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>ColorFade(Self.BorderColor, 20%)</code></td></tr><tr><td>HoverColor</td><td><code>ColorFade(Self.Color, 20%)</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>ColorFade(Self.BorderColor, -20%)</code></td></tr><tr><td>PressedColor</td><td><code>ColorFade(Self.Color, -20%)</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Start Screen</td></tr></tbody></table>
+<h2 id="inpalertsenderrequest">inpAlertSenderRequest</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/text.png" alt="text" /></td><td>Type: text</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Default</td><td></td></tr><tr><td>DelayOutput</td><td><code>false</code></td></tr><tr><td>HintText</td><td><code>&quot;Enter a description of the alert you want to send&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Open Sans&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Format</td><td><code>TextFormat.Text</code></td></tr><tr><td>Height</td><td><code>387</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>Mode</td><td><code>TextMode.MultiLine</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>0</code></td></tr><tr><td>RadiusBottomRight</td><td><code>0</code></td></tr><tr><td>RadiusTopLeft</td><td><code>0</code></td></tr><tr><td>RadiusTopRight</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>13</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VirtualKeyboardMode</td><td><code>VirtualKeyboardMode.Auto</code></td></tr><tr><td>Width</td><td><code>630</code></td></tr><tr><td>X</td><td><code>99</code></td></tr><tr><td>Y</td><td><code>240</code></td></tr><tr><td>ZIndex</td><td><code>5</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Color</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(166, 166, 166, 1) <span class="color-swatch" style="background-color:#A6A6A6"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(166, 166, 166, 1) <span class="color-swatch" style="background-color:#A6A6A6"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(244, 244, 244, 1) <span class="color-swatch" style="background-color:#F4F4F4"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>HoverColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>HoverFill</td><td>RGBA(186, 202, 226, 1) <span class="color-swatch" style="background-color:#BACAE2"></span></td></tr><tr><td>PressedBorderColor</td><td><code>Self.HoverBorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Start Screen</td></tr></tbody></table>
+<h2 id="lblalertsenderstart">lblAlertSenderStart</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;Alert Sender&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>0</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>0</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Open Sans&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Height</td><td><code>47</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>5</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>20</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Width</td><td><code>186</code></td></tr><tr><td>X</td><td><code>99</code></td></tr><tr><td>Y</td><td><code>169</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Color</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(56, 56, 56, 1) <span class="color-swatch" style="background-color:#383838"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(166, 166, 166, 1) <span class="color-swatch" style="background-color:#A6A6A6"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Start Screen</td></tr></tbody></table>
+<h2 id="lblchannelsneeded">lblChannelsNeeded</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;Channels Needed:&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>0</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>0</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Open Sans&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Height</td><td><code>40</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>5</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>13</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Width</td><td><code>257</code></td></tr><tr><td>X</td><td><code>885</code></td></tr><tr><td>Y</td><td><code>200</code></td></tr><tr><td>ZIndex</td><td><code>9</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Color</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(56, 56, 56, 1) <span class="color-swatch" style="background-color:#383838"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(166, 166, 166, 1) <span class="color-swatch" style="background-color:#A6A6A6"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Start Screen</td></tr></tbody></table>
+<h2 id="lblcontososchoolstart">lblContosoSchoolStart</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;Contoso School&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>0</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>0</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Open Sans&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Height</td><td><code>84</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>5</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>30</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Width</td><td><code>378</code></td></tr><tr><td>X</td><td><code>120</code></td></tr><tr><td>Y</td><td><code>24</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Color</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(56, 56, 56, 1) <span class="color-swatch" style="background-color:#383838"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(166, 166, 166, 1) <span class="color-swatch" style="background-color:#A6A6A6"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Start Screen</td></tr></tbody></table>
+<h2 id="lstchannelsneeded">lstChannelsNeeded</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/listbox.png" alt="listbox" /></td><td>Type: listbox</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Items</td><td><code>[&quot;Email&quot;, &quot;SMS&quot;]</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisabledSelectionColor</td><td>RGBA(244, 244, 244, 1) <span class="color-swatch" style="background-color:#F4F4F4"></span></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Open Sans&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Height</td><td><code>89</code></td></tr><tr><td>PaddingBottom</td><td><code>0</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>0</code></td></tr><tr><td>PaddingTop</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>13</code></td></tr><tr><td>Width</td><td><code>328</code></td></tr><tr><td>X</td><td><code>885</code></td></tr><tr><td>Y</td><td><code>240</code></td></tr><tr><td>ZIndex</td><td><code>8</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Color</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(166, 166, 166, 1) <span class="color-swatch" style="background-color:#A6A6A6"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(186, 186, 186, 1) <span class="color-swatch" style="background-color:#BABABA"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(242, 242, 242, 1) <span class="color-swatch" style="background-color:#F2F2F2"></span></td></tr><tr><td>DisabledSelectionFill</td><td>RGBA(166, 166, 166, 1) <span class="color-swatch" style="background-color:#A6A6A6"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>ColorFade(Self.BorderColor, 15%)</code></td></tr><tr><td>HoverColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>HoverFill</td><td>RGBA(186, 202, 226, 1) <span class="color-swatch" style="background-color:#BACAE2"></span></td></tr><tr><td>PressedBorderColor</td><td><code>Self.HoverBorderColor</code></td></tr><tr><td>PressedColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>PressedFill</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>SelectionColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>SelectionFill</td><td>RGBA(56, 96, 178, 1) <span class="color-swatch" style="background-color:#3860B2"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Start Screen</td></tr></tbody></table>
+<h2 id="rectheaderbackgroundstart">rectHeaderBackgroundStart</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/rectangle.png" alt="rectangle" /></td><td>Type: rectangle</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>0</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>2</code></td></tr><tr><td>Height</td><td><code>124</code></td></tr><tr><td>Width</td><td><code>1366</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>DisabledFill</td><td><code>Self.Fill</code></td></tr><tr><td>Fill</td><td>RGBA(56, 96, 178, 1) <span class="color-swatch" style="background-color:#3860B2"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Start Screen</td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

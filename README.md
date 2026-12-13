@@ -4,7 +4,7 @@ A Rust port of **[PowerDocu](https://github.com/modery/PowerDocu)** by Rene Mode
 
 All credit for the original tool, its parsing logic and its document structure goes to PowerDocu (MIT license). This port keeps the same output layout, the same command-line options and the same config file, and runs as one small binary on Windows, macOS and Linux without the .NET runtime.
 
-> **Status: work in progress.** The port is done in stages. Stage 1 (solution documentation) and stage 2 (cloud flows) are complete, in Markdown and HTML. See [Port status](#port-status).
+> **Status: work in progress.** The port is done in stages. Stages 1 to 3 (solution documentation, cloud flows, canvas apps) are complete, in Markdown and HTML. See [Port status](#port-status).
 
 ## Why a Rust port?
 
@@ -28,6 +28,9 @@ powerdocu-rs MySolution.zip -o docs --config powerdocu.config.json
 
 # An unpacked solution folder (pac solution unpack) also works
 powerdocu-rs ./src -o docs -m -h -f
+
+# A canvas app file (.msapp) without a solution
+powerdocu-rs MyApp.msapp -o docs -m -h -f
 ```
 
 | Option | Meaning |
@@ -36,6 +39,7 @@ powerdocu-rs ./src -o docs -m -h -f
 | `-o, --outputPath` | Output folder. Default: `Solution <name>` next to the input file |
 | `-m`, `-h`, `-w` | Markdown, HTML, Word. All three or two of them: all formats. None: Word (as PowerDocu) |
 | `-f, --fullDocumentation` | Create the full documentation (without it, PowerDocu makes images only) |
+| `-c, --changesonly`, `-d, --defaultvalues`, `-e, --sampledatasources` | Canvas apps: only changed properties, show default values, document sample data sources |
 | `-j, --documentDefaultColumns` | Also document the default Dataverse columns |
 | `--showAllComponentsInGraph [true\|false]` | Show isolated components in the component graph (default true) |
 | `-l -p -a -b -v -x -r -g -k -u -y --documentDataflows` | Same as PowerDocu (document solution, flows, apps, ...) |
@@ -59,6 +63,12 @@ The same layout as PowerDocu ([OUTPUT-STRUCTURE.MD](https://github.com/modery/Po
 │   ├── index-<flow>.md / .html     overview with flow.svg and flow-detailed.svg
 │   ├── connections-, variables-, triggersactions-<flow>.md / .html
 │   └── actions/                    one page per action, and the trigger page
+├── AppDoc <app name>/              one folder per canvas app:
+│   ├── index-, appdetails-, variables-, datasources-, resources-, controls-<app>.md / .html
+│   ├── screen-<screen>-<app>.md / .html   all controls of a screen with their properties
+│   ├── datasource-<name>-<app>.md / .html one page per data source
+│   ├── ScreenNavigation.svg / .png        screen navigation diagram
+│   └── resources/                  control icons, app logo, image resources
 ├── dataverse.svg / .png            table relationship diagram
 ├── solution-components.svg / .png  solution component relationship diagram
 ├── style.css                       HTML stylesheet (the same as PowerDocu)
@@ -70,7 +80,8 @@ The [`examples`](examples) folder has the output for four public [PnP Power Plat
 - [Leave Request](examples/leave-request/solution-LeaveRequestTemplateDataverse.md): 6 tables, lookups, forms, views
 - [Prompt Manager](examples/PromptManager_1_0_0_6_managed/solution-PromptManager.md): security roles, managed solution
 - [Incident Reporting](examples/incident-reporting/solution-IncidentReporting.md): option sets, environment variables, forms, a cloud flow with a switch ([flow](examples/incident-reporting/FlowDoc%20IncidentAssignment/index-IncidentAssignment.md))
-- [Contoso School](examples/ContosoSchool/solution-ContosoSchool.md): cloud flows with variables, scopes and a switch ([flow](examples/ContosoSchool/FlowDoc%20CreateTemplate/index-CreateTemplate.md))
+- [Contoso School](examples/ContosoSchool/solution-ContosoSchool.md): cloud flows with variables, scopes and a switch ([flow](examples/ContosoSchool/FlowDoc%20CreateTemplate/index-CreateTemplate.md)), and a canvas app ([app](examples/ContosoSchool/AppDoc%20Contoso%20School/index-Contoso-School.md))
+- The Leave Request canvas app: [app](examples/leave-request/AppDoc%20Leave%20Request%20Template%20-%20Dataverse/index-Leave-Request-Template---Dataverse.md), with 8 screens, variables, collections and a screen navigation diagram
 
 ### Diagrams
 
@@ -82,7 +93,7 @@ PowerDocu uses Graphviz for its diagrams. powerdocu-rs uses the Graphviz `dot` p
 |---|---|---|
 | 1 | Solution page (Markdown + HTML): publisher, statistics, environment variables, security roles, tables with columns, forms (wireframes) and views, option sets, workflows, AI models, web resources, command bar buttons, setting definitions, formulas, dependencies; Dataverse and component graphs; PowerDocu CLI options and config file | Done |
 | 2 | Cloud flows: overview, connections, variables, trigger and action pages with inputs and expressions, run-after conditions, top-level and detailed flow diagrams; flow links in the component graph | Done |
-| 3 | Canvas apps (.msapp): screens, controls, properties, variables, data sources, resources | Planned |
+| 3 | Canvas apps (.msapp, in a solution or alone): app properties and preview flags, statistics, variables and collections with their use, data sources with table definitions, resources, controls by screen with properties, colours and default values, control icons, app logo, screen navigation diagram; canvas app links in the component graph | Done |
 | 4 | Model-driven apps, business process flows, classic workflows, desktop flows, dataflows, AI models | Planned |
 | 5 | Copilot Studio agents | Planned |
 | 6 | Word (.docx) output | Planned |
@@ -94,6 +105,8 @@ Differences from PowerDocu that are known:
 - Connector names come from the connector list that PowerDocu ships. Connector icons are used if PowerDocu's icon folder exists (`%APPDATA%\PowerDocu\ConnectorIcons`, on Linux and macOS `~/.config/PowerDocu/ConnectorIcons`). The `-i` icon download is not ported yet.
 - Text values that look like dates stay as they are in the flow definition (PowerDocu changes them to the local date format).
 - The trigger page HTML closes its tables correctly (PowerDocu writes one `</table>` too many for some inputs).
+- Canvas app formulas are read with a small Power Fx tokenizer (PowerDocu uses the Power Fx engine) to find variables, collections and screen navigation. Usual formulas give the same result.
+- Canvas app HTML pages close the first control table before the first property category (PowerDocu leaves it open). Markdown links to data source pages use the file name that is written (PowerDocu links to an unsafe name when the data source name has special characters).
 - Text in Markdown tables is escaped and padded in the same way as PowerDocu's Markdown library, but the files are not identical byte by byte.
 
 ## Build

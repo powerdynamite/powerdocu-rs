@@ -1,0 +1,1751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Screen: ReportIncident - Incedent Reporting</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">Incedent Reporting</div>
+<ul class="nav-list">
+  <li><a href="../solution-IncidentReporting.html">Solution</a></li>
+  <li><a href="index-Incedent-Reporting.html">Overview</a></li>
+  <li><a href="appdetails-Incedent-Reporting.html">App Details</a></li>
+  <li><a href="variables-Incedent-Reporting.html">Variables</a></li>
+  <li><a href="datasources-Incedent-Reporting.html">DataSources</a></li>
+  <li><a href="resources-Incedent-Reporting.html">Resources</a></li>
+  <li><a href="controls-Incedent-Reporting.html">Controls</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Power App Documentation - Incedent Reporting</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>App Name</td><td>Incedent Reporting</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 7:23 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.4.0)</td></tr></tbody></table>
+<h2 id="reportincident">ReportIncident</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/screen.png" alt="screen" /></td><td>Type: screen</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BackgroundImage</td><td><code>&#39;OIP (1)&#39;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>Max(App.Height, App.MinScreenHeight)</code></td></tr><tr><td>ImagePosition</td><td><code>ImagePosition.Fill</code></td></tr><tr><td>LoadingSpinner</td><td><code>LoadingSpinner.None</code></td></tr><tr><td>LoadingSpinnerColor</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr><tr><td>Orientation</td><td><code>If(Self.Width &lt; Self.Height, Layout.Vertical, Layout.Horizontal)</code></td></tr><tr><td>Size</td><td><code>1 + CountRows(App.SizeBreakpoints) - CountIf(App.SizeBreakpoints, Value &gt;= Self.Width)</code></td></tr><tr><td>Width</td><td><code>Max(App.Width, App.MinScreenWidth)</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>lbl_newincidentheading</td></tr><tr><td>Child Control</td><td>ico_backnewincident</td></tr><tr><td>Child Control</td><td>ico_editincident</td></tr><tr><td>Child Control</td><td>frm_incident</td></tr><tr><td>Child Control</td><td>lbl_viewimages</td></tr><tr><td>Child Control</td><td>btn_incidentimages</td></tr><tr><td>Child Control</td><td>btn_createincident</td></tr><tr><td>Child Control</td><td>btn_delincident</td></tr></tbody></table>
+<h2 id="btn_createincident">btn_createincident</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/button.png" alt="button" /></td><td>Type: button</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>SubmitForm(frm_incident);Set(varSelectedIncident,frm_incident.LastSubmit);
+ViewForm(frm_incident)</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Text</td><td><code>If(frm_incident.Mode = FormMode.New, &quot;Report Incident&quot;,&quot;Update Incident&quot;)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>66</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>0</code></td></tr><tr><td>RadiusBottomRight</td><td><code>0</code></td></tr><tr><td>RadiusTopLeft</td><td><code>0</code></td></tr><tr><td>RadiusTopRight</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>24</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>frm_incident.Mode &lt;&gt; FormMode.View</code></td></tr><tr><td>Width</td><td><code>344</code></td></tr><tr><td>X</td><td><code>148</code></td></tr><tr><td>Y</td><td><code>1042</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(246, 88, 16, 1) <span class="color-swatch" style="background-color:#F65810"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>HoverColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>HoverFill</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>PressedBorderColor</td><td>RGBA(0, 69, 120, 1) <span class="color-swatch" style="background-color:#004578"></span></td></tr><tr><td>PressedColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>PressedFill</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>ReportIncident</td></tr></tbody></table>
+<h2 id="btn_delincident">btn_delincident</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/button.png" alt="button" /></td><td>Type: button</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>Remove(Incidents,varSelectedIncident);Navigate(MyIncidents)</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Text</td><td><code>&quot;Delete Incident&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>66</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>0</code></td></tr><tr><td>RadiusBottomRight</td><td><code>0</code></td></tr><tr><td>RadiusTopLeft</td><td><code>0</code></td></tr><tr><td>RadiusTopRight</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>24</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>frm_incident.Mode &lt;&gt; FormMode.New</code></td></tr><tr><td>Width</td><td><code>344</code></td></tr><tr><td>X</td><td><code>149</code></td></tr><tr><td>Y</td><td><code>1042</code></td></tr><tr><td>ZIndex</td><td><code>9</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(246, 88, 16, 1) <span class="color-swatch" style="background-color:#F65810"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>Fill</td><td>RGBA(230, 230, 230, 1) <span class="color-swatch" style="background-color:#E6E6E6"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>HoverColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>HoverFill</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>PressedBorderColor</td><td>RGBA(0, 69, 120, 1) <span class="color-swatch" style="background-color:#004578"></span></td></tr><tr><td>PressedColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>PressedFill</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>ReportIncident</td></tr></tbody></table>
+<h2 id="btn_incidentimages">btn_incidentimages</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/button.png" alt="button" /></td><td>Type: button</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>Navigate(IncidentImages); Set(varSelectedIncident,frm_incident.LastSubmit);</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Text</td><td><code>&quot;Images&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>66</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>0</code></td></tr><tr><td>RadiusBottomRight</td><td><code>0</code></td></tr><tr><td>RadiusTopLeft</td><td><code>0</code></td></tr><tr><td>RadiusTopRight</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>24</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>frm_incident.Mode &lt;&gt; FormMode.New</code></td></tr><tr><td>Width</td><td><code>344</code></td></tr><tr><td>X</td><td><code>148</code></td></tr><tr><td>Y</td><td><code>956</code></td></tr><tr><td>ZIndex</td><td><code>7</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(246, 88, 16, 1) <span class="color-swatch" style="background-color:#F65810"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>HoverColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>HoverFill</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>PressedBorderColor</td><td>RGBA(0, 69, 120, 1) <span class="color-swatch" style="background-color:#004578"></span></td></tr><tr><td>PressedColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>PressedFill</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>ReportIncident</td></tr></tbody></table>
+<h2 id="datacardkey11">DataCardKey11</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>AutoHeight</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>48</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Location_DataCard1</td></tr></tbody></table>
+<h2 id="datacardkey12">DataCardKey12</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;Severity&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>AutoHeight</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>48</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Priority_DataCard1</td></tr></tbody></table>
+<h2 id="datacardkey13">DataCardKey13</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>AutoHeight</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>48</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Date_DataCard1</td></tr></tbody></table>
+<h2 id="datacardkey14">DataCardKey14</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>AutoHeight</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>48</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Incident Type_DataCard1</td></tr></tbody></table>
+<h2 id="datacardkey7">DataCardKey7</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>AutoHeight</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>48</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Subject_DataCard2</td></tr></tbody></table>
+<h2 id="datacardkey9">DataCardKey9</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>AutoHeight</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>48</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Description_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue11">DataCardValue11</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/text.png" alt="text" /></td><td>Type: text</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Default</td><td><code>Parent.Default</code></td></tr><tr><td>DelayOutput</td><td><code>true</code></td></tr><tr><td>MaxLength</td><td><code>Parent.MaxLength</code></td></tr><tr><td>Tooltip</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Format</td><td><code>TextFormat.Text</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>Mode</td><td><code>TextMode.SingleLine</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>5</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>0</code></td></tr><tr><td>RadiusBottomRight</td><td><code>0</code></td></tr><tr><td>RadiusTopLeft</td><td><code>0</code></td></tr><tr><td>RadiusTopRight</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VirtualKeyboardMode</td><td><code>VirtualKeyboardMode.Auto</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>DataCardKey11.Y + DataCardKey11.Height + 5</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td><code>If(IsBlank(Parent.Error), Parent.BorderColor, Color.Red)</code></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>HoverColor</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>HoverFill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>PressedBorderColor</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr><tr><td>PressedColor</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>PressedFill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Location_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue12">DataCardValue12</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/combobox.png" alt="combobox" /></td><td>Type: combobox</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DefaultSelectedItems</td><td><code>If(frm_incident.Mode = FormMode.New, [&#39;Priority (Incidents)&#39;.Normal], [Parent.Default])</code></td></tr><tr><td>DisplayFields</td><td><code>[&quot;Value&quot;]</code></td></tr><tr><td>IsSearchable</td><td><code>false</code></td></tr><tr><td>Items</td><td><code>Choices(&#39;Priority (Incidents)&#39;)</code></td></tr><tr><td>NavigateFields</td><td><code>[]</code></td></tr><tr><td>SearchFields</td><td><code>[&quot;Value&quot;]</code></td></tr><tr><td>SearchItems</td><td><code>[]</code></td></tr><tr><td>SelectMultiple</td><td><code>false</code></td></tr><tr><td>Tooltip</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>ChevronBackground</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>ChevronDisabledBackground</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>ChevronDisabledFill</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>ChevronFill</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>ChevronHoverBackground</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>ChevronHoverFill</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>MoreItemsButtonColor</td><td><code>Self.ChevronBackground</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>If(Self.DisplayMode = DisplayMode.Edit, 5, 0)</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>SelectionTagColor</td><td><code>Self.HoverColor</code></td></tr><tr><td>SelectionTagFill</td><td><code>Self.HoverFill</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Template</td><td><code>ListItemTemplate.Single</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>DataCardKey12.Y + DataCardKey12.Height + 5</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td><code>If(IsBlank(Parent.Error), Parent.BorderColor, Color.Red)</code></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>Fill</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>HoverColor</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>HoverFill</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>PressedBorderColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>PressedColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>PressedFill</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr><tr><td>SelectionColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>SelectionFill</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Priority_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue13">DataCardValue13</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/combobox.png" alt="combobox" /></td><td>Type: combobox</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DefaultSelectedItems</td><td><code>[Parent.Default]</code></td></tr><tr><td>DisplayFields</td><td><code>[&quot;Value&quot;]</code></td></tr><tr><td>IsSearchable</td><td><code>false</code></td></tr><tr><td>Items</td><td><code>Choices(&#39;Incident Type&#39;)</code></td></tr><tr><td>NavigateFields</td><td><code>[]</code></td></tr><tr><td>SearchFields</td><td><code>[&quot;Value&quot;]</code></td></tr><tr><td>SearchItems</td><td><code>[]</code></td></tr><tr><td>SelectMultiple</td><td><code>false</code></td></tr><tr><td>Tooltip</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>ChevronBackground</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>ChevronDisabledBackground</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>ChevronDisabledFill</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>ChevronFill</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>ChevronHoverBackground</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>ChevronHoverFill</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>MoreItemsButtonColor</td><td><code>Self.ChevronBackground</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>If(Self.DisplayMode = DisplayMode.Edit, 5, 0)</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>SelectionTagColor</td><td><code>Self.HoverColor</code></td></tr><tr><td>SelectionTagFill</td><td><code>Self.HoverFill</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Template</td><td><code>ListItemTemplate.Single</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>DataCardKey14.Y + DataCardKey14.Height + 5</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td><code>If(IsBlank(Parent.Error), Parent.BorderColor, Color.Red)</code></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>Fill</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>HoverColor</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>HoverFill</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>PressedBorderColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>PressedColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>PressedFill</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr><tr><td>SelectionColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>SelectionFill</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Incident Type_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue7">DataCardValue7</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/text.png" alt="text" /></td><td>Type: text</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Default</td><td><code>Parent.Default</code></td></tr><tr><td>DelayOutput</td><td><code>true</code></td></tr><tr><td>MaxLength</td><td><code>Parent.MaxLength</code></td></tr><tr><td>Tooltip</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Format</td><td><code>TextFormat.Text</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>Mode</td><td><code>TextMode.SingleLine</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>5</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>0</code></td></tr><tr><td>RadiusBottomRight</td><td><code>0</code></td></tr><tr><td>RadiusTopLeft</td><td><code>0</code></td></tr><tr><td>RadiusTopRight</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VirtualKeyboardMode</td><td><code>VirtualKeyboardMode.Auto</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>DataCardKey7.Y + DataCardKey7.Height + 5</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td><code>If(IsBlank(Parent.Error), Parent.BorderColor, Color.Red)</code></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>HoverColor</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>HoverFill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>PressedBorderColor</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr><tr><td>PressedColor</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>PressedFill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Subject_DataCard2</td></tr></tbody></table>
+<h2 id="datacardvalue9">DataCardValue9</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/text.png" alt="text" /></td><td>Type: text</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Default</td><td><code>Parent.Default</code></td></tr><tr><td>DelayOutput</td><td><code>true</code></td></tr><tr><td>Tooltip</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Format</td><td><code>TextFormat.Text</code></td></tr><tr><td>Height</td><td><code>140</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>Mode</td><td><code>TextMode.MultiLine</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>5</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>0</code></td></tr><tr><td>RadiusBottomRight</td><td><code>0</code></td></tr><tr><td>RadiusTopLeft</td><td><code>0</code></td></tr><tr><td>RadiusTopRight</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VirtualKeyboardMode</td><td><code>VirtualKeyboardMode.Auto</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>DataCardKey9.Y + DataCardKey9.Height + 5</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td><code>If(IsBlank(Parent.Error), Parent.BorderColor, Color.Red)</code></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>HoverColor</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>HoverFill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>PressedBorderColor</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr><tr><td>PressedColor</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>PressedFill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Description_DataCard1</td></tr></tbody></table>
+<h2 id="date_datacard1">Date_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;csa_date&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.Date</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@Incidents],DataSourceInfo.DisplayName,&quot;csa_date&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DateValue1.SelectedDate + Time(Value(HourValue1.Selected.Value), Value(MinuteValue1.Selected.Value), 0)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>50</code></td></tr><tr><td>Width</td><td><code>640</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>4</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible9</td></tr><tr><td>Child Control</td><td>DataCardKey13</td></tr><tr><td>Child Control</td><td>DateValue1</td></tr><tr><td>Child Control</td><td>HourValue1</td></tr><tr><td>Child Control</td><td>Separator1</td></tr><tr><td>Child Control</td><td>MinuteValue1</td></tr><tr><td>Child Control</td><td>ErrorMessage9</td></tr><tr><td>Parent Control</td><td>frm_incident</td></tr></tbody></table>
+<h2 id="datevalue1">DateValue1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/datepicker.png" alt="datepicker" /></td><td>Type: datepicker</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DateTimeZone</td><td><code>DateTimeZone.Local</code></td></tr><tr><td>DefaultDate</td><td><code>If(frm_incident.Mode = FormMode.New,Now(),  Parent.Default)</code></td></tr><tr><td>EndYear</td><td><code>Year(Today())+100</code></td></tr><tr><td>Format</td><td><code>DateTimeFormat.ShortDate</code></td></tr><tr><td>InputTextPlaceholder</td><td><code>If(IsBlank(Self.SelectedDate), Text(Date(2001,12,31), Self.Format, Self.Language))</code></td></tr><tr><td>StartOfWeek</td><td><code>StartOfWeek.Sunday</code></td></tr><tr><td>StartYear</td><td><code>1899</code></td></tr><tr><td>Tooltip</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>CalendarHeaderFill</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>CurrentDateFill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DayColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>HoverDateFill</td><td>RGBA(184, 187, 184, 1) <span class="color-swatch" style="background-color:#B8BBB8"></span></td></tr><tr><td>IconBackground</td><td><code>Self.Fill</code></td></tr><tr><td>IconFill</td><td><code>Color.Black</code></td></tr><tr><td>IsEditable</td><td><code>true</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>MonthColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>PaddingBottom</td><td><code>0</code></td></tr><tr><td>PaddingLeft</td><td><code>If(Self.DisplayMode = DisplayMode.Edit, 5, 0)</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>0</code></td></tr><tr><td>SelectedDateFill</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>WeekColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>Width</td><td><code>(Parent.Width - 60) / 2</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>DataCardKey13.Y + DataCardKey13.Height + 5</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td><code>If(IsBlank(Parent.Error), Parent.BorderColor, Color.Red)</code></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>Fill</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Date_DataCard1</td></tr></tbody></table>
+<h2 id="description_datacard1">Description_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;description&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.Description</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@Incidents],DataSourceInfo.DisplayName,&quot;description&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DataCardValue9.Text</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>50</code></td></tr><tr><td>Width</td><td><code>640</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>1</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible5</td></tr><tr><td>Child Control</td><td>DataCardKey9</td></tr><tr><td>Child Control</td><td>DataCardValue9</td></tr><tr><td>Child Control</td><td>ErrorMessage5</td></tr><tr><td>Parent Control</td><td>frm_incident</td></tr></tbody></table>
+<h2 id="errormessage10">ErrorMessage10</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Assertive</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>AutoHeight</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>10</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>0</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>0</code></td></tr><tr><td>PaddingTop</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>Parent.DisplayMode=DisplayMode.Edit</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>DataCardValue13.Y + DataCardValue13.Height</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(168, 0, 0, 1) <span class="color-swatch" style="background-color:#A80000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(168, 0, 0, 1) <span class="color-swatch" style="background-color:#A80000"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Incident Type_DataCard1</td></tr></tbody></table>
+<h2 id="errormessage4">ErrorMessage4</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Assertive</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>AutoHeight</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>10</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>0</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>0</code></td></tr><tr><td>PaddingTop</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>Parent.DisplayMode=DisplayMode.Edit</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>DataCardValue7.Y + DataCardValue7.Height</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(168, 0, 0, 1) <span class="color-swatch" style="background-color:#A80000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(168, 0, 0, 1) <span class="color-swatch" style="background-color:#A80000"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Subject_DataCard2</td></tr></tbody></table>
+<h2 id="errormessage5">ErrorMessage5</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Assertive</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>AutoHeight</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>10</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>0</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>0</code></td></tr><tr><td>PaddingTop</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>Parent.DisplayMode=DisplayMode.Edit</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>DataCardValue9.Y + DataCardValue9.Height</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(168, 0, 0, 1) <span class="color-swatch" style="background-color:#A80000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(168, 0, 0, 1) <span class="color-swatch" style="background-color:#A80000"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Description_DataCard1</td></tr></tbody></table>
+<h2 id="errormessage7">ErrorMessage7</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Assertive</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>AutoHeight</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>10</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>0</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>0</code></td></tr><tr><td>PaddingTop</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>Parent.DisplayMode=DisplayMode.Edit</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>DataCardValue11.Y + DataCardValue11.Height</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(168, 0, 0, 1) <span class="color-swatch" style="background-color:#A80000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(168, 0, 0, 1) <span class="color-swatch" style="background-color:#A80000"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Location_DataCard1</td></tr></tbody></table>
+<h2 id="errormessage8">ErrorMessage8</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Assertive</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>AutoHeight</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>10</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>0</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>0</code></td></tr><tr><td>PaddingTop</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>Parent.DisplayMode=DisplayMode.Edit</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>DataCardValue12.Y + DataCardValue12.Height</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(168, 0, 0, 1) <span class="color-swatch" style="background-color:#A80000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(168, 0, 0, 1) <span class="color-swatch" style="background-color:#A80000"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Priority_DataCard1</td></tr></tbody></table>
+<h2 id="errormessage9">ErrorMessage9</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Assertive</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Left</code></td></tr><tr><td>AutoHeight</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>10</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>0</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>0</code></td></tr><tr><td>PaddingTop</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>Parent.DisplayMode=DisplayMode.Edit</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 60</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>HourValue1.Y + HourValue1.Height</code></td></tr><tr><td>ZIndex</td><td><code>6</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(168, 0, 0, 1) <span class="color-swatch" style="background-color:#A80000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(168, 0, 0, 1) <span class="color-swatch" style="background-color:#A80000"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Date_DataCard1</td></tr></tbody></table>
+<h2 id="frm_incident">frm_incident</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/form.png" alt="form" /></td><td>Type: form</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataSource</td><td><code>Incidents</code></td></tr><tr><td>DefaultMode</td><td><code>FormMode.Edit</code></td></tr><tr><td>Item</td><td><code>varSelectedIncident</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>Height</td><td><code>811</code></td></tr><tr><td>Width</td><td><code>640</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>112</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>Subject_DataCard2</td></tr><tr><td>Child Control</td><td>Description_DataCard1</td></tr><tr><td>Child Control</td><td>Location_DataCard1</td></tr><tr><td>Child Control</td><td>Priority_DataCard1</td></tr><tr><td>Child Control</td><td>Date_DataCard1</td></tr><tr><td>Child Control</td><td>Incident Type_DataCard1</td></tr><tr><td>Parent Control</td><td>ReportIncident</td></tr></tbody></table>
+<h2 id="hourvalue1">HourValue1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/dropdown.png" alt="dropdown" /></td><td>Type: dropdown</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Default</td><td><code>Text(Hour(Parent.Default),&quot;00&quot;)</code></td></tr><tr><td>Items</td><td><code>[&quot;00&quot;,&quot;01&quot;,&quot;02&quot;,&quot;03&quot;,&quot;04&quot;,&quot;05&quot;,&quot;06&quot;,&quot;07&quot;,&quot;08&quot;,&quot;09&quot;,&quot;10&quot;,&quot;11&quot;,&quot;12&quot;,&quot;13&quot;,&quot;14&quot;,&quot;15&quot;,&quot;16&quot;,&quot;17&quot;,&quot;18&quot;,&quot;19&quot;,&quot;20&quot;,&quot;21&quot;,&quot;22&quot;,&quot;23&quot;]</code></td></tr><tr><td>Tooltip</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>ChevronBackground</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>ChevronDisabledBackground</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>ChevronDisabledFill</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>ChevronFill</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>ChevronHoverBackground</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>ChevronHoverFill</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Height</td><td><code>DateValue1.Height</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>If(Self.DisplayMode = DisplayMode.Edit, 5, 0)</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>Width</td><td><code>DateValue1.Width / 2 - 10</code></td></tr><tr><td>X</td><td><code>DateValue1.X + DateValue1.Width + 10</code></td></tr><tr><td>Y</td><td><code>DateValue1.Y</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td><code>If(IsBlank(Parent.Error), Parent.BorderColor, Color.Red)</code></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>Fill</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>HoverColor</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>HoverFill</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>PressedBorderColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>PressedColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>PressedFill</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr><tr><td>SelectionColor</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>SelectionFill</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Date_DataCard1</td></tr></tbody></table>
+<h2 id="ico_backnewincident">ico_backnewincident</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/icon.png" alt="icon" /></td><td>Type: icon</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>Back()</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>0</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Height</td><td><code>64</code></td></tr><tr><td>Icon</td><td><code>Icon.BackArrow</code></td></tr><tr><td>Width</td><td><code>64</code></td></tr><tr><td>X</td><td><code>20</code></td></tr><tr><td>Y</td><td><code>24</code></td></tr><tr><td>ZIndex</td><td><code>5</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(255, 0, 0, 1) <span class="color-swatch" style="background-color:#FF0000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(225, 223, 221, 1) <span class="color-swatch" style="background-color:#E1DFDD"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>HoverColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>HoverFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>PressedBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>PressedColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>PressedFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>ReportIncident</td></tr></tbody></table>
+<h2 id="ico_editincident">ico_editincident</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/icon.png" alt="icon" /></td><td>Type: icon</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>EditForm(frm_incident)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>0</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Height</td><td><code>52</code></td></tr><tr><td>Icon</td><td><code>Icon.Edit</code></td></tr><tr><td>Visible</td><td><code>frm_incident.Mode = FormMode.View</code></td></tr><tr><td>Width</td><td><code>64</code></td></tr><tr><td>X</td><td><code>558</code></td></tr><tr><td>Y</td><td><code>30</code></td></tr><tr><td>ZIndex</td><td><code>6</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(255, 0, 0, 1) <span class="color-swatch" style="background-color:#FF0000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(225, 223, 221, 1) <span class="color-swatch" style="background-color:#E1DFDD"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>HoverColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>HoverFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>PressedBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>PressedColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>PressedFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>ReportIncident</td></tr></tbody></table>
+<h2 id="incident-type_datacard1">Incident Type_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;csa_incidenttype&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.&#39;Incident Type&#39;</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@Incidents],DataSourceInfo.DisplayName,&quot;csa_incidenttype&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DataCardValue13.Selected.Value</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>50</code></td></tr><tr><td>Width</td><td><code>640</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>5</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible10</td></tr><tr><td>Child Control</td><td>DataCardKey14</td></tr><tr><td>Child Control</td><td>DataCardValue13</td></tr><tr><td>Child Control</td><td>ErrorMessage10</td></tr><tr><td>Parent Control</td><td>frm_incident</td></tr></tbody></table>
+<h2 id="lbl_newincidentheading">lbl_newincidentheading</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;Report Incident&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Bold</code></td></tr><tr><td>Height</td><td><code>112</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>5</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>31</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Width</td><td><code>640</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(255, 0, 0, 1) <span class="color-swatch" style="background-color:#FF0000"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>ReportIncident</td></tr></tbody></table>
+<h2 id="lbl_viewimages">lbl_viewimages</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;Please save the record to add images&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>5</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>18</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>frm_incident.Mode = FormMode.New</code></td></tr><tr><td>Width</td><td><code>560</code></td></tr><tr><td>X</td><td><code>40</code></td></tr><tr><td>Y</td><td><code>956</code></td></tr><tr><td>ZIndex</td><td><code>8</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>ReportIncident</td></tr></tbody></table>
+<h2 id="location_datacard1">Location_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;csa_location&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.Location</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@Incidents],DataSourceInfo.DisplayName,&quot;csa_location&quot;)</code></td></tr><tr><td>MaxLength</td><td><code>DataSourceInfo([@Incidents], DataSourceInfo.MaxLength, &quot;csa_location&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DataCardValue11.Text</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>50</code></td></tr><tr><td>Width</td><td><code>640</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>2</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible7</td></tr><tr><td>Child Control</td><td>DataCardKey11</td></tr><tr><td>Child Control</td><td>DataCardValue11</td></tr><tr><td>Child Control</td><td>ErrorMessage7</td></tr><tr><td>Parent Control</td><td>frm_incident</td></tr></tbody></table>
+<h2 id="minutevalue1">MinuteValue1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/dropdown.png" alt="dropdown" /></td><td>Type: dropdown</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Default</td><td><code>Text(Minute(Parent.Default),&quot;00&quot;)</code></td></tr><tr><td>Items</td><td><code>[&quot;00&quot;,&quot;01&quot;,&quot;02&quot;,&quot;03&quot;,&quot;04&quot;,&quot;05&quot;,&quot;06&quot;,&quot;07&quot;,&quot;08&quot;,&quot;09&quot;,&quot;10&quot;,&quot;11&quot;,&quot;12&quot;,&quot;13&quot;,&quot;14&quot;,&quot;15&quot;,&quot;16&quot;,&quot;17&quot;,&quot;18&quot;,&quot;19&quot;,&quot;20&quot;,&quot;21&quot;,&quot;22&quot;,&quot;23&quot;,&quot;24&quot;,&quot;25&quot;,&quot;26&quot;,&quot;27&quot;,&quot;28&quot;,&quot;29&quot;,&quot;30&quot;,&quot;31&quot;,&quot;32&quot;,&quot;33&quot;,&quot;34&quot;,&quot;35&quot;,&quot;36&quot;,&quot;37&quot;,&quot;38&quot;,&quot;39&quot;,&quot;40&quot;,&quot;41&quot;,&quot;42&quot;,&quot;43&quot;,&quot;44&quot;,&quot;45&quot;,&quot;46&quot;,&quot;47&quot;,&quot;48&quot;,&quot;49&quot;,&quot;50&quot;,&quot;51&quot;,&quot;52&quot;,&quot;53&quot;,&quot;54&quot;,&quot;55&quot;,&quot;56&quot;,&quot;57&quot;,&quot;58&quot;,&quot;59&quot;]</code></td></tr><tr><td>Tooltip</td><td><code>Parent.DisplayName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>ChevronBackground</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>ChevronDisabledBackground</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>ChevronDisabledFill</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>ChevronFill</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>ChevronHoverBackground</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>ChevronHoverFill</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Normal</code></td></tr><tr><td>Height</td><td><code>HourValue1.Height</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>If(Self.DisplayMode = DisplayMode.Edit, 5, 0)</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>Width</td><td><code>HourValue1.Width</code></td></tr><tr><td>X</td><td><code>HourValue1.X + HourValue1.Width + Separator1.Width</code></td></tr><tr><td>Y</td><td><code>HourValue1.Y</code></td></tr><tr><td>ZIndex</td><td><code>5</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td><code>If(IsBlank(Parent.Error), Parent.BorderColor, Color.Red)</code></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(242, 242, 241, 0) <span class="color-swatch" style="background-color:#F2F2F1"></span></td></tr><tr><td>Fill</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>HoverColor</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>HoverFill</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>PressedBorderColor</td><td>RGBA(16, 110, 190, 1) <span class="color-swatch" style="background-color:#106EBE"></span></td></tr><tr><td>PressedColor</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>PressedFill</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr><tr><td>SelectionColor</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>SelectionFill</td><td>RGBA(0, 120, 212, 1) <span class="color-swatch" style="background-color:#0078D4"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Date_DataCard1</td></tr></tbody></table>
+<h2 id="priority_datacard1">Priority_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;prioritycode&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.Priority</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@Incidents],DataSourceInfo.DisplayName,&quot;prioritycode&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DataCardValue12.Selected.Value</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>50</code></td></tr><tr><td>Width</td><td><code>640</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>3</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible8</td></tr><tr><td>Child Control</td><td>DataCardKey12</td></tr><tr><td>Child Control</td><td>DataCardValue12</td></tr><tr><td>Child Control</td><td>ErrorMessage8</td></tr><tr><td>Parent Control</td><td>frm_incident</td></tr></tbody></table>
+<h2 id="separator1">Separator1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;:&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Bold</code></td></tr><tr><td>Height</td><td><code>HourValue1.Height</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>0</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>0</code></td></tr><tr><td>PaddingTop</td><td><code>0</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Width</td><td><code>10</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>HourValue1.X + HourValue1.Width</code></td></tr><tr><td>Y</td><td><code>HourValue1.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Date_DataCard1</td></tr></tbody></table>
+<h2 id="starvisible10">StarVisible10</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>DataCardKey14.Height</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey14.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Incident Type_DataCard1</td></tr></tbody></table>
+<h2 id="starvisible4">StarVisible4</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>DataCardKey7.Height</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey7.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Subject_DataCard2</td></tr></tbody></table>
+<h2 id="starvisible5">StarVisible5</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>DataCardKey9.Height</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey9.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Description_DataCard1</td></tr></tbody></table>
+<h2 id="starvisible7">StarVisible7</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>DataCardKey11.Height</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey11.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Location_DataCard1</td></tr></tbody></table>
+<h2 id="starvisible8">StarVisible8</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>DataCardKey12.Height</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey12.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Priority_DataCard1</td></tr></tbody></table>
+<h2 id="starvisible9">StarVisible9</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/label.png" alt="label" /></td><td>Type: label</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Live</td><td><code>Live.Off</code></td></tr><tr><td>Role</td><td><code>TextRole.Default</code></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>Align.Center</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.None</code></td></tr><tr><td>BorderThickness</td><td><code>2</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>4</code></td></tr><tr><td>Font</td><td><code>Font.&#39;Segoe UI&#39;</code></td></tr><tr><td>FontWeight</td><td><code>FontWeight.Semibold</code></td></tr><tr><td>Height</td><td><code>DataCardKey13.Height</code></td></tr><tr><td>Italic</td><td><code>false</code></td></tr><tr><td>LineHeight</td><td><code>1.2</code></td></tr><tr><td>Overflow</td><td><code>Overflow.Hidden</code></td></tr><tr><td>PaddingBottom</td><td><code>5</code></td></tr><tr><td>PaddingLeft</td><td><code>0</code></td></tr><tr><td>PaddingRight</td><td><code>5</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>Size</td><td><code>21</code></td></tr><tr><td>Strikethrough</td><td><code>false</code></td></tr><tr><td>Underline</td><td><code>false</code></td></tr><tr><td>VerticalAlign</td><td><code>VerticalAlign.Middle</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey13.Y</code></td></tr><tr><td>ZIndex</td><td><code>7</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Color</td><td>RGBA(50, 49, 48, 1) <span class="color-swatch" style="background-color:#323130"></span></td></tr><tr><td>DisabledBorderColor</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>DisabledColor</td><td>RGBA(161, 159, 157, 1) <span class="color-swatch" style="background-color:#A19F9D"></span></td></tr><tr><td>DisabledFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverColor</td><td><code>Self.Color</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedColor</td><td><code>Self.Color</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Date_DataCard1</td></tr></tbody></table>
+<h2 id="subject_datacard2">Subject_DataCard2</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;subject&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.Subject</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@Incidents],DataSourceInfo.DisplayName,&quot;subject&quot;)</code></td></tr><tr><td>MaxLength</td><td><code>DataSourceInfo([@Incidents], DataSourceInfo.MaxLength, &quot;subject&quot;)</code></td></tr><tr><td>Required</td><td><code>true</code></td></tr><tr><td>Update</td><td><code>DataCardValue7.Text</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>114</code></td></tr><tr><td>Width</td><td><code>640</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(245, 245, 245, 1) <span class="color-swatch" style="background-color:#F5F5F5"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible4</td></tr><tr><td>Child Control</td><td>DataCardKey7</td></tr><tr><td>Child Control</td><td>DataCardValue7</td></tr><tr><td>Child Control</td><td>ErrorMessage4</td></tr><tr><td>Parent Control</td><td>frm_incident</td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

@@ -5,6 +5,7 @@
 #![allow(dead_code, clippy::enum_variant_names)]
 
 mod assets;
+mod assets_icons;
 mod common;
 mod context;
 mod doc;
@@ -204,9 +205,14 @@ fn main() -> Result<()> {
             .map(|e| e.to_string_lossy().to_lowercase())
             .unwrap_or_default();
         if item.is_file() && ext == "msapp" {
-            eprintln!(
-                "{}: .msapp files come in a later version of powerdocu-rs. Skipping.",
-                item.display()
+            let a = generator::generate_msapp(item, cli.output.as_deref(), &config, &opts)?;
+            println!(
+                "{} -> canvas app documented ({} screens)",
+                a.name,
+                a.top
+                    .iter()
+                    .filter(|&&c| a.controls[c].kind == "screen")
+                    .count()
             );
             continue;
         }

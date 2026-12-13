@@ -1,0 +1,2654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Screen: EditScreen - Leave Request Template - Dataverse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">Leave Request Template - Dataverse</div>
+<ul class="nav-list">
+  <li><a href="../solution-LeaveRequestTemplateDataverse.html">Solution</a></li>
+  <li><a href="index-Leave-Request-Template---Dataverse.html">Overview</a></li>
+  <li><a href="appdetails-Leave-Request-Template---Dataverse.html">App Details</a></li>
+  <li><a href="variables-Leave-Request-Template---Dataverse.html">Variables</a></li>
+  <li><a href="datasources-Leave-Request-Template---Dataverse.html">DataSources</a></li>
+  <li><a href="resources-Leave-Request-Template---Dataverse.html">Resources</a></li>
+  <li><a href="controls-Leave-Request-Template---Dataverse.html">Controls</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Power App Documentation - Leave Request Template - Dataverse</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>App Name</td><td>Leave Request Template - Dataverse</td></tr><tr><td>App Logo</td><td><img src="resources/applogoSmall.png" alt="App Logo" /></td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 7:23 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.4.0)</td></tr></tbody></table>
+<h2 id="editscreen">EditScreen</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/screen.png" alt="screen" /></td><td>Type: screen</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnVisible</td><td><code>If(!IsBlank(Param(&quot;ID&quot;)),
+    Set(
+        selectedItem,
+        LookUp(
+            &#39;Leave Requests&#39;,
+            ID = Param(&quot;ID&quot;)
+        )
+    ));UpdateContext({varTab:{name:&quot;Edit Leave&quot;,Screen:EditScreen}});</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BackgroundImage</td><td><code>&#39;157503709&#39;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>Max(App.Height, App.MinScreenHeight)</code></td></tr><tr><td>ImagePosition</td><td><code>ImagePosition.Fill</code></td></tr><tr><td>LoadingSpinner</td><td><code>LoadingSpinner.None</code></td></tr><tr><td>LoadingSpinnerColor</td><td>RGBA(56, 96, 178, 1) <span class="color-swatch" style="background-color:#3860B2"></span></td></tr><tr><td>Orientation</td><td><code>If(Self.Width &lt; Self.Height, Layout.Vertical, Layout.Horizontal)</code></td></tr><tr><td>Size</td><td><code>1 + CountRows(App.SizeBreakpoints) - CountIf(App.SizeBreakpoints, Value &gt;= Self.Width)</code></td></tr><tr><td>Width</td><td><code>Max(App.Width, App.MinScreenWidth)</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>ScreenContainer1_3</td></tr></tbody></table>
+<h2 id="approval-notes_datacard2">Approval Notes_DataCard2</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;ad_approvalnotes&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.&#39;Approval Notes&#39;</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@&#39;Leave Requests&#39;],DataSourceInfo.DisplayName,&quot;ad_approvalnotes&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DataCardValue7.Value</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>150</code></td></tr><tr><td>Width</td><td><code>758</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>5</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible7</td></tr><tr><td>Child Control</td><td>DataCardKey7</td></tr><tr><td>Child Control</td><td>DataCardValue7</td></tr><tr><td>Child Control</td><td>ErrorMessage7</td></tr><tr><td>Parent Control</td><td>Form1_1</td></tr></tbody></table>
+<h2 id="badgestatus1_1">BadgeStatus1_1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_BadgeCanvas.png" alt="PowerApps_CoreControls_BadgeCanvas" /></td><td>Type: PowerApps_CoreControls_BadgeCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>&quot;Review status badge&quot;</code></td></tr><tr><td>BasePaletteColor</td><td><code>Switch(ThisItem.Status, &quot;Pending&quot;, Color.DarkGoldenRod, &quot;Approved&quot;, Color.DarkGreen, &quot;Rejected&quot;, Color.Red)</code></td></tr><tr><td>Content</td><td><code>Left(ThisItem.Status, 1)</code></td></tr><tr><td>FontColor</td><td></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>47</code></td></tr><tr><td>Width</td><td><code>49</code></td></tr><tr><td>X</td><td><code>30</code></td></tr><tr><td>Y</td><td><code>((Parent.TemplateHeight - Self.Height) / 2) - 32</code></td></tr><tr><td>ZIndex</td><td><code>13</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>ReviewersGallery1_1</td></tr></tbody></table>
+<h2 id="bottomcontainer1_3">BottomContainer1_3</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/horizontalAutoLayoutContainer.png" alt="horizontalAutoLayoutContainer" /></td><td>Type: horizontalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.None</code></td></tr><tr><td>Height</td><td><code>200</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Stretch</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Horizontal</code></td></tr><tr><td>LayoutGap</td><td><code>16</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Start</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>true</code></td></tr><tr><td>PaddingBottom</td><td><code>2</code></td></tr><tr><td>PaddingLeft</td><td><code>2</code></td></tr><tr><td>PaddingRight</td><td><code>2</code></td></tr><tr><td>PaddingTop</td><td><code>2</code></td></tr><tr><td>Width</td><td><code>500</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>SidebarContainer1_3</td></tr><tr><td>Child Control</td><td>MainContainer1_3</td></tr><tr><td>Child Control</td><td>SidebarContainer2_1</td></tr><tr><td>Parent Control</td><td>ScreenContainer1_3</td></tr></tbody></table>
+<h2 id="buttoncanvas1_10">ButtonCanvas1_10</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_ButtonCanvas.png" alt="PowerApps_CoreControls_ButtonCanvas" /></td><td>Type: PowerApps_CoreControls_ButtonCanvas</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>Back()</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>&quot;Submit&quot;</code></td></tr><tr><td>Appearance</td><td><code>&#39;ButtonCanvas.Appearance&#39;.Secondary</code></td></tr><tr><td>BasePaletteColor</td><td></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>&quot;Cancel&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>32</code></td></tr><tr><td>Width</td><td><code>96</code></td></tr><tr><td>X</td><td><code>12</code></td></tr><tr><td>Y</td><td><code>19</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Container2</td></tr></tbody></table>
+<h2 id="buttoncanvas1_5">ButtonCanvas1_5</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_ButtonCanvas.png" alt="PowerApps_CoreControls_ButtonCanvas" /></td><td>Type: PowerApps_CoreControls_ButtonCanvas</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>SubmitForm(Form1_1);Navigate(SuccessScreen,ScreenTransition.Fade,{varMessage:&quot;Leave Request Updated Successfully&quot;})</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>&quot;Submit&quot;</code></td></tr><tr><td>BasePaletteColor</td><td></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>&quot;Submit&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>37</code></td></tr><tr><td>Width</td><td><code>96</code></td></tr><tr><td>X</td><td><code>957</code></td></tr><tr><td>Y</td><td><code>542</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Container2</td></tr></tbody></table>
+<h2 id="container2">Container2</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/horizontalAutoLayoutContainer.png" alt="horizontalAutoLayoutContainer" /></td><td>Type: horizontalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.None</code></td></tr><tr><td>Height</td><td><code>200</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Start</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Horizontal</code></td></tr><tr><td>LayoutGap</td><td><code>15</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.End</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>false</code></td></tr><tr><td>PaddingRight</td><td><code>15</code></td></tr><tr><td>Width</td><td><code>500</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>ButtonCanvas1_10</td></tr><tr><td>Child Control</td><td>ButtonCanvas1_5</td></tr><tr><td>Parent Control</td><td>MainContainer1_3</td></tr></tbody></table>
+<h2 id="datacardkey18">DataCardKey18</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr><tr><td>Weight</td><td><code>&#39;TextCanvas.Weight&#39;.Semibold</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>22</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Leave Type_DataCard1</td></tr></tbody></table>
+<h2 id="datacardkey19">DataCardKey19</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr><tr><td>Weight</td><td><code>&#39;TextCanvas.Weight&#39;.Semibold</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>22</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Manager_DataCard1</td></tr></tbody></table>
+<h2 id="datacardkey20">DataCardKey20</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr><tr><td>Weight</td><td><code>&#39;TextCanvas.Weight&#39;.Semibold</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>22</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Employee_DataCard1</td></tr></tbody></table>
+<h2 id="datacardkey3">DataCardKey3</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr><tr><td>Weight</td><td><code>&#39;TextCanvas.Weight&#39;.Semibold</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>22</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>From_DataCard1</td></tr></tbody></table>
+<h2 id="datacardkey4">DataCardKey4</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr><tr><td>Weight</td><td><code>&#39;TextCanvas.Weight&#39;.Semibold</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>22</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>To_DataCard1</td></tr></tbody></table>
+<h2 id="datacardkey5">DataCardKey5</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr><tr><td>Weight</td><td><code>&#39;TextCanvas.Weight&#39;.Semibold</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>22</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Hours_DataCard1</td></tr></tbody></table>
+<h2 id="datacardkey6">DataCardKey6</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr><tr><td>Weight</td><td><code>&#39;TextCanvas.Weight&#39;.Semibold</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>22</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Days_DataCard1</td></tr></tbody></table>
+<h2 id="datacardkey7">DataCardKey7</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr><tr><td>Weight</td><td><code>&#39;TextCanvas.Weight&#39;.Semibold</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>22</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Approval Notes_DataCard2</td></tr></tbody></table>
+<h2 id="datacardkey8">DataCardKey8</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr><tr><td>Weight</td><td><code>&#39;TextCanvas.Weight&#39;.Semibold</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>22</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Detail_DataCard1</td></tr></tbody></table>
+<h2 id="datacardkey9">DataCardKey9</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.DisplayName</code></td></tr><tr><td>Weight</td><td><code>&#39;TextCanvas.Weight&#39;.Semibold</code></td></tr><tr><td>Wrap</td><td><code>false</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>22</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>10</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Leave Status_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue18">DataCardValue18</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_ComboboxCanvas.png" alt="PowerApps_CoreControls_ComboboxCanvas" /></td><td>Type: PowerApps_CoreControls_ComboboxCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>If(Parent.Required, Substitute(&quot;{0}. Required.&quot;, &quot;{0}&quot;, Parent.DisplayName), Parent.DisplayName)</code></td></tr><tr><td>DefaultSelectedItems</td><td><code>[Parent.Default]</code></td></tr><tr><td>Items</td><td><code>Choices([@&#39;Leave Requests&#39;].ad_LeaveType)</code></td></tr><tr><td>ValidationState</td><td><code>If(IsBlank(Parent.Error), &quot;None&quot;, &quot;Error&quot;)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>32</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardKey18.Y + DataCardKey18.Height + 4</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>Standard Hours3</td></tr><tr><td>Child Control</td><td>Title4</td></tr><tr><td>Parent Control</td><td>Leave Type_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue19">DataCardValue19</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_ComboboxCanvas.png" alt="PowerApps_CoreControls_ComboboxCanvas" /></td><td>Type: PowerApps_CoreControls_ComboboxCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>If(Parent.Required, Substitute(&quot;{0}. Required.&quot;, &quot;{0}&quot;, Parent.DisplayName), Parent.DisplayName)</code></td></tr><tr><td>DefaultSelectedItems</td><td><code>[Parent.Default]</code></td></tr><tr><td>Items</td><td><code>Choices([@&#39;Leave Requests&#39;].ad_Manager)</code></td></tr><tr><td>ValidationState</td><td><code>If(IsBlank(Parent.Error), &quot;None&quot;, &quot;Error&quot;)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>32</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardKey19.Y + DataCardKey19.Height + 4</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>Invitation Status1</td></tr><tr><td>Child Control</td><td>Full Name1</td></tr><tr><td>Child Control</td><td>Last Name1</td></tr><tr><td>Child Control</td><td>First Name1</td></tr><tr><td>Parent Control</td><td>Manager_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue20">DataCardValue20</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_ComboboxCanvas.png" alt="PowerApps_CoreControls_ComboboxCanvas" /></td><td>Type: PowerApps_CoreControls_ComboboxCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>If(Parent.Required, Substitute(&quot;{0}. Required.&quot;, &quot;{0}&quot;, Parent.DisplayName), Parent.DisplayName)</code></td></tr><tr><td>DefaultSelectedItems</td><td><code>[Parent.Default]</code></td></tr><tr><td>Items</td><td><code>Choices([@&#39;Leave Requests&#39;].ad_Employee)</code></td></tr><tr><td>ValidationState</td><td><code>If(IsBlank(Parent.Error), &quot;None&quot;, &quot;Error&quot;)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>32</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardKey20.Y + DataCardKey20.Height + 4</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>Invitation Status2</td></tr><tr><td>Child Control</td><td>Full Name2</td></tr><tr><td>Child Control</td><td>Last Name2</td></tr><tr><td>Child Control</td><td>First Name2</td></tr><tr><td>Parent Control</td><td>Employee_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue3">DataCardValue3</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_DatePickerCanvas.png" alt="PowerApps_CoreControls_DatePickerCanvas" /></td><td>Type: PowerApps_CoreControls_DatePickerCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>If(Parent.Required, Substitute(&quot;{0}. Required.&quot;, &quot;{0}&quot;, Parent.DisplayName), Parent.DisplayName)</code></td></tr><tr><td>BasePaletteColor</td><td></td></tr><tr><td>EndDate</td><td><code>Date(Year(Today())+100, 12, 31)</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>SelectedDate</td><td><code>Parent.Default</code></td></tr><tr><td>StartDate</td><td><code>Date(1900, 1, 1)</code></td></tr><tr><td>ValidationState</td><td><code>If(IsBlank(Parent.Error), &quot;None&quot;, &quot;Error&quot;)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>32</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardKey3.Y + DataCardKey3.Height + 4</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>From_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue4">DataCardValue4</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_DatePickerCanvas.png" alt="PowerApps_CoreControls_DatePickerCanvas" /></td><td>Type: PowerApps_CoreControls_DatePickerCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>If(Parent.Required, Substitute(&quot;{0}. Required.&quot;, &quot;{0}&quot;, Parent.DisplayName), Parent.DisplayName)</code></td></tr><tr><td>BasePaletteColor</td><td></td></tr><tr><td>EndDate</td><td><code>Date(Year(Today())+100, 12, 31)</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>SelectedDate</td><td><code>Parent.Default</code></td></tr><tr><td>StartDate</td><td><code>Date(1900, 1, 1)</code></td></tr><tr><td>ValidationState</td><td><code>If(IsBlank(Parent.Error), &quot;None&quot;, &quot;Error&quot;)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>32</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardKey4.Y + DataCardKey4.Height + 4</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>To_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue5">DataCardValue5</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextInputCanvas.png" alt="PowerApps_CoreControls_TextInputCanvas" /></td><td>Type: PowerApps_CoreControls_TextInputCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>If(Parent.Required, Substitute(&quot;{0}. Required.&quot;, &quot;{0}&quot;, Parent.DisplayName), Parent.DisplayName)</code></td></tr><tr><td>BasePaletteColor</td><td></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>ValidationState</td><td><code>If(IsBlank(Parent.Error), &quot;None&quot;, &quot;Error&quot;)</code></td></tr><tr><td>Value</td><td><code>Parent.Default</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>32</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardKey5.Y + DataCardKey5.Height + 4</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Hours_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue6">DataCardValue6</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextInputCanvas.png" alt="PowerApps_CoreControls_TextInputCanvas" /></td><td>Type: PowerApps_CoreControls_TextInputCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>If(Parent.Required, Substitute(&quot;{0}. Required.&quot;, &quot;{0}&quot;, Parent.DisplayName), Parent.DisplayName)</code></td></tr><tr><td>BasePaletteColor</td><td></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>ValidationState</td><td><code>If(IsBlank(Parent.Error), &quot;None&quot;, &quot;Error&quot;)</code></td></tr><tr><td>Value</td><td><code>Parent.Default</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>32</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardKey6.Y + DataCardKey6.Height + 4</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Days_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue7">DataCardValue7</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextInputCanvas.png" alt="PowerApps_CoreControls_TextInputCanvas" /></td><td>Type: PowerApps_CoreControls_TextInputCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>Parent.DisplayName</code></td></tr><tr><td>BasePaletteColor</td><td></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Mode</td><td><code>&#39;TextInputCanvas.Mode&#39;.Multiline</code></td></tr><tr><td>Required</td><td><code>Parent.Required</code></td></tr><tr><td>ValidationState</td><td><code>If(IsBlank(Parent.Error), &quot;None&quot;, &quot;Error&quot;)</code></td></tr><tr><td>Value</td><td><code>Parent.Default</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.View</code></td></tr><tr><td>Height</td><td><code>80</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardKey7.Y + DataCardKey7.Height + 4</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Approval Notes_DataCard2</td></tr></tbody></table>
+<h2 id="datacardvalue8">DataCardValue8</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextInputCanvas.png" alt="PowerApps_CoreControls_TextInputCanvas" /></td><td>Type: PowerApps_CoreControls_TextInputCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>Parent.DisplayName</code></td></tr><tr><td>BasePaletteColor</td><td></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Mode</td><td><code>&#39;TextInputCanvas.Mode&#39;.Multiline</code></td></tr><tr><td>Required</td><td><code>Parent.Required</code></td></tr><tr><td>ValidationState</td><td><code>If(IsBlank(Parent.Error), &quot;None&quot;, &quot;Error&quot;)</code></td></tr><tr><td>Value</td><td><code>Parent.Default</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>80</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardKey8.Y + DataCardKey8.Height + 4</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Detail_DataCard1</td></tr></tbody></table>
+<h2 id="datacardvalue9">DataCardValue9</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_ComboboxCanvas.png" alt="PowerApps_CoreControls_ComboboxCanvas" /></td><td>Type: PowerApps_CoreControls_ComboboxCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>If(Parent.Required, Substitute(&quot;{0}. Required.&quot;, &quot;{0}&quot;, Parent.DisplayName), Parent.DisplayName)</code></td></tr><tr><td>DefaultSelectedItems</td><td><code>[Parent.Default]</code></td></tr><tr><td>Items</td><td><code>Choices(&#39;Leave Status (Leave Requests)&#39;)</code></td></tr><tr><td>ValidationState</td><td><code>If(IsBlank(Parent.Error), &quot;None&quot;, &quot;Error&quot;)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.View</code></td></tr><tr><td>Height</td><td><code>32</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardKey9.Y + DataCardKey9.Height + 4</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Leave Status_DataCard1</td></tr></tbody></table>
+<h2 id="days_datacard1">Days_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;ad_days&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.Days</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@&#39;Leave Requests&#39;],DataSourceInfo.DisplayName,&quot;ad_days&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>Value(DataCardValue6.Value)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>Width</td><td><code>379</code></td></tr><tr><td>X</td><td><code>1</code></td></tr><tr><td>Y</td><td><code>2</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible6</td></tr><tr><td>Child Control</td><td>DataCardKey6</td></tr><tr><td>Child Control</td><td>DataCardValue6</td></tr><tr><td>Child Control</td><td>ErrorMessage6</td></tr><tr><td>Parent Control</td><td>Form1_1</td></tr></tbody></table>
+<h2 id="detail_datacard1">Detail_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;ad_detail&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.Detail</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@&#39;Leave Requests&#39;],DataSourceInfo.DisplayName,&quot;ad_detail&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DataCardValue8.Value</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>118</code></td></tr><tr><td>Width</td><td><code>758</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>3</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible8</td></tr><tr><td>Child Control</td><td>DataCardKey8</td></tr><tr><td>Child Control</td><td>DataCardValue8</td></tr><tr><td>Child Control</td><td>ErrorMessage8</td></tr><tr><td>Parent Control</td><td>Form1_1</td></tr></tbody></table>
+<h2 id="employee_datacard1">Employee_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;ad_Employee&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.Employee</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@&#39;Leave Requests&#39;],DataSourceInfo.DisplayName,&quot;ad_Employee&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DataCardValue20.Selected</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>Width</td><td><code>379</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>DataCardKey20</td></tr><tr><td>Child Control</td><td>DataCardValue20</td></tr><tr><td>Parent Control</td><td>Form1_1</td></tr></tbody></table>
+<h2 id="errormessage3">ErrorMessage3</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr><tr><td>Wrap</td><td><code>true</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardValue3.Y + DataCardValue3.Height</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>From_DataCard1</td></tr></tbody></table>
+<h2 id="errormessage4">ErrorMessage4</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr><tr><td>Wrap</td><td><code>true</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardValue4.Y + DataCardValue4.Height</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>To_DataCard1</td></tr></tbody></table>
+<h2 id="errormessage5">ErrorMessage5</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr><tr><td>Wrap</td><td><code>true</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardValue5.Y + DataCardValue5.Height</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Hours_DataCard1</td></tr></tbody></table>
+<h2 id="errormessage6">ErrorMessage6</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr><tr><td>Wrap</td><td><code>true</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardValue6.Y + DataCardValue6.Height</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Days_DataCard1</td></tr></tbody></table>
+<h2 id="errormessage7">ErrorMessage7</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr><tr><td>Wrap</td><td><code>true</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardValue7.Y + DataCardValue7.Height</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Approval Notes_DataCard2</td></tr></tbody></table>
+<h2 id="errormessage8">ErrorMessage8</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr><tr><td>Wrap</td><td><code>true</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardValue8.Y + DataCardValue8.Height</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Detail_DataCard1</td></tr></tbody></table>
+<h2 id="errormessage9">ErrorMessage9</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>Parent.Error</code></td></tr><tr><td>Wrap</td><td><code>true</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 48</code></td></tr><tr><td>X</td><td><code>24</code></td></tr><tr><td>Y</td><td><code>DataCardValue9.Y + DataCardValue9.Height</code></td></tr><tr><td>ZIndex</td><td><code>3</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Leave Status_DataCard1</td></tr></tbody></table>
+<h2 id="first-name1">First Name1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/pcfDataField.png" alt="pcfDataField" /></td><td>Type: pcfDataField</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FieldDisplayName</td><td><code>&quot;First Name&quot;</code></td></tr><tr><td>FieldName</td><td><code>&quot;firstname&quot;</code></td></tr><tr><td>FieldType</td><td><code>&quot;s&quot;</code></td></tr><tr><td>FieldVariantName</td><td><code>&quot;textualColumn&quot;</code></td></tr><tr><td>Order</td><td><code>2</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>100</code></td></tr><tr><td>Width</td><td><code>100</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>19</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>DataCardValue19</td></tr></tbody></table>
+<h2 id="first-name2">First Name2</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/pcfDataField.png" alt="pcfDataField" /></td><td>Type: pcfDataField</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FieldDisplayName</td><td><code>&quot;First Name&quot;</code></td></tr><tr><td>FieldName</td><td><code>&quot;firstname&quot;</code></td></tr><tr><td>FieldType</td><td><code>&quot;s&quot;</code></td></tr><tr><td>FieldVariantName</td><td><code>&quot;textualColumn&quot;</code></td></tr><tr><td>Order</td><td><code>2</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>100</code></td></tr><tr><td>Width</td><td><code>100</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>25</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>DataCardValue20</td></tr></tbody></table>
+<h2 id="form1_1">Form1_1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/form.png" alt="form" /></td><td>Type: form</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataSource</td><td><code>&#39;Leave Requests&#39;</code></td></tr><tr><td>DefaultMode</td><td><code>FormMode.Edit</code></td></tr><tr><td>Item</td><td><code>selectedItem</code></td></tr><tr><td>UseFluentV9Cards</td><td><code>true</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AcceptsFocus</td><td><code>true</code></td></tr><tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>Height</td><td><code>490</code></td></tr><tr><td>NumberOfColumns</td><td><code>2</code></td></tr><tr><td>Width</td><td><code>1102</code></td></tr><tr><td>X</td><td><code>252</code></td></tr><tr><td>Y</td><td><code>126</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>Employee_DataCard1</td></tr><tr><td>Child Control</td><td>Leave Type_DataCard1</td></tr><tr><td>Child Control</td><td>From_DataCard1</td></tr><tr><td>Child Control</td><td>To_DataCard1</td></tr><tr><td>Child Control</td><td>Hours_DataCard1</td></tr><tr><td>Child Control</td><td>Days_DataCard1</td></tr><tr><td>Child Control</td><td>Detail_DataCard1</td></tr><tr><td>Child Control</td><td>Manager_DataCard1</td></tr><tr><td>Child Control</td><td>Leave Status_DataCard1</td></tr><tr><td>Child Control</td><td>Approval Notes_DataCard2</td></tr><tr><td>Parent Control</td><td>MainContainer1_3</td></tr></tbody></table>
+<h2 id="from_datacard1">From_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;ad_from&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.From</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@&#39;Leave Requests&#39;],DataSourceInfo.DisplayName,&quot;ad_from&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DataCardValue3.SelectedDate</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>Width</td><td><code>379</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>1</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible3</td></tr><tr><td>Child Control</td><td>DataCardKey3</td></tr><tr><td>Child Control</td><td>DataCardValue3</td></tr><tr><td>Child Control</td><td>ErrorMessage3</td></tr><tr><td>Parent Control</td><td>Form1_1</td></tr></tbody></table>
+<h2 id="full-name1">Full Name1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/pcfDataField.png" alt="pcfDataField" /></td><td>Type: pcfDataField</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FieldDisplayName</td><td><code>&quot;Full Name&quot;</code></td></tr><tr><td>FieldName</td><td><code>&quot;fullname&quot;</code></td></tr><tr><td>FieldType</td><td><code>&quot;s&quot;</code></td></tr><tr><td>FieldVariantName</td><td><code>&quot;textualColumn&quot;</code></td></tr><tr><td>Order</td><td><code>1</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>100</code></td></tr><tr><td>Width</td><td><code>100</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>17</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>DataCardValue19</td></tr></tbody></table>
+<h2 id="full-name2">Full Name2</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/pcfDataField.png" alt="pcfDataField" /></td><td>Type: pcfDataField</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FieldDisplayName</td><td><code>&quot;Full Name&quot;</code></td></tr><tr><td>FieldName</td><td><code>&quot;fullname&quot;</code></td></tr><tr><td>FieldType</td><td><code>&quot;s&quot;</code></td></tr><tr><td>FieldVariantName</td><td><code>&quot;textualColumn&quot;</code></td></tr><tr><td>Order</td><td><code>1</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>100</code></td></tr><tr><td>Width</td><td><code>100</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>23</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>DataCardValue20</td></tr></tbody></table>
+<h2 id="gallerytemplate7_2">galleryTemplate7_2</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/galleryTemplate.png" alt="galleryTemplate" /></td><td>Type: galleryTemplate</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>TemplateFill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>ReviewersGallery1_1</td></tr></tbody></table>
+<h2 id="header1_12">Header1_12</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/Header.png" alt="Header" /></td><td>Type: Header</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelectLogo</td><td><code>false</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BasePaletteColor</td><td></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Logo</td><td><code>stickeromgunicorn</code></td></tr><tr><td>Title</td><td><code>&quot;Request Details&quot;</code></td></tr><tr><td>TitleFontSize</td><td><code>26</code></td></tr><tr><td>UserEmail</td><td><code>User().Email</code></td></tr><tr><td>UserImage</td><td><code>User().Image</code></td></tr><tr><td>UserName</td><td><code>User().FullName</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>75</code></td></tr><tr><td>Width</td><td><code>Parent.Width</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>HeaderContainer1_3</td></tr></tbody></table>
+<h2 id="headercontainer1_3">HeaderContainer1_3</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/horizontalAutoLayoutContainer.png" alt="horizontalAutoLayoutContainer" /></td><td>Type: horizontalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.Light</code></td></tr><tr><td>Height</td><td><code>75</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Start</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Horizontal</code></td></tr><tr><td>LayoutGap</td><td><code>0</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Start</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>true</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>8</code></td></tr><tr><td>RadiusBottomRight</td><td><code>8</code></td></tr><tr><td>RadiusTopLeft</td><td><code>8</code></td></tr><tr><td>RadiusTopRight</td><td><code>8</code></td></tr><tr><td>Width</td><td><code>500</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>Header1_12</td></tr><tr><td>Parent Control</td><td>ScreenContainer1_3</td></tr></tbody></table>
+<h2 id="hours_datacard1">Hours_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;ad_hours&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.Hours</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@&#39;Leave Requests&#39;],DataSourceInfo.DisplayName,&quot;ad_hours&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>Value(DataCardValue5.Value)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>Width</td><td><code>379</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>2</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible5</td></tr><tr><td>Child Control</td><td>DataCardKey5</td></tr><tr><td>Child Control</td><td>DataCardValue5</td></tr><tr><td>Child Control</td><td>ErrorMessage5</td></tr><tr><td>Parent Control</td><td>Form1_1</td></tr></tbody></table>
+<h2 id="invitation-status1">Invitation Status1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/pcfDataField.png" alt="pcfDataField" /></td><td>Type: pcfDataField</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FieldDisplayName</td><td><code>&quot;Invitation Status&quot;</code></td></tr><tr><td>FieldName</td><td><code>&quot;invitestatuscode&quot;</code></td></tr><tr><td>FieldType</td><td><code>&quot;l&quot;</code></td></tr><tr><td>FieldVariantName</td><td><code>&quot;textualColumn&quot;</code></td></tr><tr><td>Order</td><td><code>4</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>100</code></td></tr><tr><td>Width</td><td><code>100</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>16</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>DataCardValue19</td></tr></tbody></table>
+<h2 id="invitation-status2">Invitation Status2</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/pcfDataField.png" alt="pcfDataField" /></td><td>Type: pcfDataField</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FieldDisplayName</td><td><code>&quot;Invitation Status&quot;</code></td></tr><tr><td>FieldName</td><td><code>&quot;invitestatuscode&quot;</code></td></tr><tr><td>FieldType</td><td><code>&quot;l&quot;</code></td></tr><tr><td>FieldVariantName</td><td><code>&quot;textualColumn&quot;</code></td></tr><tr><td>Order</td><td><code>4</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>100</code></td></tr><tr><td>Width</td><td><code>100</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>22</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>DataCardValue20</td></tr></tbody></table>
+<h2 id="last-name1">Last Name1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/pcfDataField.png" alt="pcfDataField" /></td><td>Type: pcfDataField</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FieldDisplayName</td><td><code>&quot;Last Name&quot;</code></td></tr><tr><td>FieldName</td><td><code>&quot;lastname&quot;</code></td></tr><tr><td>FieldType</td><td><code>&quot;s&quot;</code></td></tr><tr><td>FieldVariantName</td><td><code>&quot;textualColumn&quot;</code></td></tr><tr><td>Order</td><td><code>3</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>100</code></td></tr><tr><td>Width</td><td><code>100</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>18</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>DataCardValue19</td></tr></tbody></table>
+<h2 id="last-name2">Last Name2</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/pcfDataField.png" alt="pcfDataField" /></td><td>Type: pcfDataField</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FieldDisplayName</td><td><code>&quot;Last Name&quot;</code></td></tr><tr><td>FieldName</td><td><code>&quot;lastname&quot;</code></td></tr><tr><td>FieldType</td><td><code>&quot;s&quot;</code></td></tr><tr><td>FieldVariantName</td><td><code>&quot;textualColumn&quot;</code></td></tr><tr><td>Order</td><td><code>3</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>100</code></td></tr><tr><td>Width</td><td><code>100</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>24</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>DataCardValue20</td></tr></tbody></table>
+<h2 id="leave-status_datacard1">Leave Status_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;ad_leavestatus&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.&#39;Leave Status&#39;</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@&#39;Leave Requests&#39;],DataSourceInfo.DisplayName,&quot;ad_leavestatus&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DataCardValue9.Selected.Value</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>Width</td><td><code>379</code></td></tr><tr><td>X</td><td><code>1</code></td></tr><tr><td>Y</td><td><code>4</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible9</td></tr><tr><td>Child Control</td><td>DataCardKey9</td></tr><tr><td>Child Control</td><td>DataCardValue9</td></tr><tr><td>Child Control</td><td>ErrorMessage9</td></tr><tr><td>Parent Control</td><td>Form1_1</td></tr></tbody></table>
+<h2 id="leave-type_datacard1">Leave Type_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;ad_LeaveType&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.&#39;Leave Type&#39;</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@&#39;Leave Requests&#39;],DataSourceInfo.DisplayName,&quot;ad_LeaveType&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DataCardValue18.Selected</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>Width</td><td><code>379</code></td></tr><tr><td>X</td><td><code>1</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>DataCardKey18</td></tr><tr><td>Child Control</td><td>DataCardValue18</td></tr><tr><td>Parent Control</td><td>Form1_1</td></tr></tbody></table>
+<h2 id="maincontainer1_3">MainContainer1_3</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/verticalAutoLayoutContainer.png" alt="verticalAutoLayoutContainer" /></td><td>Type: verticalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.Light</code></td></tr><tr><td>Height</td><td><code>Parent.Height</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Center</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Vertical</code></td></tr><tr><td>LayoutGap</td><td><code>0</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Start</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Scroll</code></td></tr><tr><td>LayoutWrap</td><td><code>false</code></td></tr><tr><td>PaddingBottom</td><td><code>20</code></td></tr><tr><td>PaddingLeft</td><td><code>20</code></td></tr><tr><td>PaddingRight</td><td><code>20</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>8</code></td></tr><tr><td>RadiusBottomRight</td><td><code>8</code></td></tr><tr><td>RadiusTopLeft</td><td><code>8</code></td></tr><tr><td>RadiusTopRight</td><td><code>8</code></td></tr><tr><td>Width</td><td><code>500</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>5</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>Form1_1</td></tr><tr><td>Child Control</td><td>Container2</td></tr><tr><td>Parent Control</td><td>BottomContainer1_3</td></tr></tbody></table>
+<h2 id="manager_datacard1">Manager_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;ad_Manager&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.Manager</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@&#39;Leave Requests&#39;],DataSourceInfo.DisplayName,&quot;ad_Manager&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DataCardValue19.Selected</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>Width</td><td><code>379</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>4</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>DataCardKey19</td></tr><tr><td>Child Control</td><td>DataCardValue19</td></tr><tr><td>Parent Control</td><td>Form1_1</td></tr></tbody></table>
+<h2 id="name1_7">name1_7</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/pcfDataField.png" alt="pcfDataField" /></td><td>Type: pcfDataField</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FieldDisplayName</td><td><code>&quot;name&quot;</code></td></tr><tr><td>FieldName</td><td><code>&quot;name&quot;</code></td></tr><tr><td>FieldType</td><td><code>&quot;s&quot;</code></td></tr><tr><td>FieldVariantName</td><td><code>&quot;textualColumn&quot;</code></td></tr><tr><td>Order</td><td><code>1</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>100</code></td></tr><tr><td>Width</td><td><code>100</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>5</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>TabList1_7</td></tr></tbody></table>
+<h2 id="rectangleshape1_1">RectangleShape1_1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/rectangle.png" alt="rectangle" /></td><td>Type: rectangle</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>Select(Parent)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>BorderThickness</td><td><code>0</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Disabled</code></td></tr><tr><td>FocusedBorderThickness</td><td><code>2</code></td></tr><tr><td>Height</td><td><code>If(ThisItem.Step = 1, Parent.TemplateHeight - BadgeStatus1_1.Height - BadgeStatus1_1.Y, ThisItem.Step &lt;&gt; Parent.AllItemsCount, Parent.TemplateHeight, BadgeStatus1_1.Y)</code></td></tr><tr><td>Width</td><td><code>2</code></td></tr><tr><td>X</td><td><code>BadgeStatus1_1.X + (BadgeStatus1_1.Width / 2)</code></td></tr><tr><td>Y</td><td><code>If(ThisItem.Step = 1, BadgeStatus1_1.Height + BadgeStatus1_1.Y, 0)</code></td></tr><tr><td>ZIndex</td><td><code>12</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>DisabledFill</td><td><code>RectangleShape1_1.Fill</code></td></tr><tr><td>Fill</td><td>RGBA(214, 221, 224, 1) <span class="color-swatch" style="background-color:#D6DDE0"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverFill</td><td><code>RectangleShape1_1.Fill</code></td></tr><tr><td>PressedFill</td><td><code>RectangleShape1_1.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>ReviewersGallery1_1</td></tr></tbody></table>
+<h2 id="reviewernametext1_1">ReviewerNameText1_1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>ThisItem.Name</code></td></tr><tr><td>Weight</td><td><code>If(ThisItem.Current, &quot;Bold&quot;, &quot;Regular&quot;)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>26</code></td></tr><tr><td>Width</td><td><code>147</code></td></tr><tr><td>X</td><td><code>BadgeStatus1_1.X + BadgeStatus1_1.Width + 10</code></td></tr><tr><td>Y</td><td><code>BadgeStatus1_1.Y</code></td></tr><tr><td>ZIndex</td><td><code>14</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>ReviewersGallery1_1</td></tr></tbody></table>
+<h2 id="reviewersgallery1_1">ReviewersGallery1_1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/gallery.png" alt="gallery" /></td><td>Type: gallery</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>&quot;Reviewers gallery&quot;</code></td></tr><tr><td>Items</td><td><code>[
+    {
+        Step: 1,
+        Name: &quot;Request Submitted&quot;,
+        Title: Text(
+            selectedItem.&#39;Created On&#39;,
+            DateTimeFormat.ShortDate
+        ),
+        Status: &quot;Approved&quot;
+    },
+    {
+        Step: 2,
+        Name: &quot;Pending Approval&quot;,
+        Title: Text(
+            selectedItem.&#39;Modified On&#39;,
+            DateTimeFormat.ShortDate
+        ),
+        Status: &quot;Pending&quot;,
+        Current: If(
+            selectedItem.&#39;Leave Status&#39; = &#39;Leave Status (Leave Requests)&#39;.&#39;Pending Manager Approval&#39;,
+            true,
+            false
+        )
+    },
+    Switch(
+        selectedItem.&#39;Leave Status&#39;,
+        &#39;Leave Status (Leave Requests)&#39;.Approved,
+        {
+            Step: 3,
+            Name: &quot;Approved&quot;,
+            Title: &quot;Title&quot;,
+            Status: &quot;Approved&quot;,
+            Current: If(
+                selectedItem.&#39;Leave Status&#39; = &#39;Leave Status (Leave Requests)&#39;.Approved,
+                true,
+                false
+            )
+        },
+        &#39;Leave Status (Leave Requests)&#39;.Rejected,
+        {
+            Step: 3,
+            Name: &quot;Rejected&quot;,
+            Title: &quot;Title&quot;,
+            Status: &quot;Denied&quot;,
+            Current: If(
+                selectedItem.&#39;Leave Status&#39; = &#39;Leave Status (Leave Requests)&#39;.Rejected,
+                true,
+                false
+            )
+        },
+        {
+            Step: 3,
+            Name: &quot;Approval&quot;,
+            Title: &quot;Pending&quot;,
+            Status: &quot;Not Started&quot;
+        }
+    )
+]</code></td></tr><tr><td>WrapCount</td><td><code>1</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DelayItemLoading</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>575</code></td></tr><tr><td>Layout</td><td><code>Layout.Vertical</code></td></tr><tr><td>LoadingSpinner</td><td><code>LoadingSpinner.Data</code></td></tr><tr><td>LoadingSpinnerColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>TabIndex</td><td><code>0</code></td></tr><tr><td>TemplatePadding</td><td><code>0</code></td></tr><tr><td>TemplateSize</td><td><code>If(EditScreen.Size = ScreenSize.Small, 80, 140)</code></td></tr><tr><td>Transition</td><td><code>Transition.None</code></td></tr><tr><td>Width</td><td><code>640</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>11</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>DisabledBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>DisabledFill</td><td><code>Self.Fill</code></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>FocusedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>HoverFill</td><td><code>Self.Fill</code></td></tr><tr><td>PressedBorderColor</td><td><code>Self.BorderColor</code></td></tr><tr><td>PressedFill</td><td><code>Self.Fill</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>galleryTemplate7_2</td></tr><tr><td>Child Control</td><td>RectangleShape1_1</td></tr><tr><td>Child Control</td><td>BadgeStatus1_1</td></tr><tr><td>Child Control</td><td>ReviewerNameText1_1</td></tr><tr><td>Child Control</td><td>ReviewTypeText1_1</td></tr><tr><td>Parent Control</td><td>SidebarContainer2_1</td></tr></tbody></table>
+<h2 id="reviewerstext1_1">ReviewersText1_1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>&#39;TextCanvas.Align&#39;.End</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Size</td><td><code>20</code></td></tr><tr><td>Text</td><td><code>&quot;Reviewers&quot;</code></td></tr><tr><td>Weight</td><td><code>&#39;TextCanvas.Weight&#39;.Semibold</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>32</code></td></tr><tr><td>Width</td><td><code>115</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>10</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>SidebarContainer2_1</td></tr></tbody></table>
+<h2 id="reviewtypetext1_1">ReviewTypeText1_1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>ThisItem.Title</code></td></tr><tr><td>VerticalAlign</td><td><code>&#39;TextCanvas.VerticalAlign&#39;.Top</code></td></tr><tr><td>Weight</td><td><code>If(ThisItem.Current, &quot;Bold&quot;, &quot;Regular&quot;)</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>63</code></td></tr><tr><td>Width</td><td><code>135</code></td></tr><tr><td>X</td><td><code>ReviewerNameText1_1.X</code></td></tr><tr><td>Y</td><td><code>ReviewerNameText1_1.Y + ReviewerNameText1_1.Height</code></td></tr><tr><td>ZIndex</td><td><code>15</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>ReviewersGallery1_1</td></tr></tbody></table>
+<h2 id="screencontainer1_3">ScreenContainer1_3</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/verticalAutoLayoutContainer.png" alt="verticalAutoLayoutContainer" /></td><td>Type: verticalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.None</code></td></tr><tr><td>Height</td><td><code>Parent.Height</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Stretch</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Vertical</code></td></tr><tr><td>LayoutGap</td><td><code>16</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Start</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>false</code></td></tr><tr><td>PaddingBottom</td><td><code>16</code></td></tr><tr><td>PaddingLeft</td><td><code>16</code></td></tr><tr><td>PaddingRight</td><td><code>16</code></td></tr><tr><td>PaddingTop</td><td><code>16</code></td></tr><tr><td>Width</td><td><code>Parent.Width</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>1</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>HeaderContainer1_3</td></tr><tr><td>Child Control</td><td>BottomContainer1_3</td></tr><tr><td>Parent Control</td><td>EditScreen</td></tr></tbody></table>
+<h2 id="sidebarcontainer1_3">SidebarContainer1_3</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/verticalAutoLayoutContainer.png" alt="verticalAutoLayoutContainer" /></td><td>Type: verticalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.Light</code></td></tr><tr><td>Height</td><td><code>If(EditScreen.Size = ScreenSize.Small,80,Parent.Height)</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Start</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Vertical</code></td></tr><tr><td>LayoutGap</td><td><code>0</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Start</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>false</code></td></tr><tr><td>PaddingLeft</td><td><code>20</code></td></tr><tr><td>PaddingTop</td><td><code>5</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>8</code></td></tr><tr><td>RadiusBottomRight</td><td><code>8</code></td></tr><tr><td>RadiusTopLeft</td><td><code>8</code></td></tr><tr><td>RadiusTopRight</td><td><code>8</code></td></tr><tr><td>Width</td><td><code>500</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>TabList1_7</td></tr><tr><td>Parent Control</td><td>BottomContainer1_3</td></tr></tbody></table>
+<h2 id="sidebarcontainer2_1">SidebarContainer2_1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/verticalAutoLayoutContainer.png" alt="verticalAutoLayoutContainer" /></td><td>Type: verticalAutoLayoutContainer</td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>ChildTabPriority</td><td><code>true</code></td></tr><tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>DropShadow</td><td><code>DropShadow.None</code></td></tr><tr><td>Height</td><td><code>200</code></td></tr><tr><td>LayoutAlignItems</td><td><code>LayoutAlignItems.Start</code></td></tr><tr><td>LayoutDirection</td><td><code>LayoutDirection.Vertical</code></td></tr><tr><td>LayoutGap</td><td><code>16</code></td></tr><tr><td>LayoutJustifyContent</td><td><code>LayoutJustifyContent.Start</code></td></tr><tr><td>LayoutMode</td><td><code>LayoutMode.Auto</code></td></tr><tr><td>LayoutOverflowX</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutOverflowY</td><td><code>LayoutOverflow.Hide</code></td></tr><tr><td>LayoutWrap</td><td><code>false</code></td></tr><tr><td>PaddingTop</td><td><code>15</code></td></tr><tr><td>RadiusBottomLeft</td><td><code>8</code></td></tr><tr><td>RadiusBottomRight</td><td><code>8</code></td></tr><tr><td>RadiusTopLeft</td><td><code>8</code></td></tr><tr><td>RadiusTopRight</td><td><code>8</code></td></tr><tr><td>Visible</td><td><code>If(EditScreen.Size = ScreenSize.Small, false, true)</code></td></tr><tr><td>Width</td><td><code>500</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>6</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 0, 0, 1) <span class="color-swatch" style="background-color:#000000"></span></td></tr><tr><td>Fill</td><td>RGBA(255, 255, 255, 1) <span class="color-swatch" style="background-color:#FFFFFF"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>ReviewersText1_1</td></tr><tr><td>Child Control</td><td>ReviewersGallery1_1</td></tr><tr><td>Parent Control</td><td>BottomContainer1_3</td></tr></tbody></table>
+<h2 id="standard-hours3">Standard Hours3</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/pcfDataField.png" alt="pcfDataField" /></td><td>Type: pcfDataField</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FieldDisplayName</td><td><code>&quot;Standard Hours&quot;</code></td></tr><tr><td>FieldName</td><td><code>&quot;ad_standardhours&quot;</code></td></tr><tr><td>FieldType</td><td><code>&quot;n&quot;</code></td></tr><tr><td>FieldVariantName</td><td><code>&quot;textualColumn&quot;</code></td></tr><tr><td>Order</td><td><code>2</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>100</code></td></tr><tr><td>Width</td><td><code>100</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>20</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>DataCardValue18</td></tr></tbody></table>
+<h2 id="starvisible3">StarVisible3</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>&#39;TextCanvas.Align&#39;.Center</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey3.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>From_DataCard1</td></tr></tbody></table>
+<h2 id="starvisible4">StarVisible4</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>&#39;TextCanvas.Align&#39;.Center</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey4.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>To_DataCard1</td></tr></tbody></table>
+<h2 id="starvisible5">StarVisible5</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>&#39;TextCanvas.Align&#39;.Center</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey5.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Hours_DataCard1</td></tr></tbody></table>
+<h2 id="starvisible6">StarVisible6</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>&#39;TextCanvas.Align&#39;.Center</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey6.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Days_DataCard1</td></tr></tbody></table>
+<h2 id="starvisible7">StarVisible7</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>&#39;TextCanvas.Align&#39;.Center</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey7.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Approval Notes_DataCard2</td></tr></tbody></table>
+<h2 id="starvisible8">StarVisible8</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>&#39;TextCanvas.Align&#39;.Center</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>30</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey8.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Detail_DataCard1</td></tr></tbody></table>
+<h2 id="starvisible9">StarVisible9</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TextCanvas.png" alt="PowerApps_CoreControls_TextCanvas" /></td><td>Type: PowerApps_CoreControls_TextCanvas</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Align</td><td><code>&#39;TextCanvas.Align&#39;.Center</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>Text</td><td><code>&quot;*&quot;</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>20</code></td></tr><tr><td>Visible</td><td><code>And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)</code></td></tr><tr><td>Width</td><td><code>30</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>DataCardKey9.Y</code></td></tr><tr><td>ZIndex</td><td><code>4</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>Leave Status_DataCard1</td></tr></tbody></table>
+<h2 id="tablist1_7">TabList1_7</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/PowerApps_CoreControls_TabList.png" alt="PowerApps_CoreControls_TabList" /></td><td>Type: PowerApps_CoreControls_TabList</td></tr></tbody></table>
+<h3>Behavior</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>OnSelect</td><td><code>UpdateContext({varTab: Self.Selected});Navigate(TabList1_7.Selected.Screen)</code></td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>AccessibleLabel</td><td><code>&quot;Navigation Menu&quot;</code></td></tr><tr><td>Alignment</td><td><code>If(EditScreen.Size = ScreenSize.Small, &#39;TabList.Alignment&#39;.Horizontal ,&#39;TabList.Alignment&#39;.Vertical)</code></td></tr><tr><td>DefaultSelectedItems</td><td><code>varTab</code></td></tr><tr><td>FontColor</td><td></td></tr><tr><td>FontSize</td><td><code>0</code></td></tr><tr><td>Items</td><td><code>tabListItems</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DisplayMode</td><td><code>DisplayMode.Edit</code></td></tr><tr><td>Height</td><td><code>Parent.Height - 20</code></td></tr><tr><td>Width</td><td><code>Parent.Width - 40</code></td></tr><tr><td>X</td><td><code>18</code></td></tr><tr><td>Y</td><td><code>123</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>name1_7</td></tr><tr><td>Parent Control</td><td>SidebarContainer1_3</td></tr></tbody></table>
+<h2 id="title4">Title4</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/pcfDataField.png" alt="pcfDataField" /></td><td>Type: pcfDataField</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>FieldDisplayName</td><td><code>&quot;Title&quot;</code></td></tr><tr><td>FieldName</td><td><code>&quot;ad_title&quot;</code></td></tr><tr><td>FieldType</td><td><code>&quot;s&quot;</code></td></tr><tr><td>FieldVariantName</td><td><code>&quot;textualColumn&quot;</code></td></tr><tr><td>Order</td><td><code>1</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Height</td><td><code>100</code></td></tr><tr><td>Width</td><td><code>100</code></td></tr><tr><td>X</td><td><code>0</code></td></tr><tr><td>Y</td><td><code>0</code></td></tr><tr><td>ZIndex</td><td><code>21</code></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Parent Control</td><td>DataCardValue18</td></tr></tbody></table>
+<h2 id="to_datacard1">To_DataCard1</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td><img src="resources/typedDataCard.png" alt="typedDataCard" /></td><td>Type: typedDataCard</td></tr></tbody></table>
+<h3>Data</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>DataField</td><td><code>&quot;ad_to&quot;</code></td></tr><tr><td>Default</td><td><code>ThisItem.To</code></td></tr><tr><td>DisplayName</td><td><code>DataSourceInfo([@&#39;Leave Requests&#39;],DataSourceInfo.DisplayName,&quot;ad_to&quot;)</code></td></tr><tr><td>Required</td><td><code>false</code></td></tr><tr><td>Update</td><td><code>DataCardValue4.SelectedDate</code></td></tr></tbody></table>
+<h3>Design</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderStyle</td><td><code>BorderStyle.Solid</code></td></tr><tr><td>DisplayMode</td><td><code>Parent.DisplayMode</code></td></tr><tr><td>Height</td><td><code>70</code></td></tr><tr><td>Width</td><td><code>379</code></td></tr><tr><td>X</td><td><code>1</code></td></tr><tr><td>Y</td><td><code>1</code></td></tr><tr><td>ZIndex</td><td><code>2</code></td></tr></tbody></table>
+<h3>Color Properties</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>BorderColor</td><td>RGBA(0, 18, 107, 1) <span class="color-swatch" style="background-color:#00126B"></span></td></tr><tr><td>Fill</td><td>RGBA(0, 0, 0, 0) <span class="color-swatch" style="background-color:#000000"></span></td></tr></tbody></table>
+<h3>Child &amp; Parent Controls</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Child Control</td><td>StarVisible4</td></tr><tr><td>Child Control</td><td>DataCardKey4</td></tr><tr><td>Child Control</td><td>DataCardValue4</td></tr><tr><td>Child Control</td><td>ErrorMessage4</td></tr><tr><td>Parent Control</td><td>Form1_1</td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

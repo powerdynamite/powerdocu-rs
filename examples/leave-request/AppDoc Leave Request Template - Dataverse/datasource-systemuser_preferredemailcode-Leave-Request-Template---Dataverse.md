@@ -1,0 +1,36 @@
+# Power App Documentation - Leave Request Template - Dataverse
+
+| Property                   | Value                                                                               |
+| -------------------------- | ----------------------------------------------------------------------------------- |
+| App Name                   | Leave Request Template - Dataverse                                                  |
+| App Logo                   | ![App Logo](resources/applogoSmall.png)                                             |
+| Documentation generated at | Sunday, December 13, 2026 7:23 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.4.0) |
+
+- [Solution](../solution-LeaveRequestTemplateDataverse.md)
+- [Overview](index-Leave-Request-Template---Dataverse.md)
+- [App Details](appdetails-Leave-Request-Template---Dataverse.md)
+- [Variables](variables-Leave-Request-Template---Dataverse.md)
+- [DataSources](datasources-Leave-Request-Template---Dataverse.md)
+- [Resources](resources-Leave-Request-Template---Dataverse.md)
+- [Controls](controls-Leave-Request-Template---Dataverse.md)
+
+### systemuser\_preferredemailcode
+
+| Property | Value                          |
+| -------- | ------------------------------ |
+| Name     | systemuser\_preferredemailcode |
+| Type     | OptionSetInfo                  |
+
+#### DataSource Properties
+
+| Property                   | Value                                                                                                                      |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| DatasetName                | default.cds                                                                                                                |
+| DisplayName                | Preferred Email (Users)                                                                                                    |
+| OptionSetInfoNameMapping   | "1": "Default Value"                                                                                                       |
+| OptionSetIsBooleanValued   | False                                                                                                                      |
+| OptionSetIsGlobal          | False                                                                                                                      |
+| OptionSetReference         | "OptionSetReferenceItem0": {"OptionSetReferenceEntityName": "Users", "OptionSetReferenceColumnName": "preferredemailcode"} |
+| OptionSetTypeKey           | PicklistType                                                                                                               |
+| RelatedColumnInvariantName | preferredemailcode                                                                                                         |
+| RelatedEntityName          | Users                                                                                                                      |

@@ -1,3 +1,5 @@
+pub mod app;
+pub mod app_defaults;
 pub mod component_graph;
 pub mod dataverse_graph;
 pub mod expr_html;

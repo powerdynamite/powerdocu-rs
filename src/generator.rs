@@ -11,8 +11,9 @@ use crate::common::config::Config;
 use crate::common::source::{SolutionFiles, bytes_to_string};
 use crate::context::Context;
 use crate::documenters::{
-    component_graph, dataverse_graph, flow, flow_graph, solution, webresources,
+    app, component_graph, dataverse_graph, flow, flow_graph, solution, webresources,
 };
+use crate::entities::app::{App, parse_msapp};
 use crate::entities::flow::FlowType;
 use crate::entities::flow::{ModernFlowType, parse_flow};
 use crate::entities::solution::parse_solution;
@@ -52,17 +53,85 @@ pub fn parse(files: &SolutionFiles, config: Config, full: bool) -> Result<Contex
             flows.push(f);
         }
     }
+    let mut apps = Vec::new();
+    for (name, data) in files.find("", ".msapp") {
+        match parse_msapp(data) {
+            Ok(a) => apps.push(a),
+            Err(e) => eprintln!("Could not parse the app {name}: {e}"),
+        }
+    }
     Ok(Context {
         config,
         full_documentation: full,
         solution: Some(solution),
         flows,
-        apps: Vec::new(),
+        apps,
         app_modules: Vec::new(),
         agents: Vec::new(),
         business_process_flows: Vec::new(),
         dataflows: Vec::new(),
     })
+}
+
+/// AppDocumentationGenerator.GenerateOutput: the screen navigation graph is
+/// always made; the pages only with full documentation.
+pub fn document_apps(ctx: &Context, base: &Path) -> Result<()> {
+    if !ctx.config.documentApps {
+        return Ok(());
+    }
+    for a in &ctx.apps {
+        let folder = app::app_folder(base, &a.name);
+        if let Err(e) = app::build_screen_navigation(a, &folder) {
+            eprintln!(
+                "Could not create the screen navigation graph for {}: {e}",
+                a.name
+            );
+        }
+        if ctx.full_documentation {
+            let content = app::Content::new(ctx, a, base);
+            if ctx.config.markdown() {
+                app::write_markdown(&content)?;
+            }
+            if ctx.config.html() {
+                app::write_html(&content)?;
+            }
+        }
+    }
+    Ok(())
+}
+
+/// Documentation for a standalone .msapp file (no solution context).
+pub fn generate_msapp(
+    input: &Path,
+    output: Option<&Path>,
+    config: &Config,
+    opts: &RunOptions,
+) -> Result<App> {
+    let bytes = std::fs::read(input)?;
+    let a = parse_msapp(&bytes)?;
+    // ParseApps: outputPath/<file name without extension>, else the input folder.
+    let base = match output {
+        Some(o) => o.join(
+            input
+                .file_stem()
+                .map(|s| s.to_string_lossy().into_owned())
+                .unwrap_or_default(),
+        ),
+        None => input.parent().unwrap_or(Path::new(".")).to_path_buf(),
+    };
+    let ctx = Context {
+        config: config.clone(),
+        full_documentation: opts.full_documentation,
+        solution: None,
+        flows: Vec::new(),
+        apps: vec![a],
+        app_modules: Vec::new(),
+        agents: Vec::new(),
+        business_process_flows: Vec::new(),
+        dataflows: Vec::new(),
+    };
+    document_apps(&ctx, &base)?;
+    Ok(ctx.apps.into_iter().next().unwrap())
 }
 
 pub struct Summary {
@@ -107,6 +176,9 @@ pub fn generate(
             }
         }
     }
+
+    // AppDocumentationGenerator.GenerateOutput
+    document_apps(&ctx, &folder)?;
 
     if config.documentSolution && opts.full_documentation {
         std::fs::create_dir_all(&folder)?;
@@ -234,5 +306,30 @@ mod tests {
         assert!(vars.contains("<h3>EmailText</h3>"));
         let solution = std::fs::read_to_string(dir.join("solution-ContosoSchool.html")).unwrap();
         assert!(solution.contains("FlowDoc CreateTemplate/index-CreateTemplate.html"));
+
+        // Canvas app
+        let a = dir.join("AppDoc Contoso School");
+        for name in [
+            "index-Contoso-School.html",
+            "appdetails-Contoso-School.html",
+            "variables-Contoso-School.html",
+            "datasources-Contoso-School.html",
+            "datasource-Parents-Contoso-School.html",
+            "resources-Contoso-School.html",
+            "controls-Contoso-School.html",
+            "screen-Start-Screen-Contoso-School.html",
+            "resources/screen.png",
+            "ScreenNavigation.svg",
+            "ScreenNavigation.png",
+        ] {
+            assert!(a.join(name).exists(), "{name} is missing");
+        }
+        let start =
+            std::fs::read_to_string(a.join("screen-Start-Screen-Contoso-School.html")).unwrap();
+        assert!(start.contains("<h2 id=\"start-screen\">Start Screen</h2>"));
+        assert!(start.contains("class=\"color-swatch\""));
+        assert!(solution.contains("AppDoc Contoso School/index-Contoso-School.html"));
+        let comp = std::fs::read_to_string(dir.join("solution-components.svg")).unwrap();
+        assert!(comp.contains("Contoso School"));
     }
 }

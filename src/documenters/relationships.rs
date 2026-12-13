@@ -2,6 +2,7 @@
 //! which other components. Later stages add the flow, app, agent, MDA, BPF
 //! and desktop flow collectors.
 
+use crate::common::charset::get_safe_name;
 use std::collections::{HashMap, HashSet};
 
 use crate::context::Context;
@@ -55,7 +56,7 @@ pub fn analyze(ctx: &Context) -> (Vec<Relationship>, Vec<ComponentNode>) {
         add(node("Flow", &f.name));
     }
     for a in &ctx.apps {
-        add(node("Canvas App", a));
+        add(node("Canvas App", &a.name));
     }
     for (_, d) in &ctx.app_modules {
         add(node("Model-Driven App", d));
@@ -169,6 +170,72 @@ pub fn analyze(ctx: &Context) -> (Vec<Relationship>, Vec<ComponentNode>) {
         }
     }
 
+    // CollectAppRelationships
+    {
+        let mut flows_by_safe: HashMap<String, String> = HashMap::new();
+        for f in &ctx.flows {
+            flows_by_safe
+                .entry(get_safe_name(&f.name).to_lowercase())
+                .or_insert_with(|| f.name.clone());
+        }
+        let mut by_schema: HashMap<String, String> = HashMap::new();
+        let mut by_display: HashMap<String, String> = HashMap::new();
+        if let Some(c) = s.customizations.as_ref() {
+            for t in c.entities() {
+                let mut d = t.localized_name();
+                if d.is_empty() {
+                    d = t.name();
+                }
+                by_schema.insert(t.name().to_lowercase(), d.clone());
+                if !t.localized_name().is_empty() {
+                    by_display.insert(t.localized_name().to_lowercase(), d);
+                }
+            }
+        }
+        for app in &ctx.apps {
+            for ds in &app.data_sources {
+                if ds.is_sample()
+                    || ds.is_auxiliary()
+                    || ds.name.is_empty()
+                    || ds.kind == "CollectionDataSourceInfo"
+                {
+                    continue;
+                }
+                if ds.is_flow() {
+                    let name = flows_by_safe
+                        .get(&get_safe_name(&ds.name).to_lowercase())
+                        .cloned()
+                        .unwrap_or_else(|| ds.name.clone());
+                    rels.push(rel("Canvas App", &app.name, "Flow", &name, "calls flow"));
+                    continue;
+                }
+                let matched = ds
+                    .table_definition()
+                    .and_then(|info| {
+                        let logical = info.logical_name.clone().filter(|l| !l.is_empty())?;
+                        Some(
+                            by_schema
+                                .get(&logical.to_lowercase())
+                                .cloned()
+                                .unwrap_or_else(|| info.display_name.clone().unwrap_or(logical)),
+                        )
+                    })
+                    .or_else(|| by_schema.get(&ds.name.to_lowercase()).cloned())
+                    .or_else(|| by_display.get(&ds.name.to_lowercase()).cloned());
+                match matched {
+                    Some(t) => rels.push(rel("Canvas App", &app.name, "Table", &t, "data source")),
+                    None => rels.push(rel(
+                        "Canvas App",
+                        &app.name,
+                        "Data Source",
+                        &ds.name,
+                        "data source",
+                    )),
+                }
+            }
+        }
+    }
+
     // Table relationships
     if let Some(c) = s.customizations.as_ref() {
         let tables = c.entities();
@@ -215,10 +282,12 @@ pub fn analyze(ctx: &Context) -> (Vec<Relationship>, Vec<ComponentNode>) {
                 }
             }
         }
+    }
 
-        // NormalizeTableNames
-        let mut map: HashMap<String, String> = HashMap::new();
-        for t in tables {
+    // NormalizeTableNames
+    let mut map: HashMap<String, String> = HashMap::new();
+    if let Some(c) = s.customizations.as_ref() {
+        for t in c.entities() {
             let schema = t.name();
             let mut d = t.localized_name();
             if d.is_empty() {
@@ -232,31 +301,51 @@ pub fn analyze(ctx: &Context) -> (Vec<Relationship>, Vec<ComponentNode>) {
                 map.entry(set.to_lowercase()).or_insert(d);
             }
         }
-        for r in rels.iter_mut() {
-            if r.source_type == "Table"
-                && let Some(v) = map.get(&r.source_name.to_lowercase())
-            {
-                r.source_name = v.clone();
-            }
-            if r.target_type == "Table"
-                && let Some(v) = map.get(&r.target_name.to_lowercase())
-            {
-                r.target_name = v.clone();
-            }
-        }
-        let mut out = Vec::new();
-        let mut seen = HashSet::new();
-        for mut n in all {
-            if n.kind == "Table"
-                && let Some(v) = map.get(&n.name.to_lowercase())
-            {
-                n.name = v.clone();
-            }
-            if seen.insert(n.clone()) {
-                out.push(n);
-            }
-        }
-        return (rels, out);
     }
-    (rels, all)
+    // Source B: canvas app TableDefinition metadata, for tables not in the solution.
+    for app in &ctx.apps {
+        for ds in &app.data_sources {
+            let Some(info) = ds.table_definition() else {
+                continue;
+            };
+            let Some(display) = info.display_name.clone().filter(|d| !d.is_empty()) else {
+                continue;
+            };
+            if let Some(l) = info.logical_name.as_ref().filter(|l| !l.is_empty()) {
+                map.entry(l.to_lowercase())
+                    .or_insert_with(|| display.clone());
+            }
+            if let Some(e) = info.entity_set_name.as_ref().filter(|e| !e.is_empty()) {
+                map.entry(e.to_lowercase()).or_insert(display);
+            }
+        }
+    }
+    if map.is_empty() {
+        return (rels, all);
+    }
+    for r in rels.iter_mut() {
+        if r.source_type == "Table"
+            && let Some(v) = map.get(&r.source_name.to_lowercase())
+        {
+            r.source_name = v.clone();
+        }
+        if r.target_type == "Table"
+            && let Some(v) = map.get(&r.target_name.to_lowercase())
+        {
+            r.target_name = v.clone();
+        }
+    }
+    let mut out = Vec::new();
+    let mut seen = HashSet::new();
+    for mut n in all {
+        if n.kind == "Table"
+            && let Some(v) = map.get(&n.name.to_lowercase())
+        {
+            n.name = v.clone();
+        }
+        if seen.insert(n.clone()) {
+            out.push(n);
+        }
+    }
+    (rels, out)
 }

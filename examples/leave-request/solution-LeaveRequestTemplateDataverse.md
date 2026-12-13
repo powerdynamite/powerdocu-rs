@@ -4,7 +4,7 @@
 | -------------------------- | ----------------------------------------------------------------------------------- |
 | Status                     | Unmanaged                                                                           |
 | Version                    | 1.0.0.1                                                                             |
-| Documentation generated at | Sunday, December 13, 2026 7:01 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.2.0) |
+| Documentation generated at | Sunday, December 13, 2026 7:23 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.4.0) |
 
 ## Publisher Details
 
@@ -37,9 +37,9 @@ This solution contains the following components
 
 ### Canvas App
 
-| Canvas App                         |
-| ---------------------------------- |
-| Leave Request Template - Dataverse |
+| Canvas App                                                                                                                            |
+| ------------------------------------------------------------------------------------------------------------------------------------- |
+| [Leave Request Template - Dataverse](AppDoc%20Leave%20Request%20Template%20-%20Dataverse/index-Leave-Request-Template---Dataverse.md) |
 
 ### Model-Driven App
 

@@ -622,7 +622,7 @@ fn md_table_with_raw_header(h1: &str, h2_md: &str, rows: &[Vec<Vec<Inline>>]) ->
 // HTML
 // ---------------------------------------------------------------------------
 
-fn table_start(headers: &[&str]) -> String {
+pub(crate) fn table_start(headers: &[&str]) -> String {
     let mut s = String::from("<table>\n<thead><tr>\n");
     for h in headers {
         s.push_str(&format!("  <th>{}</th>\n", encode(h)));
@@ -630,7 +630,7 @@ fn table_start(headers: &[&str]) -> String {
     s.push_str("</tr></thead>\n<tbody>\n");
     s
 }
-fn table_row(cells: &[&str]) -> String {
+pub(crate) fn table_row(cells: &[&str]) -> String {
     let mut s = String::from("<tr>");
     for c in cells {
         s.push_str(&format!("<td>{}</td>", encode(c)));
@@ -638,7 +638,7 @@ fn table_row(cells: &[&str]) -> String {
     s.push_str("</tr>");
     s
 }
-fn table_row_raw(cells: &[&str]) -> String {
+pub(crate) fn table_row_raw(cells: &[&str]) -> String {
     let mut s = String::from("<tr>");
     for c in cells {
         s.push_str(&format!("<td>{c}</td>"));
@@ -646,12 +646,12 @@ fn table_row_raw(cells: &[&str]) -> String {
     s.push_str("</tr>");
     s
 }
-const TABLE_END: &str = "</tbody></table>";
+pub(crate) const TABLE_END: &str = "</tbody></table>";
 
-fn hlink(text: &str, href: &str) -> String {
+pub(crate) fn hlink(text: &str, href: &str) -> String {
     format!("<a href=\"{}\">{}</a>", encode(href), encode(text))
 }
-fn heading(level: u8, text: &str) -> String {
+pub(crate) fn heading(level: u8, text: &str) -> String {
     format!("<h{level}>{}</h{level}>\n", encode(text))
 }
 

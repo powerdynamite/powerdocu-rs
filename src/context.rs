@@ -12,7 +12,7 @@ pub struct Context {
     pub solution: Option<Solution>,
     pub flows: Vec<Flow>,
     /// Canvas app names (filled by the app documenter).
-    pub apps: Vec<String>,
+    pub apps: Vec<crate::entities::app::App>,
     /// Model-driven apps: (unique name, display name).
     pub app_modules: Vec<(String, String)>,
     /// Agents: (schema name, name).
@@ -65,15 +65,18 @@ impl Context {
             return self
                 .apps
                 .iter()
-                .find(|a| a.eq_ignore_ascii_case(&resolved))
-                .cloned()
+                .find(|a| a.name.eq_ignore_ascii_case(&resolved))
+                .map(|a| a.name.clone())
                 .unwrap_or(resolved);
         }
         schema_name.to_string()
     }
 
     pub fn app_by_name(&self, name: &str) -> Option<&String> {
-        self.apps.iter().find(|a| a.eq_ignore_ascii_case(name))
+        self.apps
+            .iter()
+            .find(|a| a.name.eq_ignore_ascii_case(name))
+            .map(|a| &a.name)
     }
 
     pub fn table_display_name(&self, schema_name: &str) -> String {

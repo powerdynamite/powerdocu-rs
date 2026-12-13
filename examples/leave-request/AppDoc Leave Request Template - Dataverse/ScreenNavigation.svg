@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="928pt" height="432pt" viewBox="0.00 0.00 928.40 432.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>Leave Request Template - Dataverse</title>
+<rect x="0" y="0" width="928.40" height="432.00" fill="white" stroke="none"/>
+<g id="edge1" class="edge"><title>Summary&#45;&#45;TabList1_6.Selected.Screen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M256.14,120.00C256.14,140.00 281.89,140.00 281.89,150.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="278.39,150.00 281.89,160.00 285.39,150.00 278.39,150.00"/>
+</g>
+<g id="edge2" class="edge"><title>Summary&#45;&#45;SuccessScreen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M273.76,120.00C273.76,140.00 440.40,140.00 440.40,150.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="436.90,150.00 440.40,160.00 443.90,150.00 436.90,150.00"/>
+</g>
+<g id="edge3" class="edge"><title>HistoryScreen&#45;&#45;TabList1_8.Selected.Screen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M343.66,44.00C343.66,64.00 105.60,64.00 105.60,74.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="102.10,74.00 105.60,84.00 109.10,74.00 102.10,74.00"/>
+</g>
+<g id="edge4" class="edge"><title>HistoryScreen&#45;&#45;EditScreen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M368.04,44.00C368.04,178.00 563.88,178.00 563.88,302.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="560.38,302.00 563.88,312.00 567.38,302.00 560.38,302.00"/>
+</g>
+<g id="edge5" class="edge"><title>ApprovalScreen&#45;&#45;TabList1_10.Selected.Screen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M554.06,44.00C554.06,64.00 818.88,64.00 818.88,74.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="815.38,74.00 818.88,84.00 822.38,74.00 815.38,74.00"/>
+</g>
+<g id="edge6" class="edge"><title>ApprovalScreen&#45;&#45;EditScreenApprovals</title>
+<path fill="none" stroke="black" stroke-width="1" d="M580.82,44.00C580.82,64.00 619.63,64.00 619.63,74.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="616.13,74.00 619.63,84.00 623.13,74.00 616.13,74.00"/>
+</g>
+<g id="edge7" class="edge"><title>SuccessScreen&#45;&#45;TabList1_9.Selected.Screen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M447.03,196.00C447.03,216.00 509.40,216.00 509.40,226.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="505.90,226.00 509.40,236.00 512.90,226.00 505.90,226.00"/>
+</g>
+<g id="edge8" class="edge"><title>SuccessScreen&#45;&#45;Landing</title>
+<path fill="none" stroke="black" stroke-width="1" d="M473.53,196.00C473.53,216.00 354.60,216.00 354.60,226.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="351.10,226.00 354.60,236.00 358.10,226.00 351.10,226.00"/>
+</g>
+<g id="edge9" class="edge"><title>Landing&#45;&#45;TabList1_4.Selected.Screen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M346.85,272.00C346.85,292.00 409.69,292.00 409.69,302.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="406.19,302.00 409.69,312.00 413.19,302.00 406.19,302.00"/>
+</g>
+<g id="edge10" class="edge"><title>Landing&#45;&#45;EditScreen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M362.35,272.00C362.35,292.00 583.72,292.00 583.72,302.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="580.22,302.00 583.72,312.00 587.22,302.00 580.22,302.00"/>
+</g>
+<g id="edge11" class="edge"><title>Type&#45;&#45;TabList1_5.Selected.Screen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M452.79,44.00C452.79,64.00 424.30,64.00 424.30,74.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="420.80,74.00 424.30,84.00 427.80,74.00 420.80,74.00"/>
+</g>
+<g id="edge12" class="edge"><title>Type&#45;&#45;Summary</title>
+<path fill="none" stroke="black" stroke-width="1" d="M465.39,44.00C465.39,64.00 264.95,64.00 264.95,74.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="261.45,74.00 264.95,84.00 268.45,74.00 261.45,74.00"/>
+</g>
+<g id="edge13" class="edge"><title>EditScreen&#45;&#45;TabList1_7.Selected.Screen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M583.72,348.00C583.72,368.00 464.20,368.00 464.20,378.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="460.70,378.00 464.20,388.00 467.70,378.00 460.70,378.00"/>
+</g>
+<g id="edge14" class="edge"><title>EditScreen&#45;&#45;SuccessScreen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M563.88,348.00C563.88,254.00 480.16,254.00 480.16,170.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="483.66,170.00 480.16,160.00 476.66,170.00 483.66,170.00"/>
+</g>
+<g id="edge15" class="edge"><title>EditScreenApprovals&#45;&#45;TabList1_11.Selected.Screen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M602.43,120.00C602.43,140.00 642.59,140.00 642.59,150.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="639.09,150.00 642.59,160.00 646.09,150.00 639.09,150.00"/>
+</g>
+<g id="edge16" class="edge"><title>EditScreenApprovals&#45;&#45;SuccessScreen</title>
+<path fill="none" stroke="black" stroke-width="1" d="M636.83,120.00C636.83,140.00 460.28,140.00 460.28,150.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="456.78,150.00 460.28,160.00 463.78,150.00 456.78,150.00"/>
+</g>
+<g id="node1" class="node"><title>Summary</title>
+<rect fill="none" stroke="black" stroke-width="1" x="227.20" y="84.00" width="75.50" height="36.00"/>
+<text text-anchor="middle" x="264.95" y="106.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Summary</text>
+</g>
+<g id="node2" class="node"><title>TabList1_6.Selected.Screen</title>
+<rect fill="none" stroke="black" stroke-width="1" x="184.29" y="160.00" width="195.20" height="36.00"/>
+<text text-anchor="middle" x="281.89" y="182.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">TabList1_6.Selected.Screen</text>
+</g>
+<g id="node3" class="node"><title>SuccessScreen</title>
+<rect fill="none" stroke="black" stroke-width="1" x="403.49" y="160.00" width="113.58" height="36.00"/>
+<text text-anchor="middle" x="460.28" y="182.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">SuccessScreen</text>
+</g>
+<g id="node4" class="node"><title>HistoryScreen</title>
+<rect fill="none" stroke="black" stroke-width="1" x="303.61" y="8.00" width="104.48" height="36.00"/>
+<text text-anchor="middle" x="355.85" y="30.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">HistoryScreen</text>
+</g>
+<g id="node5" class="node"><title>TabList1_8.Selected.Screen</title>
+<rect fill="none" stroke="black" stroke-width="1" x="8.00" y="84.00" width="195.20" height="36.00"/>
+<text text-anchor="middle" x="105.60" y="106.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">TabList1_8.Selected.Screen</text>
+</g>
+<g id="node6" class="node"><title>EditScreen</title>
+<rect fill="none" stroke="black" stroke-width="1" x="531.29" y="312.00" width="85.02" height="36.00"/>
+<text text-anchor="middle" x="573.80" y="334.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">EditScreen</text>
+</g>
+<g id="node7" class="node"><title>ApprovalScreen</title>
+<rect fill="none" stroke="black" stroke-width="1" x="510.09" y="8.00" width="114.70" height="36.00"/>
+<text text-anchor="middle" x="567.44" y="30.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">ApprovalScreen</text>
+</g>
+<g id="node8" class="node"><title>TabList1_10.Selected.Screen</title>
+<rect fill="none" stroke="black" stroke-width="1" x="717.36" y="84.00" width="203.04" height="36.00"/>
+<text text-anchor="middle" x="818.88" y="106.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">TabList1_10.Selected.Screen</text>
+</g>
+<g id="node9" class="node"><title>EditScreenApprovals</title>
+<rect fill="none" stroke="black" stroke-width="1" x="545.90" y="84.00" width="147.46" height="36.00"/>
+<text text-anchor="middle" x="619.63" y="106.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">EditScreenApprovals</text>
+</g>
+<g id="node10" class="node"><title>TabList1_9.Selected.Screen</title>
+<rect fill="none" stroke="black" stroke-width="1" x="411.80" y="236.00" width="195.20" height="36.00"/>
+<text text-anchor="middle" x="509.40" y="258.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">TabList1_9.Selected.Screen</text>
+</g>
+<g id="node11" class="node"><title>Landing</title>
+<rect fill="none" stroke="black" stroke-width="1" x="321.40" y="236.00" width="66.40" height="36.00"/>
+<text text-anchor="middle" x="354.60" y="258.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Landing</text>
+</g>
+<g id="node12" class="node"><title>TabList1_4.Selected.Screen</title>
+<rect fill="none" stroke="black" stroke-width="1" x="312.09" y="312.00" width="195.20" height="36.00"/>
+<text text-anchor="middle" x="409.69" y="334.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">TabList1_4.Selected.Screen</text>
+</g>
+<g id="node13" class="node"><title>Type</title>
+<rect fill="none" stroke="black" stroke-width="1" x="432.09" y="8.00" width="54.00" height="36.00"/>
+<text text-anchor="middle" x="459.09" y="30.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Type</text>
+</g>
+<g id="node14" class="node"><title>TabList1_5.Selected.Screen</title>
+<rect fill="none" stroke="black" stroke-width="1" x="326.70" y="84.00" width="195.20" height="36.00"/>
+<text text-anchor="middle" x="424.30" y="106.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">TabList1_5.Selected.Screen</text>
+</g>
+<g id="node15" class="node"><title>TabList1_7.Selected.Screen</title>
+<rect fill="none" stroke="black" stroke-width="1" x="366.60" y="388.00" width="195.20" height="36.00"/>
+<text text-anchor="middle" x="464.20" y="410.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">TabList1_7.Selected.Screen</text>
+</g>
+<g id="node16" class="node"><title>TabList1_11.Selected.Screen</title>
+<rect fill="none" stroke="black" stroke-width="1" x="541.07" y="160.00" width="203.04" height="36.00"/>
+<text text-anchor="middle" x="642.59" y="182.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">TabList1_11.Selected.Screen</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="92pt" height="128pt" viewBox="0.00 0.00 92.34 128.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>Prompt Manager</title>
+<rect x="0" y="0" width="92.34" height="128.00" fill="white" stroke="none"/>
+<g id="edge1" class="edge"><title>Landing&#45;&#45;MyProfile</title>
+<path fill="none" stroke="black" stroke-width="1" d="M46.17,44.00C46.17,64.00 37.26,64.00 37.26,74.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="33.76,74.00 37.26,84.00 40.76,74.00 33.76,74.00"/>
+</g>
+<g id="edge2" class="edge"><title>MyProfile&#45;&#45;MyProfile</title>
+<path fill="none" stroke="black" stroke-width="1" d="M46.17,120.00C46.17,102.00 55.08,102.00 55.08,94.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="58.58,94.00 55.08,84.00 51.58,94.00 58.58,94.00"/>
+</g>
+<g id="node1" class="node"><title>Landing</title>
+<rect fill="none" stroke="black" stroke-width="1" x="12.97" y="8.00" width="66.40" height="36.00"/>
+<text text-anchor="middle" x="46.17" y="30.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Landing</text>
+</g>
+<g id="node2" class="node"><title>MyProfile</title>
+<rect fill="none" stroke="black" stroke-width="1" x="8.00" y="84.00" width="76.34" height="36.00"/>
+<text text-anchor="middle" x="46.17" y="106.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">MyProfile</text>
+</g>
+</g>
+</svg>

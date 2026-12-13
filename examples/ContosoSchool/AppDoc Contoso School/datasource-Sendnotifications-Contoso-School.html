@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DataSource - Sendnotifications</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">Contoso School</div>
+<ul class="nav-list">
+  <li><a href="../solution-ContosoSchool.html">Solution</a></li>
+  <li><a href="index-Contoso-School.html">Overview</a></li>
+  <li><a href="appdetails-Contoso-School.html">App Details</a></li>
+  <li><a href="variables-Contoso-School.html">Variables</a></li>
+  <li><a href="datasources-Contoso-School.html">DataSources</a></li>
+  <li><a href="resources-Contoso-School.html">Resources</a></li>
+  <li><a href="controls-Contoso-School.html">Controls</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Power App Documentation - Contoso School</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>App Name</td><td>Contoso School</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 7:23 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.4.0)</td></tr></tbody></table>
+<h3>Sendnotifications</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Sendnotifications</td></tr><tr><td>Type</td><td>ServiceInfo</td></tr></tbody></table>
+<h4>DataSource Properties</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>ApiId</td><td>/providers/microsoft.powerapps/apis/shared_logicflows</td></tr><tr><td>FlowNameId</td><td>a4fc1521-d851-44e4-aa95-fe6c8a78235a</td></tr><tr><td>ServiceKind</td><td>ConnectedWadl</td></tr><tr><td>WadlMetadata</td><td>&quot;WadlXml&quot;: &quot;&lt;application xmlns:xml=&quot;http://www.w3.org/XML/1998/namespace&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:service=&quot;https://unitedstates-002.azure-apim.net/apim/logicflows&quot; xmlns:siena=&quot;http://schemas.microsoft.com/MicrosoftProjectSiena/WADL/2014/11&quot; siena:serviceId=&quot;Sendnotifications&quot; xmlns=&quot;http://wadl.dev.java.net/2009/02&quot;&gt;
+  &lt;doc title=&quot;Send notifications&quot; /&gt;
+  &lt;grammars&gt;
+    &lt;jsonTypes targetNamespace=&quot;https://unitedstates-002.azure-apim.net/apim/logicflows&quot; xmlns=&quot;http://schemas.microsoft.com/MicrosoftProjectSiena/WADL/2014/11&quot;&gt;
+      &lt;string name=&quot;ManualTriggerInput_text_1_def&quot; /&gt;
+      &lt;string name=&quot;ManualTriggerInput_text_2_def&quot; /&gt;
+      &lt;string name=&quot;ManualTriggerInput_text_4_def&quot; /&gt;
+      &lt;string name=&quot;ManualTriggerInput_text_5_def&quot; /&gt;
+      &lt;string name=&quot;ManualTriggerInput_text_def&quot; /&gt;
+      &lt;object name=&quot;ManualTriggerInput&quot;&gt;
+        &lt;property name=&quot;text_1&quot; type=&quot;string&quot; /&gt;
+        &lt;property name=&quot;text_2&quot; type=&quot;string&quot; /&gt;
+        &lt;property name=&quot;text_4&quot; type=&quot;string&quot; /&gt;
+        &lt;property name=&quot;text_5&quot; type=&quot;string&quot; /&gt;
+        &lt;property name=&quot;text&quot; type=&quot;string&quot; /&gt;
+      &lt;/object&gt;
+      &lt;object name=&quot;ResponseActionOutput&quot; /&gt;
+      &lt;object name=&quot;Run_responses_default_def&quot; /&gt;
+    &lt;/jsonTypes&gt;
+  &lt;/grammars&gt;
+  &lt;resources siena:authenticationProviderHref=&quot;#PowerAppAuth&quot; base=&quot;https://unitedstates-002.azure-apim.net/apim/logicflows&quot;&gt;
+    &lt;resource path=&quot;/{connectionId}/triggers/manual/run&quot;&gt;
+      &lt;param style=&quot;template&quot; name=&quot;connectionId&quot; type=&quot;xs:string&quot; required=&quot;true&quot; /&gt;
+      &lt;method siena:requiresAuthentication=&quot;true&quot; name=&quot;POST&quot; id=&quot;Run&quot;&gt;
+        &lt;doc title=&quot;Runs a logic flow trigger.&quot; /&gt;
+        &lt;request&gt;
+          &lt;param style=&quot;query&quot; name=&quot;api-version&quot; type=&quot;xs:string&quot; required=&quot;true&quot; fixed=&quot;2015-02-01-preview&quot;&gt;
+            &lt;doc title=&quot;The api version&quot; /&gt;
+          &lt;/param&gt;
+          &lt;representation mediaType=&quot;application/json&quot;&gt;
+            &lt;param style=&quot;plain&quot; name=&quot;text_1&quot; path=&quot;/text_1&quot; type=&quot;xs:string&quot; required=&quot;true&quot;&gt;
+              &lt;doc title=&quot;Email&quot; /&gt;
+            &lt;/param&gt;
+            &lt;param style=&quot;plain&quot; name=&quot;text_2&quot; path=&quot;/text_2&quot; type=&quot;xs:string&quot; required=&quot;true&quot;&gt;
+              &lt;doc title=&quot;SMS&quot; /&gt;
+            &lt;/param&gt;
+            &lt;param style=&quot;plain&quot; name=&quot;text_4&quot; path=&quot;/text_4&quot; type=&quot;xs:string&quot; required=&quot;true&quot;&gt;
+              &lt;doc title=&quot;SMS Content&quot; /&gt;
+            &lt;/param&gt;
+            &lt;param style=&quot;plain&quot; name=&quot;text_5&quot; path=&quot;/text_5&quot; type=&quot;xs:string&quot; required=&quot;true&quot;&gt;
+              &lt;doc title=&quot;Email Content&quot; /&gt;
+            &lt;/param&gt;
+            &lt;param style=&quot;plain&quot; name=&quot;text&quot; path=&quot;/text&quot; type=&quot;xs:string&quot; required=&quot;true&quot;&gt;
+              &lt;doc title=&quot;Channel&quot; /&gt;
+              &lt;option value=&quot;Email&quot; /&gt;
+              &lt;option value=&quot;SMS&quot; /&gt;
+              &lt;option value=&quot;Both&quot; /&gt;
+            &lt;/param&gt;
+          &lt;/representation&gt;
+        &lt;/request&gt;
+        &lt;response&gt;
+          &lt;representation mediaType=&quot;application/json&quot; element=&quot;service:ResponseActionOutput&quot; /&gt;
+        &lt;/response&gt;
+      &lt;/method&gt;
+    &lt;/resource&gt;
+  &lt;/resources&gt;
+  &lt;authenticationProviders xmlns=&quot;http://schemas.microsoft.com/MicrosoftProjectSiena/WADL/2014/11&quot;&gt;
+    &lt;connectionProvider id=&quot;PowerAppAuth&quot; siena:connectionProviderId=&quot;logicflows&quot; /&gt;
+  &lt;/authenticationProviders&gt;
+  &lt;template xmlns=&quot;http://schemas.microsoft.com/MicrosoftProjectSiena/WADL/2014/11&quot;&gt;
+    &lt;variable name=&quot;connectionId&quot;&gt;
+      &lt;modifyParams style=&quot;template&quot; name=&quot;connectionId&quot; attribute=&quot;fixed&quot; /&gt;
+    &lt;/variable&gt;
+  &lt;/template&gt;
+&lt;/application&gt;&quot;</td></tr><tr><td>WorkflowEntityId</td><td>d39d3846-cab6-ed11-83fe-000d3a9c5d17</td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>
