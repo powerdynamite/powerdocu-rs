@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>powerdocu-rs: Power Platform documentation in your browser</title>
+<meta name="description" content="Make documentation for Power Platform solutions (Markdown, HTML, Word) in your browser. A Rust and WebAssembly port of PowerDocu. Your file is not uploaded.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo">pd</span>
+    <div>
+      <h1>powerdocu-rs</h1>
+      <p class="tag">Power Platform documentation, made in your browser</p>
+    </div>
+  </div>
+  <p class="privacy"><strong>Private:</strong> your solution file stays on this computer. Nothing is uploaded.</p>
+</header>
+
+<main>
+  <section id="start" class="card">
+    <h2>1. Select a solution</h2>
+    <label id="drop" class="drop" tabindex="0">
+      <input id="file" type="file" accept=".zip,.msapp" hidden>
+      <span class="drop-main">Drop a solution <code>.zip</code> or canvas app <code>.msapp</code> here</span>
+      <span class="drop-sub">or click to select a file</span>
+      <span id="file-name" class="file-name"></span>
+    </label>
+    <p class="sample">No file? <button id="sample" type="button" class="link">Use the Contoso School sample</button> (PnP Power Platform samples, MIT).</p>
+
+    <h2>2. Select the output</h2>
+    <div class="options">
+      <fieldset>
+        <legend>Formats</legend>
+        <label><input type="checkbox" id="fmt-html" checked> HTML (preview here)</label>
+        <label><input type="checkbox" id="fmt-md" checked> Markdown</label>
+        <label><input type="checkbox" id="fmt-word" checked> Word (.docx)</label>
+      </fieldset>
+      <fieldset>
+        <legend>Options</legend>
+        <label><input type="checkbox" id="opt-toc"> Table of contents in Word documents</label>
+        <label><input type="checkbox" id="opt-default-columns"> Document default Dataverse columns</label>
+        <label><input type="checkbox" id="opt-default-values"> Canvas apps: show default values</label>
+        <label><input type="checkbox" id="opt-sort-flows"> Sort flows by name</label>
+        <label><input type="checkbox" id="opt-no-contact"> Leave out publisher e-mail and addresses</label>
+      </fieldset>
+    </div>
+    <button id="run" class="primary" type="button" disabled>Make documentation</button>
+    <p id="status" class="status" role="status"></p>
+    <details id="log-box" class="log-box">
+      <summary>Log</summary>
+      <pre id="log"></pre>
+    </details>
+  </section>
+
+  <section id="result" class="card" hidden>
+    <div class="result-head">
+      <h2>3. Documentation</h2>
+      <div class="actions">
+        <button id="download" class="primary" type="button">Download all (.zip)</button>
+      </div>
+    </div>
+    <p id="summary" class="summary"></p>
+    <div class="result-body">
+      <nav class="files" aria-label="Output files">
+        <div id="file-groups"></div>
+      </nav>
+      <div class="viewer">
+        <div class="viewer-bar">
+          <button id="back" type="button" disabled title="Back">&#8592;</button>
+          <span id="viewer-path" class="viewer-path"></span>
+          <button id="open-tab" type="button" title="Open in a new tab">Open in new tab</button>
+        </div>
+        <iframe id="preview" title="Preview" sandbox="allow-same-origin allow-popups"></iframe>
+        <pre id="text-preview" class="text-preview" hidden></pre>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>powerdocu-rs is a Rust port of <a href="https://github.com/modery/PowerDocu" rel="noopener">PowerDocu</a> by Rene Modery (MIT license).
+  Port by <a href="https://kaizenai.systems" rel="noopener">KaizenAI</a>. It runs as WebAssembly in your browser.
+  <span id="version"></span></p>
+</footer>
+</body>
+</html>

@@ -4,13 +4,17 @@ A Rust port of **[PowerDocu](https://github.com/modery/PowerDocu)** by Rene Mode
 
 All credit for the original tool, its parsing logic and its document structure goes to PowerDocu (MIT license). This port keeps the same output layout, the same command-line options and the same config file, and runs as one small binary on Windows, macOS and Linux without the .NET runtime.
 
-> **Status: work in progress.** The port is done in stages. Stages 1 to 6 (solution documentation, cloud flows, canvas apps, model-driven apps, process components, Copilot Studio agents and Word output) are complete, in Markdown, HTML and Word. See [Port status](#port-status).
+> **Status:** the port was done in stages. All 7 stages (solution documentation, cloud flows, canvas apps, model-driven apps, process components, Copilot Studio agents, Word output and a browser app) are complete. See [Port status](#port-status).
 
 ## Why a Rust port?
 
 - **One small binary**, no .NET runtime. Runs on Windows, macOS and Linux, and in CI pipelines.
 - **Fast.** A solution with 6 tables and its diagrams takes approximately 0.1 s.
 - **Browser version planned.** The same Rust code will run as WebAssembly in a web page, so the files stay on your computer.
+
+## Browser app
+
+The [`web`](web) folder is a browser version of powerdocu-rs. It is the same program, compiled to WebAssembly. Drop a solution file on the page, select the formats, and the documentation is made in the browser. The file is not uploaded. You can look at the HTML pages on the page and download all files as a .zip file. Build it with `./web/build.sh`.
 
 ## Use
 
@@ -126,7 +130,7 @@ PowerDocu uses Graphviz for its diagrams. powerdocu-rs uses the Graphviz `dot` p
 | 4 | Model-driven apps (site map, tables, forms, views, roles), business process flows (stages, steps, diagram), classic workflows (XAML steps, conditions, field values, diagram), desktop flows (Robin script actions, variables, subflows, diagrams), dataflows (queries, M code, mappings, refresh), AI models; their links in the component graph | Done |
 | 5 | Copilot Studio agents: overview, instructions, knowledge sources (with Dataverse tables and glossary), tools (connectors with OpenAPI definitions, flows, prompts, MCP servers), connected agents, topics with trigger phrases, variables and actions, topic flow diagrams (cards for messages, questions, conditions, adaptive cards and more), topic data flow diagram, entities, global variables with their use, settings; agent links in the component graph | Done |
 | 6 | Word (.docx) output for all document types: solution, web resources, cloud flows, canvas apps (main document and one document per screen), model-driven apps, business process flows, classic workflows, desktop flows, dataflows, AI models, agents; Word template (`-t`, .dotx/.docm), table of contents option, SVG diagrams with PNG copies | Done |
-| 7 | Browser app (WebAssembly) | Planned |
+| 7 | Browser app (WebAssembly): the same program runs in the browser, with preview and .zip download (replaces PowerDocu's Windows GUI). See [`web`](web) | Done |
 
 Differences from PowerDocu that are known:
 
