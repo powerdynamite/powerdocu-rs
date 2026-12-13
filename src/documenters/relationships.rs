@@ -82,10 +82,90 @@ pub fn analyze(ctx: &Context) -> (Vec<Relationship>, Vec<ComponentNode>) {
         let d = ctx.display_name_for_component(c);
         match c.kind.as_str() {
             "Workflow" | "Entity" | "Canvas App" | "AI Project" => {}
-            "Connector" | "Connection Reference" => add(node("Connector", &d)),
+            "Connector" | "Connection Reference" => add(node(
+                "Connector",
+                &crate::common::connectors::resolve_display_name(&d),
+            )),
             "Role" => add(node("Security Role", &d)),
             "Option Set" => add(node("Option Set", &d)),
             k => add(node(k, &d)),
+        }
+    }
+
+    // CollectFlowRelationships
+    let dataverse = |c: &str| {
+        c.eq_ignore_ascii_case("commondataserviceforapps")
+            || c.eq_ignore_ascii_case("commondataservice")
+    };
+    let table_display = |schema: &str| -> String {
+        match ctx
+            .tables()
+            .iter()
+            .find(|t| t.name().eq_ignore_ascii_case(schema))
+        {
+            Some(t) if !t.localized_name().is_empty() => t.localized_name(),
+            Some(t) => t.name(),
+            None => schema.to_string(),
+        }
+    };
+    for f in &ctx.flows {
+        for c in &f.connection_references {
+            if !c.name.is_empty() {
+                let cn = crate::common::connectors::resolve_display_name(&c.name);
+                rels.push(rel("Flow", &f.name, "Connector", &cn, "uses connector"));
+            }
+        }
+        let mut tables_added: HashSet<String> = HashSet::new();
+        for a in &f.actions.nodes {
+            if a.connection.is_empty() || !dataverse(&a.connection) {
+                continue;
+            }
+            if let Some(e) = super::flow::entity_name_from_inputs(&a.action_inputs)
+                && tables_added.insert(e.to_lowercase())
+            {
+                rels.push(rel(
+                    "Flow",
+                    &f.name,
+                    "Table",
+                    &table_display(&e),
+                    "uses table",
+                ));
+            }
+        }
+        if let Some(t) = &f.trigger
+            && dataverse(&t.connector)
+            && let Some(e) = super::flow::entity_name_from_inputs(&t.inputs)
+            && tables_added.insert(e.to_lowercase())
+        {
+            rels.push(rel(
+                "Flow",
+                &f.name,
+                "Table",
+                &table_display(&e),
+                "uses table",
+            ));
+        }
+        let mut child_added: HashSet<String> = HashSet::new();
+        for a in &f.actions.nodes {
+            if !a.kind.eq_ignore_ascii_case("Workflow") {
+                continue;
+            }
+            for inp in &a.action_inputs {
+                if !inp.operator.eq_ignore_ascii_case("host") {
+                    continue;
+                }
+                let Some(r) = inp
+                    .child_str("workflowReferenceName")
+                    .filter(|r| !r.is_empty())
+                else {
+                    continue;
+                };
+                if let Some(child) = ctx.flow_name_by_id(r).filter(|c| !c.is_empty())
+                    && child_added.insert(child.to_lowercase())
+                {
+                    rels.push(rel("Flow", &f.name, "Flow", &child, "calls flow"));
+                }
+            }
         }
     }
 

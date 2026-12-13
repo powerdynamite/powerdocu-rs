@@ -1,5 +1,8 @@
 pub mod component_graph;
 pub mod dataverse_graph;
+pub mod expr_html;
+pub mod flow;
+pub mod flow_graph;
 pub mod form_svg;
 pub mod relationships;
 pub mod solution;

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Action: Create_Completion_Email_Both</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">CreateTemplate</div>
+<ul class="nav-list">
+  <li><a href="../../solution-ContosoSchool.html">Solution</a></li>
+  <li><a href="../index-CreateTemplate.html">Overview</a></li>
+  <li><a href="../connections-CreateTemplate.html">Connection References</a></li>
+  <li><a href="../variables-CreateTemplate.html">Variables</a></li>
+  <li><a href="../triggersactions-CreateTemplate.html">Triggers &amp; Actions</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Flow Documentation - CreateTemplate</h1>
+<table>
+<thead><tr>
+  <th>Flow Name</th>
+  <th>CreateTemplate</th>
+</tr></thead>
+<tbody>
+<tr><td>Flow Name</td><td>CreateTemplate</td></tr><tr><td>Flow ID</td><td>FA603440-CAB6-ED11-83FE-000D3A9C5D17</td></tr><tr><td>Flow Type</td><td>Cloud Flow</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 7:01 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.2.0)</td></tr><tr><td>Number of Variables</td><td>2</td></tr><tr><td>Number of Actions</td><td>21</td></tr></tbody></table>
+<h2>Create_Completion_Email_Both</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Create_Completion_Email_Both</td></tr><tr><td>Type</td><td>OpenApiConnection</td></tr><tr><td>Connection</td><td><a href="https://docs.microsoft.com/connectors/commondataserviceforapps">Microsoft Dataverse</a></td></tr></tbody></table>
+<h3>Inputs</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>metadata</td><td><table class="expression-table"><tr><td>flowSystemMetadata</td><td><table class="expression-table"><tr><td>portalOperationApiDisplayNameOverride</td><td><code>AI Builder</code></td></tr><tr><td>portalOperationApiTierOverride</td><td><code>Standard</code></td></tr><tr><td>portalOperationBrandColorOverride</td><td><code>#0A76C4</code></td></tr><tr><td>portalOperationGroup</td><td><code>aibuilder</code></td></tr><tr><td>portalOperationIconOverride</td><td><code>https://content.powerapps.com/resource/makerx/static/pauto/images/designeroperations/aiBuilderNew.51dbdb6b.png</code></td></tr><tr><td>portalOperationId</td><td><code>aibuilderpredict_gptpromptengineering</code></td></tr></table></td></tr></table></td></tr><tr><td>host</td><td><table class="expression-table"><tr><td>connectionName</td><td><code>shared_commondataserviceforapps</code></td></tr><tr><td>operationId</td><td><code>aibuilderpredict_gptpromptengineering</code></td></tr><tr><td>apiId</td><td><code>/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps</code></td></tr></table></td></tr><tr><td>parameters</td><td><table class="expression-table"><tr><td>item/requestv2/prompt</td><td><code>@concat(outputs(&#39;Email_Both&#39;),outputs(&#39;Compose_Description&#39;))</code></td></tr><tr><td>item/requestv2/parameters</td><td><code>{
+  &quot;best_of&quot;: 1,
+  &quot;frequency_penalty&quot;: 0,
+  &quot;max_tokens&quot;: 500,
+  &quot;presence_penalty&quot;: 0,
+  &quot;temperature&quot;: 0.5,
+  &quot;top_p&quot;: 0.5
+}</code></td></tr></table></td></tr><tr><td>authentication</td><td><code>@parameters(&#39;$authentication&#39;)</code></td></tr></tbody></table>
+<h3>Next Action(s) Conditions</h3>
+<table>
+<thead><tr>
+  <th>Next Action</th>
+</tr></thead>
+<tbody>
+<tr><td><a href="Set_variable_Email_Both.html">Set_variable_Email_Both [Succeeded]</a></td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

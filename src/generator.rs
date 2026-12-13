@@ -10,7 +10,10 @@ use crate::common::charset::get_safe_name;
 use crate::common::config::Config;
 use crate::common::source::{SolutionFiles, bytes_to_string};
 use crate::context::Context;
-use crate::documenters::{component_graph, dataverse_graph, solution, webresources};
+use crate::documenters::{
+    component_graph, dataverse_graph, flow, flow_graph, solution, webresources,
+};
+use crate::entities::flow::FlowType;
 use crate::entities::flow::{ModernFlowType, parse_flow};
 use crate::entities::solution::parse_solution;
 
@@ -82,6 +85,28 @@ pub fn generate(
     let ctx = parse(&files, config.clone(), opts.full_documentation)?;
     let folder = solution_base_path(input, output);
     let s = ctx.solution.as_ref().unwrap();
+
+    // FlowDocumentationGenerator.GenerateOutput
+    if config.documentFlows {
+        for f in ctx
+            .flows
+            .iter()
+            .filter(|f| matches!(f.flow_type, FlowType::CloudFlow | FlowType::Unknown))
+        {
+            let content = flow::Content::new(&ctx, f, &folder);
+            if let Err(e) = flow_graph::build(f, &content.folder) {
+                eprintln!("Could not create the graphs for flow {}: {e}", f.name);
+            }
+            if opts.full_documentation {
+                if config.markdown() {
+                    flow::write_markdown(&content)?;
+                }
+                if config.html() {
+                    flow::write_html(&content)?;
+                }
+            }
+        }
+    }
 
     if config.documentSolution && opts.full_documentation {
         std::fs::create_dir_all(&folder)?;
@@ -181,5 +206,33 @@ mod tests {
         assert!(dir.join("solution-ContosoSchool.md").exists());
         assert!(!dir.join("solution-ContosoSchool.html").exists());
         assert!(dir.join("Dataverse").is_dir());
+    }
+
+    #[test]
+    fn flow_documentation() {
+        let dir = run("ContosoSchool.zip", "HTML");
+        let f = dir.join("FlowDoc CreateTemplate");
+        for name in [
+            "index-CreateTemplate.html",
+            "connections-CreateTemplate.html",
+            "variables-CreateTemplate.html",
+            "triggersactions-CreateTemplate.html",
+            "actions/Trigger.html",
+            "actions/Switch.html",
+            "actions/style.css",
+            "flow.svg",
+            "flow.png",
+            "flow-detailed.svg",
+            "flow-detailed.png",
+        ] {
+            assert!(f.join(name).exists(), "{name} is missing");
+        }
+        let sw = std::fs::read_to_string(f.join("actions/Switch.html")).unwrap();
+        assert!(sw.contains("<h3>Switch Actions</h3>"));
+        assert!(sw.contains("<td>Email</td><td><a href=\"ScopeEmail.html\">ScopeEmail</a></td>"));
+        let vars = std::fs::read_to_string(f.join("variables-CreateTemplate.html")).unwrap();
+        assert!(vars.contains("<h3>EmailText</h3>"));
+        let solution = std::fs::read_to_string(dir.join("solution-ContosoSchool.html")).unwrap();
+        assert!(solution.contains("FlowDoc CreateTemplate/index-CreateTemplate.html"));
     }
 }

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="356pt" height="156pt" viewBox="0 0 355.6 155.5" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>IncidentAssignment</title>
+<rect width="100%" height="100%" fill="white"/>
+<g class="node"><rect x="8.0" y="8.0" width="339.6" height="33.5" rx="6" fill="white" stroke="#0077ff" stroke-width="2"/>
+<text x="16.0" y="30.0" font-family="Helvetica,Arial,sans-serif" font-size="14">When_a_row_is_added-_modified_or_deleted</text>
+</g>
+<g class="cluster"><rect x="50.9" y="77.5" width="253.9" height="70.0" fill="#ffffff" stroke="#000090"/></g>
+<g class="node"><rect x="62.9" y="89.5" width="229.9" height="46.0" rx="6" fill="white" stroke="#8c6cff" stroke-width="2"/>
+<text x="70.9" y="111.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Switch</text>
+<text x="70.9" y="126.0" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#333333">(@triggerOutputs()?[&#39;body/csa_severity&#39;] )</text>
+</g>
+<g class="edge"><path d="M177.8,41.5 C177.8,55.0 177.8,55.0 177.8,68.5" fill="none" stroke="black"/><polygon points="173.8,68.5 181.8,68.5 177.8,76.5" fill="black" stroke="black"/></g>
+</svg>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trigger - Sendnotifications</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">Sendnotifications</div>
+<ul class="nav-list">
+  <li><a href="../../solution-ContosoSchool.html">Solution</a></li>
+  <li><a href="../index-Sendnotifications.html">Overview</a></li>
+  <li><a href="../connections-Sendnotifications.html">Connection References</a></li>
+  <li><a href="../variables-Sendnotifications.html">Variables</a></li>
+  <li><a href="../triggersactions-Sendnotifications.html">Triggers &amp; Actions</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Flow Documentation - Sendnotifications</h1>
+<table>
+<thead><tr>
+  <th>Flow Name</th>
+  <th>Sendnotifications</th>
+</tr></thead>
+<tbody>
+<tr><td>Flow Name</td><td>Sendnotifications</td></tr><tr><td>Flow ID</td><td>D39D3846-CAB6-ED11-83FE-000D3A9C5D17</td></tr><tr><td>Flow Type</td><td>Cloud Flow</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 7:01 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.2.0)</td></tr><tr><td>Number of Variables</td><td>0</td></tr><tr><td>Number of Actions</td><td>6</td></tr></tbody></table>
+<h2>Trigger</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>manual</td></tr><tr><td>Type</td><td>Request</td></tr></tbody></table>
+<h3>Inputs Details</h3>
+<table class="expression-table"><tr><td>schema</td><td><table class="expression-table"><tr><td>type</td><td><code>object</code></td></tr><tr><td>properties</td><td><table class="expression-table"><tr><td>text</td><td><table class="expression-table"><tr><td>description</td><td><code>Please enter your input</code></td></tr><tr><td>enum</td><td>Email<br/>SMS<br/>Both<br/></td></tr><tr><td>title</td><td><code>Channel</code></td></tr><tr><td>type</td><td><code>string</code></td></tr><tr><td>x-ms-content-hint</td><td><code>TEXT</code></td></tr><tr><td>x-ms-dynamically-added</td><td><code>True</code></td></tr></table></td></tr><tr><td>text_1</td><td><table class="expression-table"><tr><td>description</td><td><code>Please enter your input</code></td></tr><tr><td>title</td><td><code>Email</code></td></tr><tr><td>type</td><td><code>string</code></td></tr><tr><td>x-ms-content-hint</td><td><code>TEXT</code></td></tr><tr><td>x-ms-dynamically-added</td><td><code>True</code></td></tr></table></td></tr><tr><td>text_2</td><td><table class="expression-table"><tr><td>description</td><td><code>Please enter your input</code></td></tr><tr><td>title</td><td><code>SMS</code></td></tr><tr><td>type</td><td><code>string</code></td></tr><tr><td>x-ms-content-hint</td><td><code>TEXT</code></td></tr><tr><td>x-ms-dynamically-added</td><td><code>True</code></td></tr></table></td></tr><tr><td>text_4</td><td><table class="expression-table"><tr><td>description</td><td><code>Please enter your input</code></td></tr><tr><td>title</td><td><code>SMS Content</code></td></tr><tr><td>type</td><td><code>string</code></td></tr><tr><td>x-ms-content-hint</td><td><code>TEXT</code></td></tr><tr><td>x-ms-dynamically-added</td><td><code>True</code></td></tr></table></td></tr><tr><td>text_5</td><td><table class="expression-table"><tr><td>description</td><td><code>Please enter your input</code></td></tr><tr><td>title</td><td><code>Email Content</code></td></tr><tr><td>type</td><td><code>string</code></td></tr><tr><td>x-ms-content-hint</td><td><code>TEXT</code></td></tr><tr><td>x-ms-dynamically-added</td><td><code>True</code></td></tr></table></td></tr></table></td></tr><tr><td>required</td><td>text_1<br/>text_2<br/>text_4<br/>text_5<br/>text<br/></td></tr></table></td></tr></table>
+<h3>Other Trigger Properties</h3>
+<table class="expression-table"><tr><td>metadata</td><td><table class="expression-table"><tr><td>operationMetadataId</td><td><code>7fb669d8-77a6-42a8-90de-5e1e3de43ea9</code></td></tr></table></td></tr><tr><td>kind</td><td>PowerAppV2</td></tr></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

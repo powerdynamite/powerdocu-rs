@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="279pt" height="503pt" viewBox="0 0 279.0 503.0" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>CreateTemplate</title>
+<rect width="100%" height="100%" fill="white"/>
+<g class="node"><rect x="101.5" y="8.0" width="76.0" height="33.5" rx="6" fill="white" stroke="#0077ff" stroke-width="2"/>
+<text x="109.5" y="30.0" font-family="Helvetica,Arial,sans-serif" font-size="14">manual</text>
+</g>
+<g class="node"><rect x="25.6" y="77.5" width="227.7" height="33.5" rx="6" fill="white" stroke="#770bd6" stroke-width="2"/>
+<text x="33.6" y="99.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Initialize_variable_EmailText</text>
+</g>
+<g class="node"><rect x="29.0" y="147.0" width="221.0" height="33.5" rx="6" fill="white" stroke="#770bd6" stroke-width="2"/>
+<text x="37.0" y="169.0" font-family="Helvetica,Arial,sans-serif" font-size="14">Initialize_variable_SMSText</text>
+</g>
+<g class="node"><rect x="53.0" y="216.5" width="173.0" height="33.5" rx="6" fill="white" stroke="#8c6cff" stroke-width="2"/>
+<text x="61.0" y="238.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Compose_Description</text>
+</g>
+<g class="cluster"><rect x="54.3" y="286.0" width="170.3" height="70.0" fill="#ffffff" stroke="#000090"/></g>
+<g class="node"><rect x="66.3" y="298.0" width="146.3" height="46.0" rx="6" fill="white" stroke="#8c6cff" stroke-width="2"/>
+<text x="74.3" y="320.0" font-family="Helvetica,Arial,sans-serif" font-size="14">Switch</text>
+<text x="74.3" y="334.5" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#333333">(@triggerBody()[&#39;text_1&#39;] )</text>
+</g>
+<g class="node"><rect x="75.0" y="392.0" width="129.0" height="33.5" rx="6" fill="white" stroke="#8c6cff" stroke-width="2"/>
+<text x="83.0" y="414.0" font-family="Helvetica,Arial,sans-serif" font-size="14">Compose_GUID</text>
+</g>
+<g class="node"><rect x="8.0" y="461.5" width="263.0" height="33.5" rx="6" fill="white" stroke="blue" stroke-width="2"/>
+<text x="16.0" y="483.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Respond_to_a_PowerApp_or_flow</text>
+</g>
+<g class="edge"><path d="M139.5,250.0 C139.5,263.5 139.5,263.5 139.5,277.0" fill="none" stroke="black"/><polygon points="135.5,277.0 143.5,277.0 139.5,285.0" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M139.5,180.5 C139.5,194.0 139.5,194.0 139.5,207.5" fill="none" stroke="black"/><polygon points="135.5,207.5 143.5,207.5 139.5,215.5" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M139.5,425.5 C139.5,439.0 139.5,439.0 139.5,452.5" fill="none" stroke="black"/><polygon points="135.5,452.5 143.5,452.5 139.5,460.5" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M139.5,356.0 C139.5,369.5 139.5,369.5 139.5,383.0" fill="none" stroke="black"/><polygon points="135.5,383.0 143.5,383.0 139.5,391.0" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M139.5,111.0 C139.5,124.5 139.5,124.5 139.5,138.0" fill="none" stroke="black"/><polygon points="135.5,138.0 143.5,138.0 139.5,146.0" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M139.5,41.5 C139.5,55.0 139.5,55.0 139.5,68.5" fill="none" stroke="black"/><polygon points="135.5,68.5 143.5,68.5 139.5,76.5" fill="black" stroke="black"/></g>
+</svg>

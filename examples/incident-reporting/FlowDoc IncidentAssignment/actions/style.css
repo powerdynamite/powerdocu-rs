@@ -1,0 +1,297 @@
+/* PowerDocu HTML Documentation Stylesheet
+   Replace this file to change the visual appearance of the generated documentation. */
+
+:root {
+    --color-primary: #0078d4;
+    --color-primary-dark: #005a9e;
+    --color-bg: #ffffff;
+    --color-bg-alt: #f5f6fa;
+    --color-sidebar: #1e1e2e;
+    --color-sidebar-text: #cdd6f4;
+    --color-sidebar-hover: #313244;
+    --color-text: #1e1e2e;
+    --color-text-light: #585b70;
+    --color-border: #e0e0e0;
+    --color-success: #ccffcc;
+    --color-danger: #ffcccc;
+    --radius: 8px;
+    --shadow: 0 1px 3px rgba(0,0,0,0.08);
+    --font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    --font-mono: 'Cascadia Code', 'Fira Code', 'Consolas', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: var(--font-family);
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text);
+    background: var(--color-bg);
+}
+
+/* Page layout */
+.page-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar navigation */
+.sidebar {
+    width: 260px;
+    min-width: 260px;
+    background: var(--color-sidebar);
+    color: var(--color-sidebar-text);
+    padding: 1.5rem 0;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.sidebar .nav-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 0 1.25rem 1rem;
+    color: #fff;
+    border-bottom: 1px solid var(--color-sidebar-hover);
+    margin-bottom: 0.5rem;
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+}
+
+.nav-list li a {
+    display: block;
+    padding: 0.5rem 1.25rem;
+    color: var(--color-sidebar-text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: background 0.15s, color 0.15s;
+    border-left: 3px solid transparent;
+}
+
+.nav-list li a:hover,
+.nav-list li a.active {
+    background: var(--color-sidebar-hover);
+    color: #fff;
+    border-left-color: var(--color-primary);
+}
+
+/* Collapsible parent items */
+.nav-parent-row {
+    display: flex;
+    align-items: center;
+}
+
+.nav-parent-row a {
+    flex: 1;
+    display: block;
+    padding: 0.5rem 1.25rem;
+    color: var(--color-sidebar-text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: background 0.15s, color 0.15s;
+    border-left: 3px solid transparent;
+}
+
+.nav-parent-row a:hover {
+    background: var(--color-sidebar-hover);
+    color: #fff;
+    border-left-color: var(--color-primary);
+}
+
+.nav-toggle {
+    background: none;
+    border: none;
+    color: var(--color-sidebar-text);
+    cursor: pointer;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+
+.nav-toggle:hover {
+    color: #fff;
+}
+
+.nav-parent.collapsed .nav-toggle {
+    transform: rotate(-90deg);
+}
+
+.nav-children {
+    list-style: none;
+    padding: 0;
+    overflow: hidden;
+}
+
+.nav-parent.collapsed > .nav-children {
+    display: none;
+}
+
+/* Sub-level indentation */
+.nav-list li.nav-sub-1 > a,
+.nav-children > li.nav-sub-1 > a {
+    padding-left: 2.25rem;
+    font-size: 0.84rem;
+}
+
+.nav-list li.nav-sub-2 > a,
+.nav-children > li.nav-sub-2 > a {
+    padding-left: 3.25rem;
+    font-size: 0.8rem;
+}
+
+/* Nested parent rows at sub-level */
+.nav-children > li.nav-parent > .nav-parent-row > a {
+    padding-left: 2.25rem;
+    font-size: 0.84rem;
+}
+
+/* Main content area */
+.content {
+    flex: 1;
+    padding: 2rem 3rem;
+    max-width: 1100px;
+}
+
+h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--color-primary-dark);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--color-primary);
+}
+
+h2 {
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--color-text);
+    margin: 1.75rem 0 0.75rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 1.25rem 0 0.5rem;
+}
+
+h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 1rem 0 0.5rem;
+}
+
+p { margin-bottom: 0.75rem; }
+
+a { color: var(--color-primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.75rem 0 1.25rem;
+    background: var(--color-bg);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+thead {
+    background: var(--color-primary);
+    color: #fff;
+}
+
+th {
+    padding: 0.6rem 0.85rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+td {
+    padding: 0.55rem 0.85rem;
+    border-bottom: 1px solid var(--color-border);
+    vertical-align: top;
+    font-size: 0.9rem;
+}
+
+tbody tr:nth-child(even) { background: var(--color-bg-alt); }
+tbody tr:hover { background: #eef2ff; }
+
+/* Nested expression tables */
+table.expression-table {
+    box-shadow: none;
+    margin: 0.25rem 0;
+    font-size: 0.85rem;
+}
+
+table.expression-table thead { background: var(--color-text-light); }
+
+/* Code blocks */
+code {
+    font-family: var(--font-mono);
+    font-size: 0.85em;
+    background: var(--color-bg-alt);
+    padding: 0.15em 0.4em;
+    border-radius: 4px;
+    border: 1px solid var(--color-border);
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+}
+
+img.icon-inline {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+    border-radius: 0;
+}
+
+/* Lists */
+ul, ol {
+    padding-left: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+li { margin-bottom: 0.25rem; }
+
+/* Color preview swatch */
+.color-swatch {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    vertical-align: middle;
+    margin-right: 0.35rem;
+}
+
+/* Changed defaults highlight */
+.changed-value { background-color: var(--color-success); padding: 0.2rem 0.4rem; border-radius: 4px; }
+.default-value { background-color: var(--color-danger); padding: 0.2rem 0.4rem; border-radius: 4px; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .page-wrapper { flex-direction: column; }
+    .sidebar {
+        width: 100%;
+        min-width: 100%;
+        height: auto;
+        position: relative;
+    }
+    .content { padding: 1rem; }
+}

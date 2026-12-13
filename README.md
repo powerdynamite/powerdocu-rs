@@ -4,7 +4,7 @@ A Rust port of **[PowerDocu](https://github.com/modery/PowerDocu)** by Rene Mode
 
 All credit for the original tool, its parsing logic and its document structure goes to PowerDocu (MIT license). This port keeps the same output layout, the same command-line options and the same config file, and runs as one small binary on Windows, macOS and Linux without the .NET runtime.
 
-> **Status: work in progress.** The port is done in stages. Stage 1 (solution documentation in Markdown and HTML) is complete. See [Port status](#port-status).
+> **Status: work in progress.** The port is done in stages. Stage 1 (solution documentation) and stage 2 (cloud flows) are complete, in Markdown and HTML. See [Port status](#port-status).
 
 ## Why a Rust port?
 
@@ -55,17 +55,22 @@ The same layout as PowerDocu ([OUTPUT-STRUCTURE.MD](https://github.com/modery/Po
 ├── WebResources/                   one page per script or markup file, image files
 ├── Dataverse/                      form wireframes (.svg and .png)
 ├── Resources/                      security role access level icons
+├── FlowDoc <flow name>/            one folder per cloud flow:
+│   ├── index-<flow>.md / .html     overview with flow.svg and flow-detailed.svg
+│   ├── connections-, variables-, triggersactions-<flow>.md / .html
+│   └── actions/                    one page per action, and the trigger page
 ├── dataverse.svg / .png            table relationship diagram
 ├── solution-components.svg / .png  solution component relationship diagram
 ├── style.css                       HTML stylesheet (the same as PowerDocu)
 └── .order                          page order for Azure DevOps wikis
 ```
 
-The [`examples`](examples) folder has the output for three public [PnP Power Platform samples](https://github.com/pnp/powerplatform-samples) (MIT license):
+The [`examples`](examples) folder has the output for four public [PnP Power Platform samples](https://github.com/pnp/powerplatform-samples) (MIT license):
 
 - [Leave Request](examples/leave-request/solution-LeaveRequestTemplateDataverse.md): 6 tables, lookups, forms, views
 - [Prompt Manager](examples/PromptManager_1_0_0_6_managed/solution-PromptManager.md): security roles, managed solution
-- [Incident Reporting](examples/incident-reporting/solution-IncidentReporting.md): option sets, environment variables, forms
+- [Incident Reporting](examples/incident-reporting/solution-IncidentReporting.md): option sets, environment variables, forms, a cloud flow with a switch ([flow](examples/incident-reporting/FlowDoc%20IncidentAssignment/index-IncidentAssignment.md))
+- [Contoso School](examples/ContosoSchool/solution-ContosoSchool.md): cloud flows with variables, scopes and a switch ([flow](examples/ContosoSchool/FlowDoc%20CreateTemplate/index-CreateTemplate.md))
 
 ### Diagrams
 
@@ -76,7 +81,7 @@ PowerDocu uses Graphviz for its diagrams. powerdocu-rs uses the Graphviz `dot` p
 | Stage | Content | Status |
 |---|---|---|
 | 1 | Solution page (Markdown + HTML): publisher, statistics, environment variables, security roles, tables with columns, forms (wireframes) and views, option sets, workflows, AI models, web resources, command bar buttons, setting definitions, formulas, dependencies; Dataverse and component graphs; PowerDocu CLI options and config file | Done |
-| 2 | Cloud flows: overview, connections, variables, triggers and actions, flow diagrams | Planned |
+| 2 | Cloud flows: overview, connections, variables, trigger and action pages with inputs and expressions, run-after conditions, top-level and detailed flow diagrams; flow links in the component graph | Done |
 | 3 | Canvas apps (.msapp): screens, controls, properties, variables, data sources, resources | Planned |
 | 4 | Model-driven apps, business process flows, classic workflows, desktop flows, dataflows, AI models | Planned |
 | 5 | Copilot Studio agents | Planned |
@@ -85,7 +90,10 @@ PowerDocu uses Graphviz for its diagrams. powerdocu-rs uses the Graphviz `dot` p
 
 Differences from PowerDocu that are known:
 
-- The built-in diagram layout is not the same as Graphviz when Graphviz is not installed.
+- The built-in diagram layout is not the same as Graphviz when Graphviz is not installed. For flows it draws the same cards, container boxes and yes/no branches from top to bottom.
+- Connector names come from the connector list that PowerDocu ships. Connector icons are used if PowerDocu's icon folder exists (`%APPDATA%\PowerDocu\ConnectorIcons`, on Linux and macOS `~/.config/PowerDocu/ConnectorIcons`). The `-i` icon download is not ported yet.
+- Text values that look like dates stay as they are in the flow definition (PowerDocu changes them to the local date format).
+- The trigger page HTML closes its tables correctly (PowerDocu writes one `</table>` too many for some inputs).
 - Text in Markdown tables is escaped and padded in the same way as PowerDocu's Markdown library, but the files are not identical byte by byte.
 
 ## Build

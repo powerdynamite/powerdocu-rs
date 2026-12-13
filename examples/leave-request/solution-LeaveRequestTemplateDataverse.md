@@ -4,7 +4,7 @@
 | -------------------------- | ----------------------------------------------------------------------------------- |
 | Status                     | Unmanaged                                                                           |
 | Version                    | 1.0.0.1                                                                             |
-| Documentation generated at | Sunday, December 13, 2026 6:37 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.2.0) |
+| Documentation generated at | Sunday, December 13, 2026 7:01 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.2.0) |
 
 ## Publisher Details
 

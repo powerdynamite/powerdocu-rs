@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solution - ContosoSchool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">ContosoSchool</div>
+<ul class="nav-list">
+  <li><a href="solution-ContosoSchool.html">Solution Overview</a></li>
+  <li><a href="solution-ContosoSchool.html#publisher-details">Publisher Details</a></li>
+  <li><a href="solution-ContosoSchool.html#statistics">Statistics</a></li>
+  <li class="nav-parent collapsed">
+    <div class="nav-parent-row"><a href="solution-ContosoSchool.html#solution-components">Solution Components</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+    <ul class="nav-children">
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-ContosoSchool.html#canvas-app">Canvas App</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-ContosoSchool.html#comp-contoso-school">Contoso School</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-ContosoSchool.html#environment-variables">Environment Variables</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-ContosoSchool.html#envvar-acs_azurecommunicationservicesemail">Azure Communication Services Email</a></li>
+          <li class="nav-sub-2"><a href="solution-ContosoSchool.html#envvar-acs_azurecommunicationservicesphonenumber">Azure Communication Services Phone Number</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-ContosoSchool.html#tables">Tables</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-ContosoSchool.html#table-cr6fd_parents">Parents</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-ContosoSchool.html#workflow">Workflow</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-ContosoSchool.html#comp-createtemplate-manual-request-cloud-flow">CreateTemplate (manual: Request) [Cloud Flow]</a></li>
+          <li class="nav-sub-2"><a href="solution-ContosoSchool.html#comp-sendnotifications-manual-request-cloud-flow">Sendnotifications (manual: Request) [Cloud Flow]</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li><a href="solution-ContosoSchool.html#component-relationships">Component Relationships</a></li>
+  <li><a href="solution-ContosoSchool.html#dependencies">Dependencies</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>ContosoSchool</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Status</td><td>Unmanaged</td></tr><tr><td>Version</td><td>1.1.1.0</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 7:01 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.2.0)</td></tr></tbody></table>
+<h2 id="publisher-details">Publisher Details</h2>
+<table>
+<thead><tr>
+  <th>Publisher</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>dademath</td></tr><tr><td>Email</td><td></td></tr><tr><td>CustomizationPrefix</td><td>acs</td></tr><tr><td>CustomizationOptionValuePrefix</td><td>40091</td></tr><tr><td>SupportingWebsiteUrl</td><td></td></tr></tbody></table>
+<p>Descriptions:</p>
+<table>
+<thead><tr>
+  <th>Language Code</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>1033</td><td>dademath</td></tr></tbody></table>
+<p>Localized Names:</p>
+<table>
+<thead><tr>
+  <th>Language Code</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>1033</td><td>dademath</td></tr></tbody></table>
+<h2 id="statistics">Statistics</h2>
+<table>
+<thead><tr>
+  <th>Component Type</th>
+  <th>Number of Components</th>
+</tr></thead>
+<tbody>
+<tr><td><a href="#canvas-app">Canvas App</a></td><td>1</td></tr><tr><td><a href="#environment-variables">Environment Variables</a></td><td>2</td></tr><tr><td><a href="#tables">Tables</a></td><td>1</td></tr><tr><td><a href="#workflow">Workflow</a></td><td>2</td></tr></tbody></table>
+<h2 id="solution-components">Solution Components</h2>
+<p>This solution contains the following components</p>
+<h3 id="canvas-app">Canvas App</h3>
+<table>
+<thead><tr>
+  <th>Canvas App</th>
+</tr></thead>
+<tbody>
+<tr id="comp-contoso-school"><td>Contoso School</td></tr></tbody></table>
+<h3 id="environment-variables">Environment Variables</h3>
+<h4 id="envvar-acs_azurecommunicationservicesemail">Azure Communication Services Email</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Internal Name</td><td>acs_AzureCommunicationServicesEmail</td></tr><tr><td>Type</td><td>String</td></tr><tr><td>Default Value</td><td></td></tr><tr><td>Description</td><td>Email for Azure </td></tr><tr><td>IntroducedVersion</td><td>1.1.0.2</td></tr><tr><td>Is Required</td><td>No</td></tr><tr><td>Is Customizable</td><td>Yes</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>Language Code</th>
+  <th>Name</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>1033</td><td>Azure Communication Services Email</td><td>Email for Azure </td></tr></tbody></table>
+<h4 id="envvar-acs_azurecommunicationservicesphonenumber">Azure Communication Services Phone Number</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Internal Name</td><td>acs_AzureCommunicationServicesPhoneNumber</td></tr><tr><td>Type</td><td>String</td></tr><tr><td>Default Value</td><td></td></tr><tr><td>Description</td><td>Phone number for Azure Communication Services</td></tr><tr><td>IntroducedVersion</td><td>1.1.0.2</td></tr><tr><td>Is Required</td><td>No</td></tr><tr><td>Is Customizable</td><td>Yes</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>Language Code</th>
+  <th>Name</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>1033</td><td>Azure Communication Services Phone Number</td><td>Phone number for Azure Communication Services</td></tr></tbody></table>
+<h3 id="tables">Tables</h3>
+<h4 id="table-cr6fd_parents">Parents (cr6fd_Parents)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td>Name</td></tr><tr><td>Description</td><td></td></tr><tr><td>Entity Set Name</td><td>cr6fd_parentses</td></tr><tr><td>Record Ownership</td><td>User or Team</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>Yes</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Disabled</td></tr><tr><td>Duplicate Detection</td><td>Disabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>1.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td>Delivered</td><td>acs_delivered</td><td>acs_Delivered</td><td>Single line of text</td></tr><tr><td>Email</td><td>cr6fd_email</td><td>cr6fd_Email</td><td>Single line of text</td></tr><tr><td>MessageId</td><td>acs_messageid</td><td>acs_MessageId</td><td>Single line of text</td></tr><tr><td>Name (Primary name column)</td><td>cr6fd_name</td><td>cr6fd_Name</td><td>Single line of text</td></tr><tr><td>Parents</td><td>cr6fd_parentsid</td><td>cr6fd_ParentsId</td><td>Primary Key</td></tr><tr><td>Phone Number</td><td>cr6fd_phonenumber</td><td>cr6fd_PhoneNumber</td><td>Single line of text</td></tr><tr><td>Preferred Channel</td><td>cr6fd_preferredchannel</td><td>cr6fd_PreferredChannel</td><td>Single line of text</td></tr><tr><td>ThreadId</td><td>cr6fd_threadid</td><td>cr6fd_ThreadId</td><td>Single line of text</td></tr></tbody></table>
+<h6>Delivered (acs_delivered)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Delivered</td></tr><tr><td>Logical Name</td><td>acs_delivered</td></tr><tr><td>Physical Name</td><td>acs_Delivered</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Email (cr6fd_email)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Email</td></tr><tr><td>Logical Name</td><td>cr6fd_email</td></tr><tr><td>Physical Name</td><td>cr6fd_Email</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>MessageId (acs_messageid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>MessageId</td></tr><tr><td>Logical Name</td><td>acs_messageid</td></tr><tr><td>Physical Name</td><td>acs_MessageId</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Name (cr6fd_name) (Primary name column)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Name</td></tr><tr><td>Logical Name</td><td>cr6fd_name</td></tr><tr><td>Physical Name</td><td>cr6fd_Name</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>True</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Parents (cr6fd_parentsid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Parents</td></tr><tr><td>Logical Name</td><td>cr6fd_parentsid</td></tr><tr><td>Physical Name</td><td>cr6fd_ParentsId</td></tr><tr><td>Data Type</td><td>Primary Key</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>Yes</td></tr></tbody></table>
+<h6>Phone Number (cr6fd_phonenumber)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Phone Number</td></tr><tr><td>Logical Name</td><td>cr6fd_phonenumber</td></tr><tr><td>Physical Name</td><td>cr6fd_PhoneNumber</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Preferred Channel (cr6fd_preferredchannel)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Preferred Channel</td></tr><tr><td>Logical Name</td><td>cr6fd_preferredchannel</td></tr><tr><td>Physical Name</td><td>cr6fd_PreferredChannel</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>ThreadId (cr6fd_threadid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>ThreadId</td></tr><tr><td>Logical Name</td><td>cr6fd_threadid</td></tr><tr><td>Physical Name</td><td>cr6fd_ThreadId</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h5>Forms</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>State</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Information</td><td>Quick Create</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Main</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Card</td><td>No</td><td>Active</td><td>Yes</td></tr></tbody></table>
+<h6>Form (Quick Create): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr6fd_Parents-form-Quick-Create-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Main): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr6fd_Parents-form-Main-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Card): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr6fd_Parents-form-Card-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h5>Views</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>My Parents</td><td>My</td><td>Yes</td><td>Yes</td></tr><tr><td>Active Parents</td><td>Public</td><td>Yes</td><td>Yes</td></tr><tr><td>Quick Find Active Parents</td><td>Quick Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Parents Associated View</td><td>Associated</td><td>Yes</td><td>Yes</td></tr><tr><td>Parents Lookup View</td><td>Lookup</td><td>Yes</td><td>Yes</td></tr><tr><td>Inactive Parents</td><td>Public</td><td>No</td><td>Yes</td></tr><tr><td>Parents Advanced Find View</td><td>Advanced Find</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<h6>View: Active Parents</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Name (cr6fd_name)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Name (cr6fd_name) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Quick Find Active Parents</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Name (cr6fd_name)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Name (cr6fd_name) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Parents Associated View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Name (cr6fd_name)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Name (cr6fd_name) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Parents Lookup View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Name (cr6fd_name)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Inactive Parents</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Name (cr6fd_name)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Name (cr6fd_name) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 1</td></tr></tbody></table>
+<h6>View: Parents Advanced Find View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Name (cr6fd_name)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Name (cr6fd_name) ascending</td></tr></tbody></table>
+<h4>Table Relationships</h4>
+<p><img src="dataverse.svg" alt="Dataverse Table Relationships" /></p>
+<h3 id="workflow">Workflow</h3>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Trigger Type</th>
+  <th>Flow Type</th>
+</tr></thead>
+<tbody>
+<tr id="comp-createtemplate"><td><a href="FlowDoc CreateTemplate/index-CreateTemplate.html">CreateTemplate</a></td><td>manual: Request</td><td>Cloud Flow</td></tr><tr id="comp-sendnotifications"><td><a href="FlowDoc Sendnotifications/index-Sendnotifications.html">Sendnotifications</a></td><td>manual: Request</td><td>Cloud Flow</td></tr></tbody></table>
+<h2 id="component-relationships">Solution Component Relationships</h2>
+<p><img src="solution-components.svg" alt="Solution Component Relationships" /></p>
+<h2 id="dependencies">Solution Component Dependencies</h2>
+<p>This solution has no dependencies.</p>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

@@ -29,6 +29,8 @@ fn get<'a>(attrs: &'a Attrs, k: &str) -> Option<&'a str> {
 pub struct Cluster {
     pub name: String,
     pub attrs: Attrs,
+    /// Enclosing cluster (nested subgraphs).
+    pub parent: Option<usize>,
 }
 
 #[derive(Clone, Debug)]
@@ -36,6 +38,8 @@ pub struct Node {
     pub name: String,
     pub cluster: Option<usize>,
     pub attrs: Attrs,
+    /// HTML-like label (Graphviz `label=<...>`).
+    pub html_label: Option<String>,
 }
 
 #[derive(Clone, Debug)]
@@ -85,8 +89,36 @@ impl Graph {
         self.clusters.push(Cluster {
             name: name.to_string(),
             attrs: Vec::new(),
+            parent: None,
         });
         self.clusters.len() - 1
+    }
+
+    /// GetOrAddSubgraph on a cluster (or on the root graph if `parent` is None).
+    pub fn subgraph_in(&mut self, parent: Option<usize>, name: &str) -> usize {
+        let exists = self.clusters.iter().any(|c| c.name == name);
+        let c = self.subgraph(name);
+        if !exists {
+            self.clusters[c].parent = parent;
+        }
+        c
+    }
+
+    pub fn find_cluster(&self, name: &str) -> Option<usize> {
+        self.clusters.iter().position(|c| c.name == name)
+    }
+
+    pub fn find_node(&self, name: &str) -> Option<usize> {
+        self.nodes.iter().position(|n| n.name == name)
+    }
+
+    /// SubGraph.AddExisting: put a node into a cluster.
+    pub fn add_to_cluster(&mut self, c: usize, n: usize) {
+        self.nodes[n].cluster = Some(c);
+    }
+
+    pub fn node_html_label(&mut self, n: usize, html: &str) {
+        self.nodes[n].html_label = Some(html.to_string());
     }
 
     pub fn cluster_attr(&mut self, c: usize, k: &str, v: &str) {
@@ -105,6 +137,7 @@ impl Graph {
             name: name.to_string(),
             cluster,
             attrs: Vec::new(),
+            html_label: None,
         });
         self.nodes.len() - 1
     }
@@ -171,18 +204,45 @@ impl Graph {
         if !self.edge_defaults.is_empty() {
             o.push_str(&format!("  edge [{}];\n", list(&self.edge_defaults)));
         }
-        for (ci, c) in self.clusters.iter().enumerate() {
-            o.push_str(&format!("  subgraph {} {{\n", q(&c.name)));
+        let node_line = |n: &Node, indent: &str| {
+            let mut l = format!("{indent}{} [{}", q(&n.name), list(&n.attrs));
+            if let Some(h) = &n.html_label {
+                if !n.attrs.is_empty() {
+                    l.push_str(", ");
+                }
+                l.push_str(&format!("label=<{h}>"));
+            }
+            l.push_str("];\n");
+            l
+        };
+        fn cluster_block(
+            g: &Graph,
+            ci: usize,
+            depth: usize,
+            o: &mut String,
+            q: &dyn Fn(&str) -> String,
+            list: &dyn Fn(&Attrs) -> String,
+            node_line: &dyn Fn(&Node, &str) -> String,
+        ) {
+            let ind = "  ".repeat(depth);
+            let c = &g.clusters[ci];
+            o.push_str(&format!("{ind}subgraph {} {{\n", q(&c.name)));
             if !c.attrs.is_empty() {
-                o.push_str(&format!("    graph [{}];\n", list(&c.attrs)));
+                o.push_str(&format!("{ind}  graph [{}];\n", list(&c.attrs)));
             }
-            for n in self.nodes.iter().filter(|n| n.cluster == Some(ci)) {
-                o.push_str(&format!("    {} [{}];\n", q(&n.name), list(&n.attrs)));
+            for n in g.nodes.iter().filter(|n| n.cluster == Some(ci)) {
+                o.push_str(&node_line(n, &format!("{ind}  ")));
             }
-            o.push_str("  }\n");
+            for child in (0..g.clusters.len()).filter(|&x| g.clusters[x].parent == Some(ci)) {
+                cluster_block(g, child, depth + 1, o, q, list, node_line);
+            }
+            o.push_str(&format!("{ind}}}\n"));
+        }
+        for ci in (0..self.clusters.len()).filter(|&c| self.clusters[c].parent.is_none()) {
+            cluster_block(self, ci, 1, &mut o, &q, &list, &node_line);
         }
         for n in self.nodes.iter().filter(|n| n.cluster.is_none()) {
-            o.push_str(&format!("  {} [{}];\n", q(&n.name), list(&n.attrs)));
+            o.push_str(&node_line(n, "  "));
         }
         let arrow = if self.directed { "->" } else { "--" };
         for e in &self.edges {
@@ -203,12 +263,17 @@ impl Graph {
 
     /// SVG of the graph: Graphviz `dot` if installed, else the built-in layout.
     pub fn render_svg(&self) -> String {
-        if std::env::var_os("POWERDOCU_NO_GRAPHVIZ").is_none()
-            && let Some(svg) = run_dot(&self.to_dot(), "svg")
-        {
-            return String::from_utf8_lossy(&svg).into_owned();
+        self.render_svg_dot()
+            .unwrap_or_else(|| layout::render(self))
+    }
+
+    /// SVG made by Graphviz `dot`, if it is installed (and not disabled with
+    /// POWERDOCU_NO_GRAPHVIZ).
+    pub fn render_svg_dot(&self) -> Option<String> {
+        if std::env::var_os("POWERDOCU_NO_GRAPHVIZ").is_some() {
+            return None;
         }
-        layout::render(self)
+        run_dot(&self.to_dot(), "svg").map(|svg| String::from_utf8_lossy(&svg).into_owned())
     }
 
     /// Write `<base>.svg` and `<base>.png`.

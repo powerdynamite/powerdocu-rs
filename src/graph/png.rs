@@ -25,7 +25,9 @@ pub fn svg_to_png(svg: &str) -> Option<Vec<u8>> {
         font: fonts(),
         ..Default::default()
     };
-    let tree = usvg::Tree::from_str(svg, &opt, &resolvers).ok()?;
+    // Graphviz writes "Helvetica,sans-Serif"; usvg only knows the lower-case generic name.
+    let svg = svg.replace("sans-Serif", "sans-serif");
+    let tree = usvg::Tree::from_str(&svg, &opt, &resolvers).ok()?;
     let size = tree.size().to_int_size();
     let mut pixmap = resvg::tiny_skia::Pixmap::new(size.width().max(1), size.height().max(1))?;
     resvg::render(

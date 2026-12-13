@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Action: Send_SMS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">Sendnotifications</div>
+<ul class="nav-list">
+  <li><a href="../../solution-ContosoSchool.html">Solution</a></li>
+  <li><a href="../index-Sendnotifications.html">Overview</a></li>
+  <li><a href="../connections-Sendnotifications.html">Connection References</a></li>
+  <li><a href="../variables-Sendnotifications.html">Variables</a></li>
+  <li><a href="../triggersactions-Sendnotifications.html">Triggers &amp; Actions</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Flow Documentation - Sendnotifications</h1>
+<table>
+<thead><tr>
+  <th>Flow Name</th>
+  <th>Sendnotifications</th>
+</tr></thead>
+<tbody>
+<tr><td>Flow Name</td><td>Sendnotifications</td></tr><tr><td>Flow ID</td><td>D39D3846-CAB6-ED11-83FE-000D3A9C5D17</td></tr><tr><td>Flow Type</td><td>Cloud Flow</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 7:01 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.2.0)</td></tr><tr><td>Number of Variables</td><td>0</td></tr><tr><td>Number of Actions</td><td>6</td></tr></tbody></table>
+<h2>Send_SMS</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Send_SMS</td></tr><tr><td>Type</td><td>OpenApiConnection</td></tr><tr><td>Connection</td><td><a href="https://docs.microsoft.com/connectors/azurecommunicationservicessms">Azure Communication Services SMS</a></td></tr></tbody></table>
+<h3>Inputs</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>metadata</td><td><table class="expression-table"><tr><td>operationMetadataId</td><td><code>decf6e2e-fe64-4074-8af8-27fbb6e75385</code></td></tr></table></td></tr><tr><td>host</td><td><table class="expression-table"><tr><td>connectionName</td><td><code>shared_azurecommunicationservicessms</code></td></tr><tr><td>operationId</td><td><code>SendSMSv2</code></td></tr><tr><td>apiId</td><td><code>/providers/Microsoft.PowerApps/apis/shared_azurecommunicationservicessms</code></td></tr></table></td></tr><tr><td>parameters</td><td><table class="expression-table"><tr><td>body/from</td><td><code>@parameters(&#39;Azure Communication Services Phone Number (acs_AzureCommunicationServicesPhoneNumber)&#39;)</code></td></tr><tr><td>body/smsRecipients</td><td><table class="expression-table"><tr><td>to</td><td><code>@triggerBody()[&#39;text_2&#39;]</code></td></tr></table></td></tr><tr><td>body/message</td><td><code>@triggerBody()[&#39;text_4&#39;]</code></td></tr><tr><td>body/smsSendOptions/enableDeliveryReport</td><td><code>True</code></td></tr></table></td></tr><tr><td>authentication</td><td><code>@parameters(&#39;$authentication&#39;)</code></td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

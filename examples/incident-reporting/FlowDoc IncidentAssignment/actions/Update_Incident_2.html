@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Action: Update_Incident_2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">IncidentAssignment</div>
+<ul class="nav-list">
+  <li><a href="../../solution-IncidentReporting.html">Solution</a></li>
+  <li><a href="../index-IncidentAssignment.html">Overview</a></li>
+  <li><a href="../connections-IncidentAssignment.html">Connection References</a></li>
+  <li><a href="../variables-IncidentAssignment.html">Variables</a></li>
+  <li><a href="../triggersactions-IncidentAssignment.html">Triggers &amp; Actions</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Flow Documentation - IncidentAssignment</h1>
+<table>
+<thead><tr>
+  <th>Flow Name</th>
+  <th>IncidentAssignment</th>
+</tr></thead>
+<tbody>
+<tr><td>Flow Name</td><td>IncidentAssignment</td></tr><tr><td>Flow ID</td><td>6E5A9197-E359-EE11-BE6F-000D3A45ED19</td></tr><tr><td>Flow Type</td><td>Cloud Flow</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 7:01 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.2.0)</td></tr><tr><td>Number of Variables</td><td>0</td></tr><tr><td>Number of Actions</td><td>7</td></tr></tbody></table>
+<h2>Update_Incident_2</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Update_Incident_2</td></tr><tr><td>Type</td><td>OpenApiConnection</td></tr><tr><td>Connection</td><td><a href="https://docs.microsoft.com/connectors/commondataserviceforapps">Microsoft Dataverse</a></td></tr></tbody></table>
+<h3>Inputs</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>metadata</td><td><table class="expression-table"><tr><td>operationMetadataId</td><td><code>a7e63f82-a578-4569-a6fb-9eec3bf6e8a5</code></td></tr></table></td></tr><tr><td>host</td><td><table class="expression-table"><tr><td>connectionName</td><td><code>shared_commondataserviceforapps</code></td></tr><tr><td>operationId</td><td><code>UpdateRecord</code></td></tr><tr><td>apiId</td><td><code>/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps</code></td></tr></table></td></tr><tr><td>parameters</td><td><table class="expression-table"><tr><td>entityName</td><td><code>csa_csincidents</code></td></tr><tr><td>recordId</td><td><code>@triggerOutputs()?[&#39;body/activityid&#39;]</code></td></tr><tr><td>item/ownerid_csa_csincident@odata.bind</td><td><code>/teams(c2f9d560-e459-ee11-be6f-000d3a45ed19)</code></td></tr></table></td></tr><tr><td>authentication</td><td><code>@parameters(&#39;$authentication&#39;)</code></td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

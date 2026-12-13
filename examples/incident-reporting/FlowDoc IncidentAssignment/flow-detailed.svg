@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="618pt" height="294pt" viewBox="0 0 617.9 294.5" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>IncidentAssignment</title>
+<rect width="100%" height="100%" fill="white"/>
+<g class="node"><rect x="139.1" y="8.0" width="339.6" height="33.5" rx="6" fill="white" stroke="#0077ff" stroke-width="2"/>
+<text x="147.1" y="30.0" font-family="Helvetica,Arial,sans-serif" font-size="14">When_a_row_is_added-_modified_or_deleted</text>
+</g>
+<g class="cluster"><rect x="8.0" y="77.5" width="601.9" height="209.0" fill="#ffffff" stroke="#000090"/></g>
+<g class="node"><rect x="194.0" y="89.5" width="229.9" height="46.0" rx="6" fill="white" stroke="#8c6cff" stroke-width="2"/>
+<text x="202.0" y="111.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Switch</text>
+<text x="202.0" y="126.0" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#333333">(@triggerOutputs()?[&#39;body/csa_severity&#39;] )</text>
+</g>
+<g class="node"><rect x="20.0" y="171.5" width="164.9" height="33.5" rx="6" fill="white" stroke="#088142" stroke-width="2"/>
+<text x="28.0" y="193.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Send_an_email_(V2)</text>
+</g>
+<g class="node"><rect x="208.9" y="171.5" width="182.5" height="33.5" rx="6" fill="white" stroke="#088142" stroke-width="2"/>
+<text x="216.9" y="193.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Send_an_email_(V2)_2</text>
+</g>
+<g class="node"><rect x="415.4" y="171.5" width="182.5" height="33.5" rx="6" fill="white" stroke="#088142" stroke-width="2"/>
+<text x="423.4" y="193.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Send_an_email_(V2)_3</text>
+</g>
+<g class="node"><rect x="68.5" y="241.0" width="132.6" height="33.5" rx="6" fill="white" stroke="#088142" stroke-width="2"/>
+<text x="76.5" y="263.0" font-family="Helvetica,Arial,sans-serif" font-size="14">Update_Incident</text>
+</g>
+<g class="node"><rect x="225.1" y="241.0" width="150.1" height="33.5" rx="6" fill="white" stroke="#088142" stroke-width="2"/>
+<text x="233.1" y="263.0" font-family="Helvetica,Arial,sans-serif" font-size="14">Update_Incident_2</text>
+</g>
+<g class="node"><rect x="399.2" y="241.0" width="150.1" height="33.5" rx="6" fill="white" stroke="#088142" stroke-width="2"/>
+<text x="407.2" y="263.0" font-family="Helvetica,Arial,sans-serif" font-size="14">Update_Incident_3</text>
+</g>
+<g class="edge"><path d="M102.5,205.0 C102.5,218.5 134.8,218.5 134.8,232.0" fill="none" stroke="black"/><polygon points="130.8,232.0 138.8,232.0 134.8,240.0" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M300.2,205.0 C300.2,218.5 300.2,218.5 300.2,232.0" fill="none" stroke="black"/><polygon points="296.2,232.0 304.2,232.0 300.2,240.0" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M506.6,205.0 C506.6,218.5 474.3,218.5 474.3,232.0" fill="none" stroke="black"/><polygon points="470.3,232.0 478.3,232.0 474.3,240.0" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M308.9,135.5 C308.9,149.0 102.5,149.0 102.5,162.5" fill="none" stroke="black"/><polygon points="98.5,162.5 106.5,162.5 102.5,170.5" fill="black" stroke="black"/></g>
+<text x="106.5" y="158.5" font-family="Helvetica,Arial,sans-serif" font-size="12">770250000</text>
+<g class="edge"><path d="M308.9,135.5 C308.9,149.0 300.2,149.0 300.2,162.5" fill="none" stroke="black"/><polygon points="296.2,162.5 304.2,162.5 300.2,170.5" fill="black" stroke="black"/></g>
+<text x="304.2" y="158.5" font-family="Helvetica,Arial,sans-serif" font-size="12">770250001</text>
+<g class="edge"><path d="M308.9,135.5 C308.9,149.0 506.6,149.0 506.6,162.5" fill="none" stroke="black"/><polygon points="502.6,162.5 510.6,162.5 506.6,170.5" fill="black" stroke="black"/></g>
+<text x="510.6" y="158.5" font-family="Helvetica,Arial,sans-serif" font-size="12">770250002</text>
+<g class="edge"><path d="M308.9,41.5 C308.9,55.0 308.9,55.0 308.9,68.5" fill="none" stroke="black"/><polygon points="304.9,68.5 312.9,68.5 308.9,76.5" fill="black" stroke="black"/></g>
+</svg>

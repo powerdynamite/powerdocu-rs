@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Action: Send_email_(Preview)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">Sendnotifications</div>
+<ul class="nav-list">
+  <li><a href="../../solution-ContosoSchool.html">Solution</a></li>
+  <li><a href="../index-Sendnotifications.html">Overview</a></li>
+  <li><a href="../connections-Sendnotifications.html">Connection References</a></li>
+  <li><a href="../variables-Sendnotifications.html">Variables</a></li>
+  <li><a href="../triggersactions-Sendnotifications.html">Triggers &amp; Actions</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Flow Documentation - Sendnotifications</h1>
+<table>
+<thead><tr>
+  <th>Flow Name</th>
+  <th>Sendnotifications</th>
+</tr></thead>
+<tbody>
+<tr><td>Flow Name</td><td>Sendnotifications</td></tr><tr><td>Flow ID</td><td>D39D3846-CAB6-ED11-83FE-000D3A9C5D17</td></tr><tr><td>Flow Type</td><td>Cloud Flow</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 7:01 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.2.0)</td></tr><tr><td>Number of Variables</td><td>0</td></tr><tr><td>Number of Actions</td><td>6</td></tr></tbody></table>
+<h2>Send_email_(Preview)</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Send_email_(Preview)</td></tr><tr><td>Type</td><td>OpenApiConnection</td></tr><tr><td>Connection</td><td><a href="https://docs.microsoft.com/connectors/acsemail">Azure Communication Email</a></td></tr></tbody></table>
+<h3>Inputs</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>metadata</td><td><table class="expression-table"><tr><td>operationMetadataId</td><td><code>c99a60ad-c4c5-4b81-b7a7-09892f9917a2</code></td></tr></table></td></tr><tr><td>host</td><td><table class="expression-table"><tr><td>connectionName</td><td><code>shared_acsemail</code></td></tr><tr><td>operationId</td><td><code>SendEmail</code></td></tr><tr><td>apiId</td><td><code>/providers/Microsoft.PowerApps/apis/shared_acsemail</code></td></tr></table></td></tr><tr><td>parameters</td><td><table class="expression-table"><tr><td>emailMessage/sender</td><td><code>@parameters(&#39;Azure Communication Services Email (acs_AzureCommunicationServicesEmail)&#39;)</code></td></tr><tr><td>emailMessage/recipients/to</td><td><table class="expression-table"><tr><td>email</td><td><code>@triggerBody()[&#39;text_1&#39;]</code></td></tr></table></td></tr><tr><td>emailMessage/content/subject</td><td><code>Notification from Contoso School</code></td></tr><tr><td>emailMessage/content/html</td><td><code>&lt;p&gt;@{triggerBody()[&#39;text_5&#39;]}&lt;/p&gt;</code></td></tr><tr><td>emailMessage/importance</td><td><code>normal</code></td></tr></table></td></tr><tr><td>authentication</td><td><code>@parameters(&#39;$authentication&#39;)</code></td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>
