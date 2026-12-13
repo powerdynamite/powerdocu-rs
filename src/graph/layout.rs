@@ -69,6 +69,16 @@ pub fn render(g: &Graph) -> String {
         }
         let mut w = (tw + 16.0).max(54.0);
         let mut h = (fs + 12.0 + (lines.len().max(1) - 1) as f64 * fs * 1.2).max(36.0);
+        if card_header(g, n).is_some() {
+            h += 8.0;
+            // the PNG font (DejaVu Sans) is wider than Helvetica; the header is bold
+            let card_w = lines
+                .iter()
+                .enumerate()
+                .map(|(i, l)| text_width(l, fs) * if i == 0 { 1.25 } else { 1.15 })
+                .fold(0.0, f64::max);
+            w = w.max(card_w + 24.0);
+        }
         match shape {
             "ellipse" | "oval" => {
                 w *= 1.3;
@@ -582,6 +592,42 @@ pub fn render(g: &Graph) -> String {
             ),
         };
         let lines = node_lines(g, n);
+        if let Some(hc) = card_header(g, n) {
+            let hc = color(&hc);
+            let band = fs * 1.2 + 6.0;
+            let first_y = r.y + (r.h - (lines.len().max(1)) as f64 * fs * 1.2) / 2.0 + fs * 0.95;
+            let mut svg = format!(
+                "<rect fill=\"white\" stroke=\"{hc}\" stroke-width=\"2\" x=\"{:.2}\" y=\"{:.2}\" width=\"{:.2}\" height=\"{:.2}\" rx=\"6\"/>\n<rect fill=\"{hc}\" stroke=\"{hc}\" x=\"{:.2}\" y=\"{:.2}\" width=\"{:.2}\" height=\"{:.2}\" rx=\"6\"/>",
+                r.x,
+                r.y,
+                r.w,
+                r.h,
+                r.x,
+                r.y,
+                r.w,
+                band.min(r.h)
+            );
+            for (i, l) in lines.iter().enumerate() {
+                let y = if i == 0 {
+                    r.y + band / 2.0 + fs * 0.35
+                } else {
+                    (first_y + i as f64 * fs * 1.2).max(r.y + band + fs)
+                };
+                svg.push_str(&format!(
+                    "\n<text text-anchor=\"middle\" x=\"{cx:.2}\" y=\"{y:.2}\" font-family=\"{}\" font-size=\"{fs:.2}\" fill=\"{}\"{}>{}</text>",
+                    font(g.nattr(n, "fontname")),
+                    if i == 0 { "white" } else { "black" },
+                    if i == 0 { " font-weight=\"bold\"" } else { "" },
+                    encode(l)
+                ));
+            }
+            body.push_str(&format!(
+                "<g id=\"node{}\" class=\"node\"><title>{}</title>\n{svg}\n</g>\n",
+                n + 1,
+                encode(&g.nodes[n].name),
+            ));
+            continue;
+        }
         let first_y = cy + fs * 0.35 - (lines.len().max(1) - 1) as f64 * fs * 1.2 / 2.0;
         let mut texts = String::new();
         for (i, l) in lines.iter().enumerate() {
@@ -639,7 +685,38 @@ fn polygon(common: &str, pts: &[(f64, f64)]) -> String {
 
 /// Label lines: `<br/>` in HTML-like labels and `\\n` in plain labels
 /// start a new line.
+/// A "card" label: the first cell has a background colour and the header
+/// text is white (Copilot Studio topic cards). Returns the header colour.
+fn card_header(g: &Graph, n: usize) -> Option<String> {
+    let h = g.nodes[n].html_label.as_ref()?;
+    let l = h.to_lowercase();
+    if !l.contains("<font color=\"white\"") {
+        return None;
+    }
+    let start = l.find("<td")?;
+    let end = start + l[start..].find('>')?;
+    let tag = &h[start..end];
+    let lt = &l[start..end];
+    let i = lt.find(" bgcolor=\"")? + " bgcolor=\"".len();
+    let j = lt[i..].find('"')? + i;
+    Some(tag[i..j].to_string())
+}
+
 fn node_lines(g: &Graph, n: usize) -> Vec<String> {
+    if card_header(g, n).is_some() {
+        let h = g.nodes[n].html_label.as_ref().unwrap();
+        let h = h
+            .replace("<br/>", "\u{1}")
+            .replace("<br />", "\u{1}")
+            .replace("<BR/>", "\u{1}")
+            .replace("</tr>", "\u{1}")
+            .replace("</TR>", "\u{1}");
+        return strip_tags(&h)
+            .split('\u{1}')
+            .map(|l| l.trim().to_string())
+            .filter(|l| !l.is_empty())
+            .collect();
+    }
     let label = if let (Some(h), None) = (
         &g.nodes[n].html_label,
         g.nodes[n].attrs.iter().find(|a| a.0 == "label"),
@@ -693,10 +770,37 @@ fn strip_tags(h: &str) -> String {
             _ => {}
         }
     }
-    t.replace("&amp;", "&")
-        .replace("&lt;", "<")
-        .replace("&gt;", ">")
-        .replace("&quot;", "\"")
+    decode_entities(&t)
+}
+
+/// Decode the HTML entities that labels use (&amp; &lt; &gt; &quot; &apos;
+/// and numeric ones such as &#39;).
+fn decode_entities(t: &str) -> String {
+    static RE: std::sync::LazyLock<regex::Regex> = std::sync::LazyLock::new(|| {
+        regex::Regex::new(r"&(amp|lt|gt|quot|apos|nbsp|#[0-9]+|#x[0-9a-fA-F]+);").unwrap()
+    });
+    RE.replace_all(t, |c: &regex::Captures| {
+        let e = &c[1];
+        match e {
+            "amp" => "&".to_string(),
+            "lt" => "<".to_string(),
+            "gt" => ">".to_string(),
+            "quot" => "\"".to_string(),
+            "apos" => "'".to_string(),
+            "nbsp" => "\u{a0}".to_string(),
+            _ => {
+                let n = if let Some(h) = e.strip_prefix("#x") {
+                    u32::from_str_radix(h, 16).ok()
+                } else {
+                    e[1..].parse().ok()
+                };
+                n.and_then(char::from_u32)
+                    .map(|c| c.to_string())
+                    .unwrap_or_else(|| c[0].to_string())
+            }
+        }
+    })
+    .into_owned()
 }
 
 fn node_label(g: &Graph, n: usize) -> String {

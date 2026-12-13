@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="329pt" height="737pt" viewBox="0.00 0.00 329.32 736.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>Goodbye(Goodbye)</title>
+<rect x="0" y="0" width="329.32" height="736.80" fill="white" stroke="none"/>
+<g id="clust1" class="cluster"><title>cluster_ConditionGroupcondition_DGc1Wy</title>
+<rect x="23.20" y="374.40" width="282.92" height="354.40" rx="0" fill="#e7f4ff" stroke="#118dff" stroke-width="1"/>
+</g>
+<g id="edge1" class="edge"><title>Trigger Goodbye (Goodbye)&#45;&#45;Questionquestion_zf2HhP</title>
+<path fill="none" stroke="black" stroke-width="1" d="M164.66,193.20C164.66,213.20 164.66,213.20 164.66,223.20"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="161.16,223.20 164.66,233.20 168.16,223.20 161.16,223.20"/>
+</g>
+<g id="edge2" class="edge"><title>Questionquestion_zf2HhP&#45;&#45;conditionnode-condition_DGc1Wy-item-0</title>
+<path fill="none" stroke="black" stroke-width="1" d="M128.10,334.40C128.10,361.40 164.66,361.40 164.66,378.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="161.16,378.40 164.66,388.40 168.16,378.40 161.16,378.40"/>
+</g>
+<g id="edge3" class="edge"><title>conditionnode-condition_DGc1Wy-item-0&#45;&#45;BeginDialogdn94DC</title>
+<path fill="none" stroke="black" stroke-width="1" d="M164.66,472.80C164.66,479.80 164.66,479.80 164.66,476.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="161.16,476.80 164.66,486.80 168.16,476.80 161.16,476.80"/>
+</g>
+<g id="edge4" class="edge"><title>Questionquestion_zf2HhP&#45;&#45;conditionnode-condition_DGc1Wy-item-1</title>
+<path fill="none" stroke="black" stroke-width="1" d="M201.21,334.40C201.21,443.00 164.66,443.00 164.66,541.60"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="161.16,541.60 164.66,551.60 168.16,541.60 161.16,541.60"/>
+</g>
+<g id="edge5" class="edge"><title>conditionnode-condition_DGc1Wy-item-1&#45;&#45;SendActivitysendMessage_LdLhmf</title>
+<path fill="none" stroke="black" stroke-width="1" d="M164.66,636.00C164.66,643.00 164.66,643.00 164.66,640.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="161.16,640.00 164.66,650.00 168.16,640.00 161.16,640.00"/>
+</g>
+<g id="node1" class="node"><title>Trigger Goodbye (Goodbye)</title>
+<rect fill="white" stroke="#0077ff" stroke-width="2" x="9.45" y="8.00" width="310.42" height="185.20" rx="6"/>
+<rect fill="#0077ff" stroke="#0077ff" x="9.45" y="8.00" width="310.42" height="22.80" rx="6"/>
+<text text-anchor="middle" x="164.66" y="24.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Trigger - Goodbye</text>
+<text text-anchor="middle" x="164.66" y="46.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">The agent chooses</text>
+<text text-anchor="middle" x="164.66" y="63.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Describe what the topic does:</text>
+<text text-anchor="middle" x="164.66" y="80.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">This tool can handle queries like these:</text>
+<text text-anchor="middle" x="164.66" y="97.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Bye</text>
+<text text-anchor="middle" x="164.66" y="113.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Bye for now</text>
+<text text-anchor="middle" x="164.66" y="130.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Bye now</text>
+<text text-anchor="middle" x="164.66" y="147.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Good bye</text>
+<text text-anchor="middle" x="164.66" y="164.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">No thank you. Goodbye.</text>
+<text text-anchor="middle" x="164.66" y="181.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">See you later</text>
+</g>
+<g id="node2" class="node"><title>Questionquestion_zf2HhP</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="8.00" y="233.20" width="313.32" height="101.20" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="8.00" y="233.20" width="313.32" height="22.80" rx="6"/>
+<text text-anchor="middle" x="164.66" y="249.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Question:</text>
+<text text-anchor="middle" x="164.66" y="271.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Would you like to end our conversation?</text>
+<text text-anchor="middle" x="164.66" y="288.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Identify: Boolean (Prebuilt)</text>
+<text text-anchor="middle" x="164.66" y="305.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Save user response as:</text>
+<text text-anchor="middle" x="164.66" y="322.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) Topic.EndConversation</text>
+</g>
+<g id="node3" class="node"><title>conditionnode-condition_DGc1Wy-item-0</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="56.70" y="388.40" width="215.91" height="84.40" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="56.70" y="388.40" width="215.91" height="22.80" rx="6"/>
+<text text-anchor="middle" x="164.66" y="404.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="164.66" y="427.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) Topic.EndConversation</text>
+<text text-anchor="middle" x="164.66" y="443.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">is equal to</text>
+<text text-anchor="middle" x="164.66" y="460.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">true</text>
+</g>
+<g id="node4" class="node"><title>BeginDialogdn94DC</title>
+<rect fill="white" stroke="#0077ff" stroke-width="2" x="33.20" y="486.80" width="262.92" height="50.80" rx="6"/>
+<rect fill="#0077ff" stroke="#0077ff" x="33.20" y="486.80" width="262.92" height="22.80" rx="6"/>
+<text text-anchor="middle" x="164.66" y="503.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Redirect to topic</text>
+<text text-anchor="middle" x="164.66" y="525.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Target Topic: EndofConversation</text>
+</g>
+<g id="node5" class="node"><title>conditionnode-condition_DGc1Wy-item-1</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="56.70" y="551.60" width="215.91" height="84.40" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="56.70" y="551.60" width="215.91" height="22.80" rx="6"/>
+<text text-anchor="middle" x="164.66" y="567.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="164.66" y="590.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) Topic.EndConversation</text>
+<text text-anchor="middle" x="164.66" y="607.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">is equal to</text>
+<text text-anchor="middle" x="164.66" y="623.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">false</text>
+</g>
+<g id="node6" class="node"><title>SendActivitysendMessage_LdLhmf</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="66.85" y="650.00" width="195.63" height="50.80" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="66.85" y="650.00" width="195.63" height="22.80" rx="6"/>
+<text text-anchor="middle" x="164.66" y="666.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Message</text>
+<text text-anchor="middle" x="164.66" y="688.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Go ahead. I&#39;m listening.</text>
+</g>
+</g>
+</svg>

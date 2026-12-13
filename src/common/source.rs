@@ -11,16 +11,20 @@ use std::path::Path;
 /// (forward slashes, as in the zip file).
 pub struct SolutionFiles {
     files: BTreeMap<String, Vec<u8>>,
+    /// File names in the order of the zip archive (sorted for a folder).
+    order: Vec<String>,
 }
 
 impl SolutionFiles {
     pub fn open(path: &Path) -> Result<Self> {
-        let files = if path.is_dir() {
-            read_folder(path)?
+        let (files, order) = if path.is_dir() {
+            let f = read_folder(path)?;
+            let o = f.keys().cloned().collect();
+            (f, o)
         } else {
             read_zip(path)?
         };
-        let mut sf = SolutionFiles { files };
+        let mut sf = SolutionFiles { files, order };
         sf.normalise_unpacked_layout();
         if sf.get("solution.xml").is_none() {
             bail!(
@@ -83,15 +87,32 @@ impl SolutionFiles {
     }
 }
 
+impl SolutionFiles {
+    /// As `find`, but in the order of the zip archive, as .NET's
+    /// ZipArchive.Entries (ZipHelper.getFilesInPathFromZip): case-sensitive
+    /// folder prefix, name ends with `suffix`.
+    pub fn find_ordered(&self, folder: &str, suffix: &str) -> Vec<(&str, &[u8])> {
+        self.order
+            .iter()
+            .filter(|k| k.starts_with(folder) && k.ends_with(suffix))
+            .filter_map(|k| self.files.get_key_value(k))
+            .map(|(k, v)| (k.as_str(), v.as_slice()))
+            .collect()
+    }
+}
+
 pub fn bytes_to_string(b: &[u8]) -> String {
     let s = String::from_utf8_lossy(b);
     s.trim_start_matches('\u{feff}').to_string()
 }
 
-fn read_zip(path: &Path) -> Result<BTreeMap<String, Vec<u8>>> {
+type Files = (BTreeMap<String, Vec<u8>>, Vec<String>);
+
+fn read_zip(path: &Path) -> Result<Files> {
     let file = fs::File::open(path).with_context(|| format!("cannot open {}", path.display()))?;
     let mut archive = zip::ZipArchive::new(file).context("file is not a valid zip archive")?;
     let mut files = BTreeMap::new();
+    let mut order = Vec::new();
     for i in 0..archive.len() {
         let mut entry = archive.by_index(i)?;
         if entry.is_dir() {
@@ -100,9 +121,10 @@ fn read_zip(path: &Path) -> Result<BTreeMap<String, Vec<u8>>> {
         let name = entry.name().replace('\\', "/");
         let mut buf = Vec::with_capacity(entry.size() as usize);
         entry.read_to_end(&mut buf)?;
+        order.push(name.clone());
         files.insert(name, buf);
     }
-    Ok(files)
+    Ok((files, order))
 }
 
 fn read_folder(root: &Path) -> Result<BTreeMap<String, Vec<u8>>> {

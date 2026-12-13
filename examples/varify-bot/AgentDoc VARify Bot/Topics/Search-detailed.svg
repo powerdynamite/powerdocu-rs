@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="329pt" height="348pt" viewBox="0.00 0.00 328.83 348.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>Conversational boosting(Search)</title>
+<rect x="0" y="0" width="328.83" height="348.40" fill="white" stroke="none"/>
+<g id="clust1" class="cluster"><title>cluster_ConditionGrouphas-answer-conditions</title>
+<rect x="57.25" y="189.60" width="214.34" height="150.80" rx="0" fill="#e7f4ff" stroke="#118dff" stroke-width="1"/>
+</g>
+<g id="edge1" class="edge"><title>Trigger Conversational boosting (Search)&#45;&#45;SearchAndSummarizeContentsearch-content</title>
+<path fill="none" stroke="black" stroke-width="1" d="M164.42,58.80C164.42,78.80 164.42,78.80 164.42,88.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="160.92,88.80 164.42,98.80 167.92,88.80 160.92,88.80"/>
+</g>
+<g id="edge2" class="edge"><title>SearchAndSummarizeContentsearch-content&#45;&#45;conditionnode-has-answer</title>
+<path fill="none" stroke="black" stroke-width="1" d="M164.42,149.60C164.42,176.60 164.42,176.60 164.42,193.60"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="160.92,193.60 164.42,203.60 167.92,193.60 160.92,193.60"/>
+</g>
+<g id="edge3" class="edge"><title>conditionnode-has-answer&#45;&#45;EndDialogend-topic</title>
+<path fill="none" stroke="black" stroke-width="1" d="M164.42,254.40C164.42,261.40 164.42,261.40 164.42,258.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="160.92,258.40 164.42,268.40 167.92,258.40 160.92,258.40"/>
+</g>
+<g id="node1" class="node"><title>Trigger Conversational boosting (Search)</title>
+<rect fill="white" stroke="#0077ff" stroke-width="2" x="8.00" y="8.00" width="312.83" height="50.80" rx="6"/>
+<rect fill="#0077ff" stroke="#0077ff" x="8.00" y="8.00" width="312.83" height="22.80" rx="6"/>
+<text text-anchor="middle" x="164.42" y="24.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Trigger - Conversational boosting</text>
+<text text-anchor="middle" x="164.42" y="46.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Unknown / unmatched intent (Fallback)</text>
+</g>
+<g id="node2" class="node"><title>SearchAndSummarizeContentsearch-content</title>
+<rect fill="white" stroke="#0078d4" stroke-width="2" x="30.53" y="98.80" width="267.77" height="50.80" rx="6"/>
+<rect fill="#0078d4" stroke="#0078d4" x="30.53" y="98.80" width="267.77" height="22.80" rx="6"/>
+<text text-anchor="middle" x="164.42" y="115.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Search and summarize content</text>
+<text text-anchor="middle" x="164.42" y="137.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Save to: (x) Topic.Answer</text>
+</g>
+<g id="node3" class="node"><title>conditionnode-has-answer</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="67.25" y="203.60" width="194.34" height="50.80" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="67.25" y="203.60" width="194.34" height="22.80" rx="6"/>
+<text text-anchor="middle" x="164.42" y="219.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="164.42" y="242.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">!IsBlank(Topic.Answer)</text>
+</g>
+<g id="node4" class="node"><title>EndDialogend-topic</title>
+<rect fill="white" stroke="#6bb700" stroke-width="2" x="110.94" y="268.40" width="106.95" height="44.00" rx="6"/>
+<rect fill="#6bb700" stroke="#6bb700" x="110.94" y="268.40" width="106.95" height="22.80" rx="6"/>
+<text text-anchor="middle" x="164.42" y="284.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">End dialog</text>
+</g>
+</g>
+</svg>

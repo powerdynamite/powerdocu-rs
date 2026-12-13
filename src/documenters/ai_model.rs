@@ -14,6 +14,7 @@ use crate::doc::html::encode;
 use crate::entities::expression::json_prettify;
 use crate::entities::table::culture_cmp;
 
+#[derive(Clone)]
 pub struct AiModel {
     pub xml: XNode,
 }
@@ -61,6 +62,10 @@ impl AiModel {
     }
     pub fn template_id(&self) -> String {
         self.xml.text_or_empty("msdyn_templateid")
+    }
+
+    pub fn custom_configuration(&self) -> Option<Value> {
+        self.active_configuration()
     }
 
     fn active_configuration(&self) -> Option<Value> {

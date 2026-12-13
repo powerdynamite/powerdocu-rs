@@ -1,3 +1,4 @@
+pub mod agent;
 pub mod app;
 pub mod app_module;
 pub mod bpf;
@@ -9,3 +10,4 @@ pub mod expression;
 pub mod flow;
 pub mod solution;
 pub mod table;
+pub mod yaml;

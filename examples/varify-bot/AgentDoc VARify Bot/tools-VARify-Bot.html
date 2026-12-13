@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tools - VARify Bot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">VARify Bot</div>
+<ul class="nav-list">
+  <li><a href="../solution-VARify.html">Solution</a></li>
+  <li><a href="index-VARify-Bot.html">Overview</a></li>
+  <li><a href="knowledge-VARify-Bot.html">Knowledge</a></li>
+  <li><a href="tools-VARify-Bot.html">Tools</a></li>
+  <li><a href="entities-VARify-Bot.html">Entities</a></li>
+  <li><a href="variables-VARify-Bot.html">Variables</a></li>
+  <li><a href="agents-VARify-Bot.html">Agents</a></li>
+  <li><a href="topics-VARify-Bot.html">Topics</a></li>
+  <li><a href="channels-VARify-Bot.html">Channels</a></li>
+  <li><a href="settings-VARify-Bot.html">Settings</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Agent - VARify Bot</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Agent Name</td><td>VARify Bot</td></tr><tr><td>Agent Logo</td><td><img src="agentlogo-VARify-Bot.png" alt="Agent Logo" /></td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 9:03 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0)</td></tr></tbody></table>
+
+<h2>Tools</h2>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Available to</th>
+  <th>Trigger</th>
+  <th>Enabled</th>
+</tr></thead>
+<tbody>
+<tr><td>Get fixtures</td><td>Connector</td><td>VARify Bot</td><td>By agent</td><td>On</td></tr><tr><td>Get team information</td><td>Connector</td><td>VARify Bot</td><td>By agent</td><td>On</td></tr><tr><td>VARify_Introduction</td><td>Flow</td><td>VARify Bot</td><td>By agent</td><td>On</td></tr></tbody></table>
+<h3 id="get-fixtures">Get fixtures</h3>
+<h4>Details</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Get fixtures</td></tr><tr><td>Description</td><td>Retrieve football match fixtures. Supports fetching the last and next fixture of a specific team.
+</td></tr><tr><td>Type</td><td>Connector</td></tr><tr><td>Available to</td><td>VARify Bot</td></tr><tr><td>Trigger</td><td>By agent</td></tr><tr><td>Enabled</td><td>On</td></tr><tr><td>Connection Reference</td><td>ba_vaRifyBot.shared_api-2dfootball-5fef65ead3619d20b2-5fd08fbdd201909bb3.shared-api-2dfootbal-531c3508-438e-415e-90c3-d0b7267b6cf0</td></tr><tr><td>Operation</td><td>getFixtures</td></tr><tr><td>Connection Mode</td><td>Invoker</td></tr></tbody></table>
+<h4>Connector</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Icon</td><td><img src="data:image/png;base64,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" alt="Connector Icon" style="height:32px;" /></td></tr><tr><td>Display Name</td><td>API-Football</td></tr><tr><td>Description</td><td>REST API for football data including live scores, fixtures, and player stats.</td></tr><tr><td>Connector Type</td><td>Custom</td></tr><tr><td>Brand Color</td><td><span style="display:inline-block;width:16px;height:16px;background:#007ee5;border:1px solid #ccc;vertical-align:middle;"></span> #007ee5</td></tr></tbody></table>
+<h5>OpenAPI Definition</h5>
+<pre><code>{
+  &quot;swagger&quot;: &quot;2.0&quot;,
+  &quot;info&quot;: {
+    &quot;title&quot;: &quot;API-Football&quot;,
+    &quot;description&quot;: &quot;REST API for football data including live scores, fixtures, and player stats.&quot;,
+    &quot;version&quot;: &quot;1.0.0&quot;
+  },
+  &quot;host&quot;: &quot;v3.football.api-sports.io&quot;,
+  &quot;basePath&quot;: &quot;/&quot;,
+  &quot;schemes&quot;: [
+    &quot;https&quot;
+  ],
+  &quot;consumes&quot;: [
+    &quot;application/json&quot;
+  ],
+  &quot;produces&quot;: [
+    &quot;application/json&quot;
+  ],
+  &quot;paths&quot;: {
+    &quot;/status&quot;: {
+      &quot;get&quot;: {
+        &quot;summary&quot;: &quot;Check API status&quot;,
+        &quot;description&quot;: &quot;Returns the API status and server time.&quot;,
+        &quot;operationId&quot;: &quot;getApiStatus&quot;,
+        &quot;responses&quot;: {
+          &quot;200&quot;: {
+            &quot;description&quot;: &quot;Successful response&quot;,
+            &quot;schema&quot;: {
+              &quot;type&quot;: &quot;object&quot;
+            }
+          }
+        }
+      }
+    },
+    &quot;/fixtures&quot;: {
+      &quot;get&quot;: {
+        &quot;summary&quot;: &quot;Get fixtures&quot;,
+        &quot;description&quot;: &quot;Retrieve football match fixtures. Supports fetching the last and next fixture of a specific team.\n&quot;,
+        &quot;operationId&quot;: &quot;getFixtures&quot;,
+        &quot;parameters&quot;: [
+          {
+            &quot;name&quot;: &quot;league&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: true,
+            &quot;type&quot;: &quot;integer&quot;
+          },
+          {
+            &quot;name&quot;: &quot;season&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: true,
+            &quot;type&quot;: &quot;integer&quot;
+          },
+          {
+            &quot;name&quot;: &quot;team&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: false,
+            &quot;type&quot;: &quot;integer&quot;,
+            &quot;description&quot;: &quot;The ID of the team to fetch fixtures for.&quot;
+          },
+          {
+            &quot;name&quot;: &quot;last&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: false,
+            &quot;type&quot;: &quot;integer&quot;,
+            &quot;description&quot;: &quot;The number of past fixtures to retrieve (e.g., 1 for last fixture).&quot;
+          },
+          {
+            &quot;name&quot;: &quot;next&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: false,
+            &quot;type&quot;: &quot;integer&quot;,
+            &quot;description&quot;: &quot;The number of upcoming fixtures to retrieve (e.g., 1 for next fixture).&quot;
+          }
+        ],
+        &quot;responses&quot;: {
+          &quot;200&quot;: {
+            &quot;description&quot;: &quot;Successful response&quot;,
+            &quot;schema&quot;: {
+              &quot;type&quot;: &quot;object&quot;
+            }
+          }
+        }
+      }
+    },
+    &quot;/teams&quot;: {
+      &quot;get&quot;: {
+        &quot;summary&quot;: &quot;Get team information&quot;,
+        &quot;description&quot;: &quot;Retrieve details of football teams using either team name or team ID. If multiple teams are found, only the first one is returned initially. If the first team is incorrect, additional teams can be retrieved by iterating through the response.\n&quot;,
+        &quot;operationId&quot;: &quot;getTeams&quot;,
+        &quot;parameters&quot;: [
+          {
+            &quot;name&quot;: &quot;id&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: false,
+            &quot;type&quot;: &quot;integer&quot;,
+            &quot;description&quot;: &quot;The ID of the team.&quot;
+          },
+          {
+            &quot;name&quot;: &quot;name&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: false,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;The name of the team (if ID is not known).&quot;
+          }
+        ],
+        &quot;responses&quot;: {
+          &quot;200&quot;: {
+            &quot;description&quot;: &quot;Successful response&quot;,
+            &quot;schema&quot;: {
+              &quot;type&quot;: &quot;object&quot;
+            }
+          }
+        }
+      }
+    }
+  },
+  &quot;securityDefinitions&quot;: {
+    &quot;ApiKeyAuth&quot;: {
+      &quot;type&quot;: &quot;apiKey&quot;,
+      &quot;in&quot;: &quot;header&quot;,
+      &quot;name&quot;: &quot;x-apisports-key&quot;
+    }
+  },
+  &quot;security&quot;: [
+    {
+      &quot;ApiKeyAuth&quot;: []
+    }
+  ]
+}</code></pre>
+<h5>Connection Parameters</h5>
+<pre><code>{
+  &quot;api_key&quot;: {
+    &quot;type&quot;: &quot;securestring&quot;,
+    &quot;uiDefinition&quot;: {
+      &quot;displayName&quot;: &quot;API Key&quot;,
+      &quot;description&quot;: &quot;The API Key for this api&quot;,
+      &quot;tooltip&quot;: &quot;Provide your API Key&quot;,
+      &quot;constraints&quot;: {
+        &quot;tabIndex&quot;: 2,
+        &quot;clearText&quot;: false,
+        &quot;required&quot;: &quot;true&quot;
+      }
+    }
+  }
+}</code></pre>
+<h4>Outputs</h4>
+<table>
+<thead><tr>
+  <th>Output name</th>
+  <th>Type</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>Response</td><td></td><td></td></tr></tbody></table>
+<h4>Completion</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Output Mode</td><td>All</td></tr></tbody></table>
+<h3 id="get-team-information">Get team information</h3>
+<h4>Details</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Get team information</td></tr><tr><td>Description</td><td>Retrieve details of football teams using either team name or team ID. If multiple teams are found, only the first one is returned initially. If the first team is incorrect, additional teams can be retrieved by iterating through the response.
+</td></tr><tr><td>Type</td><td>Connector</td></tr><tr><td>Available to</td><td>VARify Bot</td></tr><tr><td>Trigger</td><td>By agent</td></tr><tr><td>Enabled</td><td>On</td></tr><tr><td>Connection Reference</td><td>ba_vaRifyBot.shared_api-2dfootball-5fef65ead3619d20b2-5fd08fbdd201909bb3.shared-api-2dfootbal-531c3508-438e-415e-90c3-d0b7267b6cf0</td></tr><tr><td>Operation</td><td>getTeams</td></tr><tr><td>Connection Mode</td><td>Invoker</td></tr></tbody></table>
+<h4>Connector</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Icon</td><td><img src="data:image/png;base64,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" alt="Connector Icon" style="height:32px;" /></td></tr><tr><td>Display Name</td><td>API-Football</td></tr><tr><td>Description</td><td>REST API for football data including live scores, fixtures, and player stats.</td></tr><tr><td>Connector Type</td><td>Custom</td></tr><tr><td>Brand Color</td><td><span style="display:inline-block;width:16px;height:16px;background:#007ee5;border:1px solid #ccc;vertical-align:middle;"></span> #007ee5</td></tr></tbody></table>
+<h5>OpenAPI Definition</h5>
+<pre><code>{
+  &quot;swagger&quot;: &quot;2.0&quot;,
+  &quot;info&quot;: {
+    &quot;title&quot;: &quot;API-Football&quot;,
+    &quot;description&quot;: &quot;REST API for football data including live scores, fixtures, and player stats.&quot;,
+    &quot;version&quot;: &quot;1.0.0&quot;
+  },
+  &quot;host&quot;: &quot;v3.football.api-sports.io&quot;,
+  &quot;basePath&quot;: &quot;/&quot;,
+  &quot;schemes&quot;: [
+    &quot;https&quot;
+  ],
+  &quot;consumes&quot;: [
+    &quot;application/json&quot;
+  ],
+  &quot;produces&quot;: [
+    &quot;application/json&quot;
+  ],
+  &quot;paths&quot;: {
+    &quot;/status&quot;: {
+      &quot;get&quot;: {
+        &quot;summary&quot;: &quot;Check API status&quot;,
+        &quot;description&quot;: &quot;Returns the API status and server time.&quot;,
+        &quot;operationId&quot;: &quot;getApiStatus&quot;,
+        &quot;responses&quot;: {
+          &quot;200&quot;: {
+            &quot;description&quot;: &quot;Successful response&quot;,
+            &quot;schema&quot;: {
+              &quot;type&quot;: &quot;object&quot;
+            }
+          }
+        }
+      }
+    },
+    &quot;/fixtures&quot;: {
+      &quot;get&quot;: {
+        &quot;summary&quot;: &quot;Get fixtures&quot;,
+        &quot;description&quot;: &quot;Retrieve football match fixtures. Supports fetching the last and next fixture of a specific team.\n&quot;,
+        &quot;operationId&quot;: &quot;getFixtures&quot;,
+        &quot;parameters&quot;: [
+          {
+            &quot;name&quot;: &quot;league&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: true,
+            &quot;type&quot;: &quot;integer&quot;
+          },
+          {
+            &quot;name&quot;: &quot;season&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: true,
+            &quot;type&quot;: &quot;integer&quot;
+          },
+          {
+            &quot;name&quot;: &quot;team&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: false,
+            &quot;type&quot;: &quot;integer&quot;,
+            &quot;description&quot;: &quot;The ID of the team to fetch fixtures for.&quot;
+          },
+          {
+            &quot;name&quot;: &quot;last&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: false,
+            &quot;type&quot;: &quot;integer&quot;,
+            &quot;description&quot;: &quot;The number of past fixtures to retrieve (e.g., 1 for last fixture).&quot;
+          },
+          {
+            &quot;name&quot;: &quot;next&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: false,
+            &quot;type&quot;: &quot;integer&quot;,
+            &quot;description&quot;: &quot;The number of upcoming fixtures to retrieve (e.g., 1 for next fixture).&quot;
+          }
+        ],
+        &quot;responses&quot;: {
+          &quot;200&quot;: {
+            &quot;description&quot;: &quot;Successful response&quot;,
+            &quot;schema&quot;: {
+              &quot;type&quot;: &quot;object&quot;
+            }
+          }
+        }
+      }
+    },
+    &quot;/teams&quot;: {
+      &quot;get&quot;: {
+        &quot;summary&quot;: &quot;Get team information&quot;,
+        &quot;description&quot;: &quot;Retrieve details of football teams using either team name or team ID. If multiple teams are found, only the first one is returned initially. If the first team is incorrect, additional teams can be retrieved by iterating through the response.\n&quot;,
+        &quot;operationId&quot;: &quot;getTeams&quot;,
+        &quot;parameters&quot;: [
+          {
+            &quot;name&quot;: &quot;id&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: false,
+            &quot;type&quot;: &quot;integer&quot;,
+            &quot;description&quot;: &quot;The ID of the team.&quot;
+          },
+          {
+            &quot;name&quot;: &quot;name&quot;,
+            &quot;in&quot;: &quot;query&quot;,
+            &quot;required&quot;: false,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;The name of the team (if ID is not known).&quot;
+          }
+        ],
+        &quot;responses&quot;: {
+          &quot;200&quot;: {
+            &quot;description&quot;: &quot;Successful response&quot;,
+            &quot;schema&quot;: {
+              &quot;type&quot;: &quot;object&quot;
+            }
+          }
+        }
+      }
+    }
+  },
+  &quot;securityDefinitions&quot;: {
+    &quot;ApiKeyAuth&quot;: {
+      &quot;type&quot;: &quot;apiKey&quot;,
+      &quot;in&quot;: &quot;header&quot;,
+      &quot;name&quot;: &quot;x-apisports-key&quot;
+    }
+  },
+  &quot;security&quot;: [
+    {
+      &quot;ApiKeyAuth&quot;: []
+    }
+  ]
+}</code></pre>
+<h5>Connection Parameters</h5>
+<pre><code>{
+  &quot;api_key&quot;: {
+    &quot;type&quot;: &quot;securestring&quot;,
+    &quot;uiDefinition&quot;: {
+      &quot;displayName&quot;: &quot;API Key&quot;,
+      &quot;description&quot;: &quot;The API Key for this api&quot;,
+      &quot;tooltip&quot;: &quot;Provide your API Key&quot;,
+      &quot;constraints&quot;: {
+        &quot;tabIndex&quot;: 2,
+        &quot;clearText&quot;: false,
+        &quot;required&quot;: &quot;true&quot;
+      }
+    }
+  }
+}</code></pre>
+<h4>Inputs</h4>
+<table>
+<thead><tr>
+  <th>Input name</th>
+  <th>Fill using</th>
+  <th>Type</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>name</td><td>Dynamically fill with AI</td><td></td><td>The name of the team (if ID is not known).</td></tr></tbody></table>
+<h4>Outputs</h4>
+<table>
+<thead><tr>
+  <th>Output name</th>
+  <th>Type</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>Response</td><td></td><td></td></tr></tbody></table>
+<h4>Completion</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Output Mode</td><td>All</td></tr></tbody></table>
+<h3 id="varify_introduction">VARify_Introduction</h3>
+<h4>Details</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>VARify_Introduction</td></tr><tr><td>Type</td><td>Flow</td></tr><tr><td>Available to</td><td>VARify Bot</td></tr><tr><td>Trigger</td><td>By agent</td></tr><tr><td>Enabled</td><td>On</td></tr><tr><td>Flow ID</td><td><a href="../FlowDoc VARify_Introduction/index-VARify_Introduction.html">0e0dd588-ba10-f011-9989-6045bd0e2fc6</a></td></tr><tr><td>Agent Flow</td><td><a href="../FlowDoc VARify_Introduction/index-VARify_Introduction.html">VARify_Introduction</a></td></tr></tbody></table>
+<h4>Outputs</h4>
+<table>
+<thead><tr>
+  <th>Output name</th>
+  <th>Type</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>varresponse</td><td></td><td></td></tr></tbody></table>
+<h4>Completion</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Output Mode</td><td>All</td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

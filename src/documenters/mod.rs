@@ -1,3 +1,6 @@
+pub mod agent;
+pub mod agent_graph;
+pub mod agent_icons;
 pub mod ai_model;
 pub mod app;
 pub mod app_defaults;

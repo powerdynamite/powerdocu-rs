@@ -495,6 +495,7 @@ pub struct RibbonCustomization {
     pub enable_rule_count: usize,
 }
 
+#[derive(Clone)]
 pub struct ConnectorDefinition {
     pub id: Option<String>,
     pub name: Option<String>,
@@ -504,6 +505,7 @@ pub struct ConnectorDefinition {
     pub icon_brand_color: Option<String>,
 }
 
+#[derive(Clone)]
 pub struct ConnectionReferenceDefinition {
     pub logical_name: Option<String>,
     pub display_name: Option<String>,

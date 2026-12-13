@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="626pt" height="1083pt" viewBox="0.00 0.00 625.88 1083.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>Favourite Team(FavouriteTeam)</title>
+<rect x="0" y="0" width="625.88" height="1083.20" fill="white" stroke="none"/>
+<g id="clust1" class="cluster"><title>cluster_ConditionGroupconditionGroup_fdqyvX</title>
+<rect x="72.38" y="398.00" width="481.11" height="316.40" rx="0" fill="#e7f4ff" stroke="#118dff" stroke-width="1"/>
+</g>
+<g id="clust2" class="cluster"><title>cluster_ConditionGroupconditionGroup_6cT6w3</title>
+<rect x="33.10" y="754.40" width="559.68" height="320.80" rx="0" fill="#e7f4ff" stroke="#118dff" stroke-width="1"/>
+</g>
+<g id="edge1" class="edge"><title>Trigger Favourite Team (FavouriteTeam)&#45;&#45;InvokeFlowActioninvokeFlowAction_p96yAd</title>
+<path fill="none" stroke="black" stroke-width="1" d="M312.94,92.40C312.94,112.40 312.94,112.40 312.94,122.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="309.44,122.40 312.94,132.40 316.44,122.40 309.44,122.40"/>
+</g>
+<g id="edge2" class="edge"><title>InvokeFlowActioninvokeFlowAction_p96yAd&#45;&#45;SendActivitysendActivity_dorBqu</title>
+<path fill="none" stroke="black" stroke-width="1" d="M312.94,250.40C312.94,270.40 312.94,270.40 312.94,280.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="309.44,280.40 312.94,290.40 316.44,280.40 309.44,280.40"/>
+</g>
+<g id="edge3" class="edge"><title>SendActivitysendActivity_dorBqu&#45;&#45;conditionnode-conditionItem_BF4iHG</title>
+<path fill="none" stroke="black" stroke-width="1" d="M312.94,358.00C312.94,385.00 312.94,385.00 312.94,402.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="309.44,402.00 312.94,412.00 316.44,402.00 309.44,402.00"/>
+</g>
+<g id="edge4" class="edge"><title>conditionnode-conditionItem_BF4iHG&#45;&#45;Questionquestion_1G5Gnl</title>
+<path fill="none" stroke="black" stroke-width="1" d="M312.94,496.40C312.94,503.40 312.94,503.40 312.94,500.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="309.44,500.40 312.94,510.40 316.44,500.40 309.44,500.40"/>
+</g>
+<g id="edge5" class="edge"><title>Questionquestion_1G5Gnl&#45;&#45;conditionnode-conditionItem_eSulDt</title>
+<path fill="none" stroke="black" stroke-width="1" d="M276.95,628.40C276.95,698.40 312.94,698.40 312.94,758.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="309.44,758.40 312.94,768.40 316.44,758.40 309.44,758.40"/>
+</g>
+<g id="edge6" class="edge"><title>conditionnode-conditionItem_eSulDt&#45;&#45;BeginDialogqrrhti</title>
+<path fill="none" stroke="black" stroke-width="1" d="M312.94,852.80C312.94,859.80 312.94,859.80 312.94,856.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="309.44,856.80 312.94,866.80 316.44,856.80 309.44,856.80"/>
+</g>
+<g id="edge7" class="edge"><title>Questionquestion_1G5Gnl&#45;&#45;elseactionsnode-ConditionGroupconditionGroup_6cT6w3</title>
+<path fill="none" stroke="black" stroke-width="1" d="M348.93,628.40C348.93,780.00 312.94,780.00 312.94,921.60"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="309.44,921.60 312.94,931.60 316.44,921.60 309.44,921.60"/>
+</g>
+<g id="edge8" class="edge"><title>elseactionsnode-ConditionGroupconditionGroup_6cT6w3&#45;&#45;SendActivitysendActivity_WWjdrk</title>
+<path fill="none" stroke="black" stroke-width="1" d="M312.94,982.40C312.94,989.40 312.94,989.40 312.94,986.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="309.44,986.40 312.94,996.40 316.44,986.40 309.44,986.40"/>
+</g>
+<g id="edge11" class="edge"><title>ConditionGroupconditionGroup_6cT6w3_cluster_exit&#45;&#45;EndDialogKOBH9z</title>
+<path fill="none" stroke="black" stroke-width="1" d="M312.94,1065.20C312.94,853.80 312.94,853.80 312.94,652.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="316.44,652.40 312.94,642.40 309.44,652.40 316.44,652.40"/>
+</g>
+<g id="node1" class="node"><title>Trigger Favourite Team (FavouriteTeam)</title>
+<rect fill="white" stroke="#0077ff" stroke-width="2" x="157.73" y="8.00" width="310.42" height="84.40" rx="6"/>
+<rect fill="#0077ff" stroke="#0077ff" x="157.73" y="8.00" width="310.42" height="22.80" rx="6"/>
+<text text-anchor="middle" x="312.94" y="24.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Trigger - Favourite Team</text>
+<text text-anchor="middle" x="312.94" y="46.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">The agent chooses</text>
+<text text-anchor="middle" x="312.94" y="63.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Describe what the topic does:</text>
+<text text-anchor="middle" x="312.94" y="80.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">This tool can handle queries like these:</text>
+</g>
+<g id="node2" class="node"><title>InvokeFlowActioninvokeFlowAction_p96yAd</title>
+<rect fill="white" stroke="#0078d4" stroke-width="2" x="160.71" y="132.40" width="304.46" height="118.00" rx="6"/>
+<rect fill="#0078d4" stroke="#0078d4" x="160.71" y="132.40" width="304.46" height="22.80" rx="6"/>
+<text text-anchor="middle" x="312.94" y="148.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Call a flow</text>
+<text text-anchor="middle" x="312.94" y="171.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Flow:  VARify_Introduction</text>
+<text text-anchor="middle" x="312.94" y="187.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Inputs:</text>
+<text text-anchor="middle" x="312.94" y="204.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">text_1: (x) =System.User.DisplayName</text>
+<text text-anchor="middle" x="312.94" y="221.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Outputs:</text>
+<text text-anchor="middle" x="312.94" y="238.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">varresponse: (x) Topic.varResponse</text>
+</g>
+<g id="node3" class="node"><title>SendActivitysendActivity_dorBqu</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="8.00" y="290.40" width="609.88" height="67.60" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="8.00" y="290.40" width="609.88" height="22.80" rx="6"/>
+<text text-anchor="middle" x="312.94" y="306.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Message</text>
+<text text-anchor="middle" x="312.94" y="329.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">I can see that your favourite team is {Topic.varResponse}.</text>
+<text text-anchor="middle" x="312.94" y="345.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">I can provide you with team information and details of their last and next fixture.</text>
+</g>
+<g id="node4" class="node"><title>conditionnode-conditionItem_BF4iHG</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="82.38" y="412.00" width="461.11" height="84.40" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="82.38" y="412.00" width="461.11" height="22.80" rx="6"/>
+<text text-anchor="middle" x="312.94" y="428.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="312.94" y="450.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) Topic.varResponse</text>
+<text text-anchor="middle" x="312.94" y="467.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">is equal to</text>
+<text text-anchor="middle" x="312.94" y="484.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">&quot;I can see that you have not yet selected a favourite team.&quot;</text>
+</g>
+<g id="node5" class="node"><title>Questionquestion_1G5Gnl</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="158.70" y="510.40" width="308.49" height="118.00" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="158.70" y="510.40" width="308.49" height="22.80" rx="6"/>
+<text text-anchor="middle" x="312.94" y="526.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Question:</text>
+<text text-anchor="middle" x="312.94" y="549.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Would you like to set a favourite team?</text>
+<text text-anchor="middle" x="312.94" y="565.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Identify: ClosedList (Embedded)</text>
+<text text-anchor="middle" x="312.94" y="582.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Yes, No</text>
+<text text-anchor="middle" x="312.94" y="599.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Save user response as:</text>
+<text text-anchor="middle" x="312.94" y="616.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) Topic.varSetFavouriteTeam</text>
+</g>
+<g id="node6" class="node"><title>conditionnode-conditionItem_eSulDt</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="71.84" y="768.40" width="482.21" height="84.40" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="71.84" y="768.40" width="482.21" height="22.80" rx="6"/>
+<text text-anchor="middle" x="312.94" y="784.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="312.94" y="807.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) Topic.varSetFavouriteTeam</text>
+<text text-anchor="middle" x="312.94" y="823.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">is equal to</text>
+<text text-anchor="middle" x="312.94" y="840.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">&#39;ba_vaRifyBot.topic.FavouriteTeam.main.question_1G5Gnl&#39;.Yes</text>
+</g>
+<g id="node7" class="node"><title>BeginDialogqrrhti</title>
+<rect fill="white" stroke="#0077ff" stroke-width="2" x="182.20" y="866.80" width="261.47" height="50.80" rx="6"/>
+<rect fill="#0077ff" stroke="#0077ff" x="182.20" y="866.80" width="261.47" height="22.80" rx="6"/>
+<text text-anchor="middle" x="312.94" y="883.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Redirect to topic</text>
+<text text-anchor="middle" x="312.94" y="905.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Target Topic: SetFavouriteTeam</text>
+</g>
+<g id="node8" class="node"><title>elseactionsnode-ConditionGroupconditionGroup_6cT6w3</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="228.33" y="931.60" width="169.22" height="50.80" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="228.33" y="931.60" width="169.22" height="22.80" rx="6"/>
+<text text-anchor="middle" x="312.94" y="947.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="312.94" y="970.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">All Other Conditions</text>
+</g>
+<g id="node9" class="node"><title>SendActivitysendActivity_WWjdrk</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="43.10" y="996.40" width="539.68" height="50.80" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="43.10" y="996.40" width="539.68" height="22.80" rx="6"/>
+<text text-anchor="middle" x="312.94" y="1012.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Message</text>
+<text text-anchor="middle" x="312.94" y="1035.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Ok- I can give you information related to any football teams or fixtures.</text>
+</g>
+<g id="node11" class="node"><title>EndDialogKOBH9z</title>
+<rect fill="white" stroke="#6bb700" stroke-width="2" x="259.46" y="642.40" width="106.95" height="44.00" rx="6"/>
+<rect fill="#6bb700" stroke="#6bb700" x="259.46" y="642.40" width="106.95" height="22.80" rx="6"/>
+<text text-anchor="middle" x="312.94" y="658.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">End dialog</text>
+</g>
+</g>
+</svg>

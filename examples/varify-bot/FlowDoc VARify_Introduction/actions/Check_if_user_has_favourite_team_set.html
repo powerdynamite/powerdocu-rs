@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Action: Check_if_user_has_favourite_team_set</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">VARify_Introduction</div>
+<ul class="nav-list">
+  <li><a href="../../solution-VARify.html">Solution</a></li>
+  <li><a href="../index-VARify_Introduction.html">Overview</a></li>
+  <li><a href="../connections-VARify_Introduction.html">Connection References</a></li>
+  <li><a href="../variables-VARify_Introduction.html">Variables</a></li>
+  <li><a href="../triggersactions-VARify_Introduction.html">Triggers &amp; Actions</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Flow Documentation - VARify_Introduction</h1>
+<table>
+<thead><tr>
+  <th>Flow Name</th>
+  <th>VARify_Introduction</th>
+</tr></thead>
+<tbody>
+<tr><td>Flow Name</td><td>VARify_Introduction</td></tr><tr><td>Flow ID</td><td>0E0DD588-BA10-F011-9989-6045BD0E2FC6</td></tr><tr><td>Flow Type</td><td>Cloud Flow</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 9:03 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0)</td></tr><tr><td>Number of Variables</td><td>1</td></tr><tr><td>Number of Actions</td><td>10</td></tr></tbody></table>
+<h2>Check_if_user_has_favourite_team_set</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Check_if_user_has_favourite_team_set</td></tr><tr><td>Type</td><td>OpenApiConnection</td></tr><tr><td>Connection</td><td><a href="https://docs.microsoft.com/connectors/commondataserviceforapps">Microsoft Dataverse</a></td></tr></tbody></table>
+<h3>Inputs</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>metadata</td><td><table class="expression-table"><tr><td>operationMetadataId</td><td><code>18280508-2fb6-4bad-8ef3-05dfa6648b28</code></td></tr></table></td></tr><tr><td>parameters</td><td><table class="expression-table"><tr><td>entityName</td><td><code>ba_favouriteteams</code></td></tr><tr><td>$filter</td><td><code>ba_user eq &#39;@{triggerBody()[&#39;text_1&#39;]}&#39;</code></td></tr><tr><td>$top</td><td><code>1</code></td></tr></table></td></tr><tr><td>host</td><td><table class="expression-table"><tr><td>connectionName</td><td><code>shared_commondataserviceforapps</code></td></tr><tr><td>operationId</td><td><code>ListRecords</code></td></tr><tr><td>apiId</td><td><code>/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps</code></td></tr></table></td></tr><tr><td>authentication</td><td><code>@parameters(&#39;$authentication&#39;)</code></td></tr></tbody></table>
+<h3>Next Action(s) Conditions</h3>
+<table>
+<thead><tr>
+  <th>Next Action</th>
+</tr></thead>
+<tbody>
+<tr><td><a href="Condition.html">Condition [Succeeded]</a></td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

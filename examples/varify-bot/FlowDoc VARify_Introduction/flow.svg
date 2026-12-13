@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="160pt" height="212pt" viewBox="0 0 160.3 212.5" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>VARify_Introduction</title>
+<rect width="100%" height="100%" fill="white"/>
+<g class="node"><rect x="42.2" y="8.0" width="76.0" height="33.5" rx="6" fill="white" stroke="#0077ff" stroke-width="2"/>
+<text x="50.2" y="30.0" font-family="Helvetica,Arial,sans-serif" font-size="14">manual</text>
+</g>
+<g class="node"><rect x="8.0" y="77.5" width="144.3" height="33.5" rx="6" fill="white" stroke="#770bd6" stroke-width="2"/>
+<text x="16.0" y="99.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Initialize_variable</text>
+</g>
+<g class="cluster"><rect x="30.2" y="147.0" width="100.0" height="57.5" fill="#ffffff" stroke="#000090"/></g>
+<g class="node"><rect x="42.2" y="159.0" width="76.0" height="33.5" rx="6" fill="white" stroke="#8c3900" stroke-width="2"/>
+<text x="50.2" y="181.0" font-family="Helvetica,Arial,sans-serif" font-size="14">Try</text>
+</g>
+<g class="edge"><path d="M80.2,111.0 C80.2,124.5 80.2,124.5 80.2,138.0" fill="none" stroke="black"/><polygon points="76.2,138.0 84.2,138.0 80.2,146.0" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M80.2,41.5 C80.2,55.0 80.2,55.0 80.2,68.5" fill="none" stroke="black"/><polygon points="76.2,68.5 84.2,68.5 80.2,76.5" fill="black" stroke="black"/></g>
+</svg>

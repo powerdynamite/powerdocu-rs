@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topic: Favourite Team</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">VARify Bot</div>
+<ul class="nav-list">
+  <li><a href="../../solution-VARify.html">Solution</a></li>
+  <li><a href="../index-VARify-Bot.html">Overview</a></li>
+  <li><a href="../knowledge-VARify-Bot.html">Knowledge</a></li>
+  <li><a href="../tools-VARify-Bot.html">Tools</a></li>
+  <li><a href="../entities-VARify-Bot.html">Entities</a></li>
+  <li><a href="../variables-VARify-Bot.html">Variables</a></li>
+  <li><a href="../agents-VARify-Bot.html">Agents</a></li>
+  <li><a href="../topics-VARify-Bot.html">Topics</a></li>
+  <li><a href="../channels-VARify-Bot.html">Channels</a></li>
+  <li><a href="../settings-VARify-Bot.html">Settings</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Agent - VARify Bot</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Agent Name</td><td>VARify Bot</td></tr><tr><td>Agent Logo</td><td><img src="../agentlogo-VARify-Bot.png" alt="Agent Logo" /></td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 9:03 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0)</td></tr></tbody></table>
+
+<h2>Topic: Favourite Team</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Favourite Team</td></tr><tr><td>Type</td><td>Topic</td></tr><tr><td>Topic Kind</td><td>AdaptiveDialog</td></tr><tr><td>Model Description</td><td>Topic to check if user has saved a favourite team</td></tr></tbody></table>
+<h3>Trigger</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Trigger Type</td><td>By agent</td></tr><tr><td>Trigger Kind</td><td>OnRecognizedIntent</td></tr></tbody></table>
+<h3>Variables</h3>
+<table>
+<thead><tr>
+  <th>Variable</th>
+  <th>Scope</th>
+  <th>Usage</th>
+</tr></thead>
+<tbody>
+<tr><td>init:Topic.varSetFavouriteTeam</td><td>Topic</td><td>Question response</td></tr><tr><td>Topic.varResponse</td><td>Topic</td><td><a href="#action-step-1">Output binding (invokeFlowAction_p96yAd)</a></td></tr></tbody></table>
+<h3>Actions</h3>
+<table>
+<thead><tr><th>Step</th><th>Action</th><th>Details</th></tr></thead>
+<tbody>
+<tr id="action-step-1"><td>1</td><td>InvokeFlowAction</td><td><strong>Input: text_1</strong>: =System.User.DisplayName<br/><strong>Output: varresponse</strong>: Topic.varResponse</td></tr><tr id="action-step-2"><td>2</td><td>SendActivity</td><td><strong>Message</strong>: I can see that your favourite team is {Topic.varResponse}.
+
+I can provide you with team information and details of their last and next fixture.</td></tr><tr id="action-step-3"><td>3</td><td>ConditionGroup</td><td></td></tr><tr class="action-branch"><td></td><td style="padding-left:20px" colspan="2"><em>&#8594; If: =Topic.varResponse = &quot;I can see that you have not yet selected a favourite team.&quot;</em></td></tr><tr id="action-step-3-1"><td>3.1</td><td style="padding-left:40px">Question</td><td><strong>Response Variable</strong>: init:Topic.varSetFavouriteTeam</td></tr><tr id="action-step-3-2"><td>3.2</td><td style="padding-left:40px">ConditionGroup</td><td></td></tr><tr class="action-branch"><td></td><td style="padding-left:60px" colspan="2"><em>&#8594; If: =Topic.varSetFavouriteTeam = &#39;ba_vaRifyBot.topic.FavouriteTeam.main.question_1G5Gnl&#39;.Yes</em></td></tr><tr id="action-step-3-2-1"><td>3.2.1</td><td style="padding-left:80px">BeginDialog</td><td><strong>Target Topic</strong>: SetFavouriteTeam</td></tr><tr id="action-step-3-3"><td>3.3</td><td style="padding-left:40px">EndDialog</td><td></td></tr></tbody></table>
+<h3>Topic Flow</h3>
+<p><a href="FavouriteTeam-detailed.svg" target="_blank"><img src="FavouriteTeam-detailed.svg" alt="Topic Flow Diagram" /></a></p>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

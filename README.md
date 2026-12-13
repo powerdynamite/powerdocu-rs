@@ -4,7 +4,7 @@ A Rust port of **[PowerDocu](https://github.com/modery/PowerDocu)** by Rene Mode
 
 All credit for the original tool, its parsing logic and its document structure goes to PowerDocu (MIT license). This port keeps the same output layout, the same command-line options and the same config file, and runs as one small binary on Windows, macOS and Linux without the .NET runtime.
 
-> **Status: work in progress.** The port is done in stages. Stages 1 to 4 (solution documentation, cloud flows, canvas apps, model-driven apps and process components) are complete, in Markdown and HTML. See [Port status](#port-status).
+> **Status: work in progress.** The port is done in stages. Stages 1 to 5 (solution documentation, cloud flows, canvas apps, model-driven apps, process components and Copilot Studio agents) are complete, in Markdown and HTML. See [Port status](#port-status).
 
 ## Why a Rust port?
 
@@ -75,13 +75,18 @@ The same layout as PowerDocu ([OUTPUT-STRUCTURE.MD](https://github.com/modery/Po
 ├── WorkflowDoc <workflow name>/    classic (background/real-time) workflow: trigger, steps, conditions, diagram
 ├── DesktopFlowDoc <flow name>/     desktop flow (Power Automate Desktop): actions, variables, subflows, diagrams
 ├── DataflowDoc <dataflow name>/    dataflow: queries, M code, field mappings, refresh settings
+├── AgentDoc <agent name>/          Copilot Studio agent:
+│   ├── index-, knowledge-, tools-, entities-, variables-, agents-, topics-, channels-, settings-<agent>.md / .html
+│   ├── topic-dataflow.svg / .png   which topics call other topics, with the data they pass
+│   ├── Topics/                     one page and one flow diagram (<topic>-detailed.svg / .png) per topic
+│   └── Knowledge/                  one page per knowledge source
 ├── dataverse.svg / .png            table relationship diagram
 ├── solution-components.svg / .png  solution component relationship diagram
 ├── style.css                       HTML stylesheet (the same as PowerDocu)
 └── .order                          page order for Azure DevOps wikis
 ```
 
-The [`examples`](examples) folder has the output for four public [PnP Power Platform samples](https://github.com/pnp/powerplatform-samples) (MIT license), and one small synthetic solution:
+The [`examples`](examples) folder has the output for five public [PnP Power Platform samples](https://github.com/pnp/powerplatform-samples) (MIT license), and one small synthetic solution:
 
 - [Leave Request](examples/leave-request/solution-LeaveRequestTemplateDataverse.md): 6 tables, lookups, forms, views
 - [Prompt Manager](examples/PromptManager_1_0_0_6_managed/solution-PromptManager.md): security roles, managed solution
@@ -89,6 +94,7 @@ The [`examples`](examples) folder has the output for four public [PnP Power Plat
 - [Contoso School](examples/ContosoSchool/solution-ContosoSchool.md): cloud flows with variables, scopes and a switch ([flow](examples/ContosoSchool/FlowDoc%20CreateTemplate/index-CreateTemplate.md)), and a canvas app ([app](examples/ContosoSchool/AppDoc%20Contoso%20School/index-Contoso-School.md))
 - The Leave Request canvas app: [app](examples/leave-request/AppDoc%20Leave%20Request%20Template%20-%20Dataverse/index-Leave-Request-Template---Dataverse.md), with 8 screens, variables, collections and a screen navigation diagram
 - Model-driven apps: [Leave Request Management](examples/leave-request/MDADoc%20Leave%20Request%20Management/mda-Leave-Request-Management.md), [Incident Monitoring](examples/incident-reporting/MDADoc%20Incident%20Monitoring/mda-Incident-Monitoring.md)
+- Copilot Studio agent: [VARify Bot](examples/varify-bot/AgentDoc%20VARify%20Bot/index-VARify-Bot.md) with connector and flow tools, topics with conditions and questions ([topics](examples/varify-bot/AgentDoc%20VARify%20Bot/topics-VARify-Bot.md), [tools](examples/varify-bot/AgentDoc%20VARify%20Bot/tools-VARify-Bot.md))
 - [Process samples](examples/process-samples/solution-ProcessSamples.md) (made for this project): a classic workflow ([workflow](examples/process-samples/WorkflowDoc%20Key%20account%20check/index-Key-account-check.md)), a desktop flow ([desktop flow](examples/process-samples/DesktopFlowDoc%20Invoice%20reader/desktopflow-Invoice-reader.md)) and a dataflow ([dataflow](examples/process-samples/DataflowDoc%20Load%20accounts/dataflow-Load-accounts.md))
 
 ### Diagrams
@@ -103,7 +109,7 @@ PowerDocu uses Graphviz for its diagrams. powerdocu-rs uses the Graphviz `dot` p
 | 2 | Cloud flows: overview, connections, variables, trigger and action pages with inputs and expressions, run-after conditions, top-level and detailed flow diagrams; flow links in the component graph | Done |
 | 3 | Canvas apps (.msapp, in a solution or alone): app properties and preview flags, statistics, variables and collections with their use, data sources with table definitions, resources, controls by screen with properties, colours and default values, control icons, app logo, screen navigation diagram; canvas app links in the component graph | Done |
 | 4 | Model-driven apps (site map, tables, forms, views, roles), business process flows (stages, steps, diagram), classic workflows (XAML steps, conditions, field values, diagram), desktop flows (Robin script actions, variables, subflows, diagrams), dataflows (queries, M code, mappings, refresh), AI models; their links in the component graph | Done |
-| 5 | Copilot Studio agents | Planned |
+| 5 | Copilot Studio agents: overview, instructions, knowledge sources (with Dataverse tables and glossary), tools (connectors with OpenAPI definitions, flows, prompts, MCP servers), connected agents, topics with trigger phrases, variables and actions, topic flow diagrams (cards for messages, questions, conditions, adaptive cards and more), topic data flow diagram, entities, global variables with their use, settings; agent links in the component graph | Done |
 | 6 | Word (.docx) output | Planned |
 | 7 | Browser app (WebAssembly) | Planned |
 
@@ -117,6 +123,7 @@ Differences from PowerDocu that are known:
 - Canvas app HTML pages close the first control table before the first property category (PowerDocu leaves it open). Markdown links to data source pages use the file name that is written (PowerDocu links to an unsafe name when the data source name has special characters).
 - The built-in diagram layout does not put containers inside other containers (Graphviz does). Install Graphviz for the same workflow and desktop flow diagrams as PowerDocu.
 - Dataflow dates are shown in UTC in the format `MM/dd/yyyy HH:mm:ss`. As in PowerDocu, dataflows are read only when classic workflows are documented.
+- Agent topic diagrams with the built-in layout put condition branches one below the other (Graphviz puts them side by side). Card icons are shown only in Graphviz diagrams.
 - Text in Markdown tables is escaped and padded in the same way as PowerDocu's Markdown library, but the files are not identical byte by byte.
 
 ## Build

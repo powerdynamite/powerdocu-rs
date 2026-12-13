@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="497pt" height="292pt" viewBox="0.00 0.00 496.98 292.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>SolutionComponentRelationships</title>
+<rect x="0" y="0" width="496.98" height="292.00" fill="white" stroke="none"/>
+<text text-anchor="middle" x="248.49" y="26.00" font-family="Helvetica,Arial,sans-serif" font-size="18.00">Solution Component Relationships</text>
+<g id="clust1" class="cluster"><title>cluster_legend</title>
+<rect x="8.00" y="38.00" width="98.00" height="186.00" rx="6" fill="none" stroke="#999999" stroke-width="1"/>
+<text text-anchor="middle" x="57.00" y="53.00" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Legend</text>
+</g>
+<g id="edge3" class="edge"><title>Agent-VARify Bot&#45;&#45;Flow-VARify_Introduction</title>
+<path fill="none" stroke="#2874A6" stroke-width="1.5" d="M104.56,266.00C148.64,266.00 148.64,191.00 182.72,191.00"/>
+<polygon fill="#2874A6" stroke="#2874A6" stroke-width="1.5" points="182.72,194.50 192.72,191.00 182.72,187.50 182.72,194.50"/>
+<text text-anchor="middle" x="138.42" y="241.87" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#2874A6">uses as tool</text>
+</g>
+<g id="edge4" class="edge"><title>Flow-VARify_Introduction&#45;&#45;Table-Favourite Team</title>
+<path fill="none" stroke="#B9770E" stroke-width="1.5" d="M307.61,191.00C350.97,191.00 350.97,166.13 384.33,166.13"/>
+<polygon fill="#B9770E" stroke="#B9770E" stroke-width="1.5" points="384.33,169.63 394.33,166.13 384.33,162.63 384.33,169.63"/>
+<text text-anchor="middle" x="340.92" y="180.99" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#B9770E">uses table</text>
+</g>
+<g id="edge5" class="edge"><title>Flow-VARify_SetFavouriteTeam&#45;&#45;Table-Favourite Team</title>
+<path fill="none" stroke="#B9770E" stroke-width="1.5" d="M324.33,131.00C359.33,131.00 359.33,155.87 384.33,155.87"/>
+<polygon fill="#B9770E" stroke="#B9770E" stroke-width="1.5" points="384.33,159.37 394.33,155.87 384.33,152.37 384.33,159.37"/>
+<text text-anchor="middle" x="351.22" y="135.01" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#B9770E">uses table</text>
+</g>
+<g id="node1" class="node"><title>Agent-VARify Bot</title>
+<polygon fill="#6C3483" stroke="#333333" stroke-width="1" points="21.44,248.00 92.56,248.00 104.56,266.00 92.56,284.00 21.44,284.00 9.44,266.00"/>
+<text text-anchor="middle" x="57.00" y="269.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">VARify Bot</text>
+</g>
+<g id="node2" class="node"><title>Flow-VARify_Introduction</title>
+<rect fill="#2874A6" stroke="#333333" stroke-width="1" x="192.72" y="173.00" width="114.89" height="36.00"/>
+<text text-anchor="middle" x="250.16" y="194.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">VARify_Introduction</text>
+</g>
+<g id="node3" class="node"><title>Flow-VARify_SetFavouriteTeam</title>
+<rect fill="#2874A6" stroke="#333333" stroke-width="1" x="176.00" y="113.00" width="148.33" height="36.00"/>
+<text text-anchor="middle" x="250.16" y="134.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">VARify_SetFavouriteTeam</text>
+</g>
+<g id="node4" class="node"><title>Table-Favourite Team</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M394.33,144.00A47.33,5 0 0 0 488.98,144.00V178.00A47.33,5 0 0 1 394.33,178.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M394.33,144.00A47.33,5 0 0 1 488.98,144.00"/>
+<text text-anchor="middle" x="441.65" y="164.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Favourite Team</text>
+</g>
+<g id="node5" class="node"><title>legend_Agent</title>
+<polygon fill="#6C3483" stroke="#333333" stroke-width="1" points="30.00,70.00 84.00,70.00 96.00,88.00 84.00,106.00 30.00,106.00 18.00,88.00"/>
+<text text-anchor="middle" x="57.00" y="91.15" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#ffffff">Agent</text>
+</g>
+<g id="node6" class="node"><title>legend_Flow</title>
+<rect fill="#2874A6" stroke="#333333" stroke-width="1" x="30.00" y="120.00" width="54.00" height="36.00"/>
+<text text-anchor="middle" x="57.00" y="141.15" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#ffffff">Flow</text>
+</g>
+<g id="node7" class="node"><title>legend_Table</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M30.00,175.00A27.00,5 0 0 0 84.00,175.00V209.00A27.00,5 0 0 1 30.00,209.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M30.00,175.00A27.00,5 0 0 1 84.00,175.00"/>
+<text text-anchor="middle" x="57.00" y="195.15" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#ffffff">Table</text>
+</g>
+</g>
+</svg>

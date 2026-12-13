@@ -898,7 +898,7 @@ fn ai_models(ctx: &Context, w: &mut W) {
 
 fn agents(ctx: &Context, w: &mut W) {
     w.h(3, "Agents", "agents");
-    let mut agents: Vec<_> = ctx.agents.iter().map(|(_, n)| n.clone()).collect();
+    let mut agents: Vec<_> = ctx.agents.iter().map(|a| a.name.clone()).collect();
     agents.sort_by(|a, b| culture_cmp(a, b));
     let fmt = w.fmt();
     let rows = agents
@@ -1144,7 +1144,7 @@ fn navigation(ctx: &Context, f: &str) -> Vec<(String, String, u8)> {
     }
     if !ctx.agents.is_empty() {
         let mut g = vec![("Agents".to_string(), format!("{f}#agents"), 1)];
-        let mut v: Vec<_> = ctx.agents.iter().map(|x| x.1.clone()).collect();
+        let mut v: Vec<_> = ctx.agents.iter().map(|a| a.name.clone()).collect();
         v.sort_by(|x, y| culture_cmp(x, y));
         g.extend(v.iter().map(|n| (n.clone(), a(format!("agent-{n}")), 2)));
         groups.push(g);
@@ -1266,7 +1266,7 @@ fn order_file(ctx: &Context, folder: &Path) -> Result<()> {
         o.push_str(&get_safe_name(&format!("AppDoc {}", a.name)));
         o.push_str("\r\n");
     }
-    for (_, a) in &ctx.agents {
+    for a in ctx.agents.iter().map(|a| &a.name) {
         o.push_str(&get_safe_name(&format!("AgentDoc {a}")));
         o.push_str("\r\n");
     }

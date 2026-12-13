@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topics - VARify Bot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">VARify Bot</div>
+<ul class="nav-list">
+  <li><a href="../solution-VARify.html">Solution</a></li>
+  <li><a href="index-VARify-Bot.html">Overview</a></li>
+  <li><a href="knowledge-VARify-Bot.html">Knowledge</a></li>
+  <li><a href="tools-VARify-Bot.html">Tools</a></li>
+  <li><a href="entities-VARify-Bot.html">Entities</a></li>
+  <li><a href="variables-VARify-Bot.html">Variables</a></li>
+  <li><a href="agents-VARify-Bot.html">Agents</a></li>
+  <li><a href="topics-VARify-Bot.html">Topics</a></li>
+  <li><a href="channels-VARify-Bot.html">Channels</a></li>
+  <li><a href="settings-VARify-Bot.html">Settings</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Agent - VARify Bot</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Agent Name</td><td>VARify Bot</td></tr><tr><td>Agent Logo</td><td><img src="agentlogo-VARify-Bot.png" alt="Agent Logo" /></td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 9:03 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0)</td></tr></tbody></table>
+
+<h2>Topics</h2>
+<h3>Topic Data Flow</h3>
+<p>Visualization of how topics call each other via BeginDialog/ReplaceDialog, with data passed between them.</p>
+<p><a href="topic-dataflow.svg" target="_blank"><img src="topic-dataflow.svg" alt="Topic Data Flow Diagram" /></a></p>
+<br/>
+<table>
+<thead><tr>
+  <th>Source Topic</th>
+  <th>Target Topic</th>
+  <th>Call Type</th>
+  <th>Data Passed</th>
+</tr></thead>
+<tbody>
+<tr><td><a href="Topics/topic-Conversation-Start-VARify-Bot.html">Conversation Start</a></td><td><a href="Topics/topic-Favourite-Team-VARify-Bot.html">Favourite Team</a></td><td>BeginDialog</td><td></td></tr><tr><td><a href="Topics/topic-End-of-Conversation-VARify-Bot.html">End of Conversation</a></td><td><a href="Topics/topic-Escalate-VARify-Bot.html">Escalate</a></td><td>BeginDialog</td><td></td></tr><tr><td><a href="Topics/topic-Fallback-VARify-Bot.html">Fallback</a></td><td><a href="Topics/topic-Escalate-VARify-Bot.html">Escalate</a></td><td>BeginDialog</td><td></td></tr><tr><td><a href="Topics/topic-Favourite-Team-VARify-Bot.html">Favourite Team</a></td><td><a href="Topics/topic-Set-Favourite-Team-VARify-Bot.html">Set Favourite Team</a></td><td>BeginDialog</td><td></td></tr><tr><td><a href="Topics/topic-Goodbye-VARify-Bot.html">Goodbye</a></td><td><a href="Topics/topic-End-of-Conversation-VARify-Bot.html">End of Conversation</a></td><td>BeginDialog</td><td></td></tr><tr><td><a href="Topics/topic-Multiple-Topics-Matched-VARify-Bot.html">Multiple Topics Matched</a></td><td><a href="Topics/topic-Fallback-VARify-Bot.html">Fallback</a></td><td>ReplaceDialog</td><td></td></tr><tr><td><a href="Topics/topic-Start-Over-VARify-Bot.html">Start Over</a></td><td><a href="Topics/topic-Reset-Conversation-VARify-Bot.html">Reset Conversation</a></td><td>BeginDialog</td><td></td></tr></tbody></table>
+<h3>Topic List</h3>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Trigger</th>
+  <th>Kind</th>
+</tr></thead>
+<tbody>
+<tr><td><a href="Topics/topic-Conversation-Start-VARify-Bot.html">Conversation Start</a></td><td>Topic</td><td>On Conversation Start</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-Conversational-boosting-VARify-Bot.html">Conversational boosting</a></td><td>Topic</td><td>Unknown topic</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-End-of-Conversation-VARify-Bot.html">End of Conversation</a></td><td>Topic</td><td>Redirect</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-Escalate-VARify-Bot.html">Escalate</a></td><td>Topic</td><td>On Talk to Representative</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-Fallback-VARify-Bot.html">Fallback</a></td><td>Topic</td><td>Unknown topic</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-Favourite-Team-VARify-Bot.html">Favourite Team</a></td><td>Topic</td><td>By agent</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-Goodbye-VARify-Bot.html">Goodbye</a></td><td>Topic</td><td>By agent</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-Greeting-VARify-Bot.html">Greeting</a></td><td>Topic</td><td>By agent</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-Multiple-Topics-Matched-VARify-Bot.html">Multiple Topics Matched</a></td><td>Topic</td><td>Selection</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-On-Error-VARify-Bot.html">On Error</a></td><td>Topic</td><td>On Error</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-Reset-Conversation-VARify-Bot.html">Reset Conversation</a></td><td>Topic</td><td>Redirect</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-Set-Favourite-Team-VARify-Bot.html">Set Favourite Team</a></td><td>Topic</td><td>By agent</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-Sign-in--VARify-Bot.html">Sign in </a></td><td>Topic</td><td>On Sign In</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-Start-Over-VARify-Bot.html">Start Over</a></td><td>Topic</td><td>By agent</td><td>AdaptiveDialog</td></tr><tr><td><a href="Topics/topic-Thank-you-VARify-Bot.html">Thank you</a></td><td>Topic</td><td>By agent</td><td>AdaptiveDialog</td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

@@ -15,8 +15,7 @@ pub struct Context {
     pub apps: Vec<crate::entities::app::App>,
     /// Model-driven apps: (unique name, display name).
     pub app_modules: Vec<crate::entities::app_module::AppModule>,
-    /// Agents: (schema name, name).
-    pub agents: Vec<(String, String)>,
+    pub agents: Vec<crate::entities::agent::Agent>,
     pub business_process_flows: Vec<crate::entities::bpf::Bpf>,
     pub dataflows: Vec<crate::entities::dataflow::Dataflow>,
     pub classic_workflows: Vec<crate::entities::classic_workflow::ClassicWorkflow>,
@@ -24,6 +23,15 @@ pub struct Context {
 }
 
 impl Context {
+    /// GetAgentNameBySchemaName: the agent name, or the schema name.
+    pub fn agent_name_by_schema_name(&self, schema_name: &str) -> String {
+        self.agents
+            .iter()
+            .find(|a| a.schema_name.eq_ignore_ascii_case(schema_name))
+            .map(|a| a.name.clone())
+            .unwrap_or_else(|| schema_name.to_string())
+    }
+
     pub fn tables(&self) -> &[TableEntity] {
         self.solution
             .as_ref()

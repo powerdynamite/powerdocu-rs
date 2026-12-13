@@ -12,7 +12,7 @@ Solution: [ProcessSamples](../solution-ProcessSamples.md)
 | Subflows                   | 1                                                                                   |
 | Power Fx                   | Enabled (v1.2)                                                                      |
 | Description                | Reads invoices from Excel.                                                          |
-| Documentation generated at | Sunday, December 13, 2026 8:27 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0) |
+| Documentation generated at | Sunday, December 13, 2026 9:03 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0) |
 
 ## Flow Diagram
 

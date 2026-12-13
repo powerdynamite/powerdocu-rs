@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="326pt" height="258pt" viewBox="0.00 0.00 326.42 258.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>Thank you(ThankYou)</title>
+<rect x="0" y="0" width="326.42" height="258.40" fill="white" stroke="none"/>
+<g id="edge1" class="edge"><title>Trigger Thank you (ThankYou)&#45;&#45;SendActivitysendMessage_9iz6v7</title>
+<path fill="none" stroke="black" stroke-width="1" d="M163.21,159.60C163.21,179.60 163.21,179.60 163.21,189.60"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="159.71,189.60 163.21,199.60 166.71,189.60 159.71,189.60"/>
+</g>
+<g id="node1" class="node"><title>Trigger Thank you (ThankYou)</title>
+<rect fill="white" stroke="#0077ff" stroke-width="2" x="8.00" y="8.00" width="310.42" height="151.60" rx="6"/>
+<rect fill="#0077ff" stroke="#0077ff" x="8.00" y="8.00" width="310.42" height="22.80" rx="6"/>
+<text text-anchor="middle" x="163.21" y="24.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Trigger - Thank you</text>
+<text text-anchor="middle" x="163.21" y="46.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">The agent chooses</text>
+<text text-anchor="middle" x="163.21" y="63.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Describe what the topic does:</text>
+<text text-anchor="middle" x="163.21" y="80.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">This tool can handle queries like these:</text>
+<text text-anchor="middle" x="163.21" y="97.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">thanks</text>
+<text text-anchor="middle" x="163.21" y="113.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">thank you</text>
+<text text-anchor="middle" x="163.21" y="130.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">thanks so much</text>
+<text text-anchor="middle" x="163.21" y="147.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">ty</text>
+</g>
+<g id="node2" class="node"><title>SendActivitysendMessage_9iz6v7</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="90.51" y="199.60" width="145.39" height="50.80" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="90.51" y="199.60" width="145.39" height="22.80" rx="6"/>
+<text text-anchor="middle" x="163.21" y="215.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Message</text>
+<text text-anchor="middle" x="163.21" y="238.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">You&#39;re welcome.</text>
+</g>
+</g>
+</svg>

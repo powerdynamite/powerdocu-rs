@@ -49,7 +49,7 @@ pub fn analyze(ctx: &Context) -> (Vec<Relationship>, Vec<ComponentNode>) {
         }
     };
     let s = ctx.solution.as_ref().unwrap();
-    for (_, a) in &ctx.agents {
+    for a in ctx.agents.iter().map(|a| &a.name) {
         add(node("Agent", a));
     }
     for f in &ctx.flows {
@@ -93,6 +93,58 @@ pub fn analyze(ctx: &Context) -> (Vec<Relationship>, Vec<ComponentNode>) {
             "Role" => add(node("Security Role", &d)),
             "Option Set" => add(node("Option Set", &d)),
             k => add(node(k, &d)),
+        }
+    }
+
+    // CollectAgentRelationships
+    for a in &ctx.agents {
+        for t in a.all_tool_infos() {
+            if let Some(id) = t.flow_id.as_deref().filter(|i| !i.is_empty())
+                && let Some(flow_name) = ctx.flow_name_by_id(id).filter(|n| !n.is_empty())
+            {
+                rels.push(rel("Agent", &a.name, "Flow", &flow_name, "uses as tool"));
+            }
+            if let Some(cr) = t.connection_reference.as_deref().filter(|c| !c.is_empty()) {
+                let cn = crate::common::connectors::resolve_display_name(cr);
+                rels.push(rel("Agent", &a.name, "Connector", &cn, "uses connector"));
+            }
+        }
+        for c in a.all_connected_agent_infos() {
+            let mut target = c.name.clone();
+            if !c.bot_schema_name.is_empty() {
+                let r = ctx.agent_name_by_schema_name(&c.bot_schema_name);
+                if !r.is_empty() {
+                    target = r;
+                }
+            }
+            rels.push(rel("Agent", &a.name, "Agent", &target, "invokes agent"));
+        }
+        for e in &a.dv_table_search_entities {
+            if let Some(ln) = e.entity_logical_name.as_deref().filter(|l| !l.is_empty()) {
+                let mut tn = ctx.table_display_name(ln);
+                if tn.is_empty() {
+                    tn = ln.to_string();
+                }
+                rels.push(rel("Agent", &a.name, "Table", &tn, "knowledge source"));
+            }
+        }
+        let mut added: HashSet<String> = HashSet::new();
+        for op in &a.ai_plugin_operations {
+            let Some(id) = op.ai_model_id.as_deref().filter(|i| !i.is_empty()) else {
+                continue;
+            };
+            let id = id.trim_matches(['{', '}']);
+            let Some(m) = a
+                .ai_models
+                .iter()
+                .find(|m| m.id().trim_matches(['{', '}']).eq_ignore_ascii_case(id))
+            else {
+                continue;
+            };
+            let n = m.name();
+            if !n.is_empty() && added.insert(n.to_lowercase()) {
+                rels.push(rel("Agent", &a.name, "AI Model", &n, "uses AI model"));
+            }
         }
     }
 

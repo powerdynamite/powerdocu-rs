@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topic: Escalate</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">VARify Bot</div>
+<ul class="nav-list">
+  <li><a href="../../solution-VARify.html">Solution</a></li>
+  <li><a href="../index-VARify-Bot.html">Overview</a></li>
+  <li><a href="../knowledge-VARify-Bot.html">Knowledge</a></li>
+  <li><a href="../tools-VARify-Bot.html">Tools</a></li>
+  <li><a href="../entities-VARify-Bot.html">Entities</a></li>
+  <li><a href="../variables-VARify-Bot.html">Variables</a></li>
+  <li><a href="../agents-VARify-Bot.html">Agents</a></li>
+  <li><a href="../topics-VARify-Bot.html">Topics</a></li>
+  <li><a href="../channels-VARify-Bot.html">Channels</a></li>
+  <li><a href="../settings-VARify-Bot.html">Settings</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Agent - VARify Bot</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Agent Name</td><td>VARify Bot</td></tr><tr><td>Agent Logo</td><td><img src="../agentlogo-VARify-Bot.png" alt="Agent Logo" /></td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 9:03 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0)</td></tr></tbody></table>
+
+<h2>Topic: Escalate</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Escalate</td></tr><tr><td>Type</td><td>Topic</td></tr><tr><td>Topic Kind</td><td>AdaptiveDialog</td></tr><tr><td>Description</td><td>This system topic is triggered when the user indicates they would like to speak to a representative.
+You can configure how the agent will handle human hand-off scenarios in the agent settings..
+If your agent does not handle escalations, this topic should be disabled.</td></tr><tr><td>Start Behavior</td><td>CancelOtherTopics</td></tr></tbody></table>
+<h3>Trigger</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Trigger Type</td><td>On Talk to Representative</td></tr><tr><td>Trigger Kind</td><td>OnEscalate</td></tr></tbody></table>
+<h4>Trigger Phrases</h4>
+<ul>
+<li>Talk to agent</li>
+<li>Talk to a person</li>
+<li>Talk to someone</li>
+<li>Call back</li>
+<li>Call customer service</li>
+<li>Call me please</li>
+<li>Call support</li>
+<li>Call technical support</li>
+<li>Can an agent call me</li>
+<li>Can I call</li>
+<li>Can I get in touch with someone else</li>
+<li>Can I get real agent support</li>
+<li>Can I get transferred to a person to call</li>
+<li>Can I have a call in number Or can I be called</li>
+<li>Can I have a representative call me</li>
+<li>Can I schedule a call</li>
+<li>Can I speak to a representative</li>
+<li>Can I talk to a human</li>
+<li>Can I talk to a human assistant</li>
+<li>Can someone call me</li>
+<li>Chat with a human</li>
+<li>Chat with a representative</li>
+<li>Chat with agent</li>
+<li>Chat with someone please</li>
+<li>Connect me to a live agent</li>
+<li>Connect me to a person</li>
+<li>Could some one contact me by phone</li>
+<li>Customer agent</li>
+<li>Customer representative</li>
+<li>Customer service</li>
+<li>I need a manager to contact me</li>
+<li>I need customer service</li>
+<li>I need help from a person</li>
+<li>I need to speak with a live argent</li>
+<li>I need to talk to a specialist please</li>
+<li>I want to talk to customer service</li>
+<li>I want to proceed with live support</li>
+<li>I want to speak with a consultant</li>
+<li>I want to speak with a live tech</li>
+<li>I would like to speak with an associate</li>
+<li>I would like to talk to a technician</li>
+<li>Talk with tech support member</li>
+</ul>
+<h3>Actions</h3>
+<table>
+<thead><tr><th>Step</th><th>Action</th><th>Details</th></tr></thead>
+<tbody>
+<tr id="action-step-1"><td>1</td><td>SendActivity</td><td><strong>Message</strong>: Escalating to a representative is not currently configured for this agent, however this is where the agent could provide information about how to get in touch with someone another way.
+
+Is there anything else I can help you with?</td></tr></tbody></table>
+<h3>Topic Flow</h3>
+<p><a href="Escalate-detailed.svg" target="_blank"><img src="Escalate-detailed.svg" alt="Topic Flow Diagram" /></a></p>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

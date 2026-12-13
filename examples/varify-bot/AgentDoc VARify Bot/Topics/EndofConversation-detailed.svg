@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="471pt" height="1235pt" viewBox="0.00 0.00 471.25 1234.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>End of Conversation(EndofConversation)</title>
+<rect x="0" y="0" width="471.25" height="1234.80" fill="white" stroke="none"/>
+<g id="clust1" class="cluster"><title>cluster_ConditionGroupcondition-0</title>
+<rect x="13.99" y="240.00" width="443.28" height="568.00" rx="0" fill="#e7f4ff" stroke="#118dff" stroke-width="1"/>
+</g>
+<g id="clust2" class="cluster"><title>cluster_ConditionGroupcondition-1</title>
+<rect x="8.00" y="848.00" width="215.63" height="378.80" rx="0" fill="#e7f4ff" stroke="#118dff" stroke-width="1"/>
+</g>
+<g id="clust3" class="cluster"><title>cluster_ConditionGroupKNxYBf</title>
+<rect x="247.63" y="877.00" width="215.63" height="320.80" rx="0" fill="#e7f4ff" stroke="#118dff" stroke-width="1"/>
+</g>
+<g id="edge1" class="edge"><title>Trigger End of Conversation (EndofConversation)&#45;&#45;Question41d42054-d4cb-4e90-b922-2b16b37fe379</title>
+<path fill="none" stroke="black" stroke-width="1" d="M235.63,58.80C235.63,78.80 235.63,78.80 235.63,88.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="232.13,88.80 235.63,98.80 239.13,88.80 232.13,88.80"/>
+</g>
+<g id="edge2" class="edge"><title>Question41d42054-d4cb-4e90-b922-2b16b37fe379&#45;&#45;conditionnode-condition-0-item-0</title>
+<path fill="none" stroke="black" stroke-width="1" d="M206.45,200.00C206.45,227.00 235.63,227.00 235.63,244.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="232.13,244.00 235.63,254.00 239.13,244.00 232.13,244.00"/>
+</g>
+<g id="edge3" class="edge"><title>conditionnode-condition-0-item-0&#45;&#45;CSATQuestioncsat_1</title>
+<path fill="none" stroke="black" stroke-width="1" d="M235.63,338.40C235.63,345.40 235.63,345.40 235.63,342.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="232.13,342.40 235.63,352.40 239.13,342.40 232.13,342.40"/>
+</g>
+<g id="edge4" class="edge"><title>CSATQuestioncsat_1&#45;&#45;SendActivitysendMessage_8r29O0</title>
+<path fill="none" stroke="black" stroke-width="1" d="M235.63,403.20C235.63,410.20 235.63,410.20 235.63,407.20"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="232.13,407.20 235.63,417.20 239.13,407.20 232.13,407.20"/>
+</g>
+<g id="edge5" class="edge"><title>SendActivitysendMessage_8r29O0&#45;&#45;Questionquestion_1</title>
+<path fill="none" stroke="black" stroke-width="1" d="M235.63,468.00C235.63,475.00 235.63,475.00 235.63,472.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="232.13,472.00 235.63,482.00 239.13,472.00 232.13,472.00"/>
+</g>
+<g id="edge6" class="edge"><title>Questionquestion_1&#45;&#45;conditionnode-condition-1-item-0</title>
+<path fill="none" stroke="black" stroke-width="1" d="M207.02,583.20C207.02,722.60 115.81,722.60 115.81,852.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="112.31,852.00 115.81,862.00 119.31,852.00 112.31,852.00"/>
+</g>
+<g id="edge7" class="edge"><title>conditionnode-condition-1-item-0&#45;&#45;SendActivitysendMessage_4eOE6h</title>
+<path fill="none" stroke="black" stroke-width="1" d="M115.81,946.40C115.81,953.40 115.81,953.40 115.81,950.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="112.31,950.40 115.81,960.40 119.31,950.40 112.31,950.40"/>
+</g>
+<g id="edge8" class="edge"><title>Questionquestion_1&#45;&#45;elseactionsnode-ConditionGroupcondition-1</title>
+<path fill="none" stroke="black" stroke-width="1" d="M264.23,583.20C264.23,804.20 115.81,804.20 115.81,1015.20"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="112.31,1015.20 115.81,1025.20 119.31,1015.20 112.31,1015.20"/>
+</g>
+<g id="edge9" class="edge"><title>elseactionsnode-ConditionGroupcondition-1&#45;&#45;SendActivityyHBz55</title>
+<path fill="none" stroke="black" stroke-width="1" d="M115.81,1076.00C115.81,1083.00 115.81,1083.00 115.81,1080.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="112.31,1080.00 115.81,1090.00 119.31,1080.00 112.31,1080.00"/>
+</g>
+<g id="edge10" class="edge"><title>SendActivityyHBz55&#45;&#45;EndConversationjh1GMT</title>
+<path fill="none" stroke="black" stroke-width="1" d="M115.81,1140.80C115.81,1147.80 115.81,1147.80 115.81,1144.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="112.31,1144.80 115.81,1154.80 119.31,1144.80 112.31,1144.80"/>
+</g>
+<g id="edge13" class="edge"><title>Question41d42054-d4cb-4e90-b922-2b16b37fe379&#45;&#45;elseactionsnode-ConditionGroupcondition-0</title>
+<path fill="none" stroke="black" stroke-width="1" d="M264.80,200.00C264.80,398.60 235.63,398.60 235.63,587.20"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="232.13,587.20 235.63,597.20 239.13,587.20 232.13,587.20"/>
+</g>
+<g id="edge14" class="edge"><title>elseactionsnode-ConditionGroupcondition-0&#45;&#45;QuestionPM68ot</title>
+<path fill="none" stroke="black" stroke-width="1" d="M235.63,648.00C235.63,655.00 235.63,655.00 235.63,652.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="232.13,652.00 235.63,662.00 239.13,652.00 232.13,652.00"/>
+</g>
+<g id="edge15" class="edge"><title>QuestionPM68ot&#45;&#45;conditionnode-DPveFP</title>
+<path fill="none" stroke="black" stroke-width="1" d="M186.24,780.00C186.24,835.50 355.44,835.50 355.44,881.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="351.94,881.00 355.44,891.00 358.94,881.00 351.94,881.00"/>
+</g>
+<g id="edge16" class="edge"><title>conditionnode-DPveFP&#45;&#45;BeginDialogcngqi4</title>
+<path fill="none" stroke="black" stroke-width="1" d="M355.44,975.40C355.44,982.40 355.44,982.40 355.44,979.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="351.94,979.40 355.44,989.40 358.94,979.40 351.94,979.40"/>
+</g>
+<g id="edge17" class="edge"><title>QuestionPM68ot&#45;&#45;elseactionsnode-ConditionGroupKNxYBf</title>
+<path fill="none" stroke="black" stroke-width="1" d="M285.01,780.00C285.01,917.10 355.44,917.10 355.44,1044.20"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="351.94,1044.20 355.44,1054.20 358.94,1044.20 351.94,1044.20"/>
+</g>
+<g id="edge18" class="edge"><title>elseactionsnode-ConditionGroupKNxYBf&#45;&#45;SendActivityGrVHEW</title>
+<path fill="none" stroke="black" stroke-width="1" d="M355.44,1105.00C355.44,1112.00 355.44,1112.00 355.44,1109.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="351.94,1109.00 355.44,1119.00 358.94,1109.00 351.94,1109.00"/>
+</g>
+<g id="node1" class="node"><title>Trigger End of Conversation (EndofConversation)</title>
+<rect fill="white" stroke="#0077ff" stroke-width="2" x="107.34" y="8.00" width="256.57" height="50.80" rx="6"/>
+<rect fill="#0077ff" stroke="#0077ff" x="107.34" y="8.00" width="256.57" height="22.80" rx="6"/>
+<text text-anchor="middle" x="235.63" y="24.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Trigger - End of Conversation</text>
+<text text-anchor="middle" x="235.63" y="46.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">System redirect</text>
+</g>
+<g id="node2" class="node"><title>Question41d42054-d4cb-4e90-b922-2b16b37fe379</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="110.60" y="98.80" width="250.04" height="101.20" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="110.60" y="98.80" width="250.04" height="22.80" rx="6"/>
+<text text-anchor="middle" x="235.63" y="115.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Question:</text>
+<text text-anchor="middle" x="235.63" y="137.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Did that answer your question?</text>
+<text text-anchor="middle" x="235.63" y="154.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Identify: Boolean (Prebuilt)</text>
+<text text-anchor="middle" x="235.63" y="171.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Save user response as:</text>
+<text text-anchor="middle" x="235.63" y="187.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) Topic.SurveyResponse</text>
+</g>
+<g id="node3" class="node"><title>conditionnode-condition-0-item-0</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="128.31" y="254.00" width="214.62" height="84.40" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="128.31" y="254.00" width="214.62" height="22.80" rx="6"/>
+<text text-anchor="middle" x="235.63" y="270.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="235.63" y="292.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) Topic.SurveyResponse</text>
+<text text-anchor="middle" x="235.63" y="309.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">is equal to</text>
+<text text-anchor="middle" x="235.63" y="326.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">true</text>
+</g>
+<g id="node4" class="node"><title>CSATQuestioncsat_1</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="68.34" y="352.40" width="334.57" height="50.80" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="68.34" y="352.40" width="334.57" height="22.80" rx="6"/>
+<text text-anchor="middle" x="235.63" y="368.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Customer satisfaction</text>
+<text text-anchor="middle" x="235.63" y="391.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Conversation outcome: ResolvedConfirmed</text>
+</g>
+<g id="node5" class="node"><title>SendActivitysendMessage_8r29O0</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="129.12" y="417.20" width="213.01" height="50.80" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="129.12" y="417.20" width="213.01" height="22.80" rx="6"/>
+<text text-anchor="middle" x="235.63" y="433.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Message</text>
+<text text-anchor="middle" x="235.63" y="455.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Thanks for your feedback.</text>
+</g>
+<g id="node6" class="node"><title>Questionquestion_1</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="113.02" y="482.00" width="245.21" height="101.20" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="113.02" y="482.00" width="245.21" height="22.80" rx="6"/>
+<text text-anchor="middle" x="235.63" y="498.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Question:</text>
+<text text-anchor="middle" x="235.63" y="520.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Can I help with anything else?</text>
+<text text-anchor="middle" x="235.63" y="537.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Identify: Boolean (Prebuilt)</text>
+<text text-anchor="middle" x="235.63" y="554.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Save user response as:</text>
+<text text-anchor="middle" x="235.63" y="571.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) Topic.Continue</text>
+</g>
+<g id="node7" class="node"><title>conditionnode-condition-1-item-0</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="37.24" y="862.00" width="157.15" height="84.40" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="37.24" y="862.00" width="157.15" height="22.80" rx="6"/>
+<text text-anchor="middle" x="115.81" y="878.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="115.81" y="900.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) Topic.Continue</text>
+<text text-anchor="middle" x="115.81" y="917.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">is equal to</text>
+<text text-anchor="middle" x="115.81" y="934.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">true</text>
+</g>
+<g id="node8" class="node"><title>SendActivitysendMessage_4eOE6h</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="18.00" y="960.40" width="195.63" height="50.80" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="18.00" y="960.40" width="195.63" height="22.80" rx="6"/>
+<text text-anchor="middle" x="115.81" y="976.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Message</text>
+<text text-anchor="middle" x="115.81" y="999.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Go ahead. I&#39;m listening.</text>
+</g>
+<g id="node9" class="node"><title>elseactionsnode-ConditionGroupcondition-1</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="31.20" y="1025.20" width="169.22" height="50.80" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="31.20" y="1025.20" width="169.22" height="22.80" rx="6"/>
+<text text-anchor="middle" x="115.81" y="1041.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="115.81" y="1063.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">All Other Conditions</text>
+</g>
+<g id="node10" class="node"><title>SendActivityyHBz55</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="56.72" y="1090.00" width="118.19" height="50.80" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="56.72" y="1090.00" width="118.19" height="22.80" rx="6"/>
+<text text-anchor="middle" x="115.81" y="1106.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Message</text>
+<text text-anchor="middle" x="115.81" y="1128.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Ok- goodbye.</text>
+</g>
+<g id="node11" class="node"><title>EndConversationjh1GMT</title>
+<rect fill="white" stroke="#6bb700" stroke-width="2" x="35.83" y="1154.80" width="159.98" height="44.00" rx="6"/>
+<rect fill="#6bb700" stroke="#6bb700" x="35.83" y="1154.80" width="159.98" height="22.80" rx="6"/>
+<text text-anchor="middle" x="115.81" y="1171.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">End conversation</text>
+</g>
+<g id="node13" class="node"><title>elseactionsnode-ConditionGroupcondition-0</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="151.01" y="597.20" width="169.22" height="50.80" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="151.01" y="597.20" width="169.22" height="22.80" rx="6"/>
+<text text-anchor="middle" x="235.63" y="613.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="235.63" y="635.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">All Other Conditions</text>
+</g>
+<g id="node14" class="node"><title>QuestionPM68ot</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="23.99" y="662.00" width="423.28" height="118.00" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="23.99" y="662.00" width="423.28" height="22.80" rx="6"/>
+<text text-anchor="middle" x="235.63" y="678.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Question:</text>
+<text text-anchor="middle" x="235.63" y="700.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Sorry I wasn&#39;t able to help better. Would you like to try</text>
+<text text-anchor="middle" x="235.63" y="717.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">again?</text>
+<text text-anchor="middle" x="235.63" y="734.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Identify: Boolean (Prebuilt)</text>
+<text text-anchor="middle" x="235.63" y="751.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Save user response as:</text>
+<text text-anchor="middle" x="235.63" y="767.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) Topic.TryAgain</text>
+</g>
+<g id="node15" class="node"><title>conditionnode-DPveFP</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="275.74" y="891.00" width="159.40" height="84.40" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="275.74" y="891.00" width="159.40" height="22.80" rx="6"/>
+<text text-anchor="middle" x="355.44" y="907.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="355.44" y="929.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) Topic.TryAgain</text>
+<text text-anchor="middle" x="355.44" y="946.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">is equal to</text>
+<text text-anchor="middle" x="355.44" y="963.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">false</text>
+</g>
+<g id="node16" class="node"><title>BeginDialogcngqi4</title>
+<rect fill="white" stroke="#0077ff" stroke-width="2" x="260.28" y="989.40" width="190.31" height="50.80" rx="6"/>
+<rect fill="#0077ff" stroke="#0077ff" x="260.28" y="989.40" width="190.31" height="22.80" rx="6"/>
+<text text-anchor="middle" x="355.44" y="1005.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Redirect to topic</text>
+<text text-anchor="middle" x="355.44" y="1028.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Target Topic: Escalate</text>
+</g>
+<g id="node17" class="node"><title>elseactionsnode-ConditionGroupKNxYBf</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="270.83" y="1054.20" width="169.22" height="50.80" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="270.83" y="1054.20" width="169.22" height="22.80" rx="6"/>
+<text text-anchor="middle" x="355.44" y="1070.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="355.44" y="1092.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">All Other Conditions</text>
+</g>
+<g id="node18" class="node"><title>SendActivityGrVHEW</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="257.63" y="1119.00" width="195.63" height="50.80" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="257.63" y="1119.00" width="195.63" height="22.80" rx="6"/>
+<text text-anchor="middle" x="355.44" y="1135.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Message</text>
+<text text-anchor="middle" x="355.44" y="1157.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Go ahead. I&#39;m listening.</text>
+</g>
+</g>
+</svg>

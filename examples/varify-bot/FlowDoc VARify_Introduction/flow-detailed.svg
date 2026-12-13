@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="502pt" height="678pt" viewBox="0 0 502.2 677.5" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>VARify_Introduction</title>
+<rect width="100%" height="100%" fill="white"/>
+<g class="node"><rect x="213.1" y="8.0" width="76.0" height="33.5" rx="6" fill="white" stroke="#0077ff" stroke-width="2"/>
+<text x="221.1" y="30.0" font-family="Helvetica,Arial,sans-serif" font-size="14">manual</text>
+</g>
+<g class="node"><rect x="179.0" y="77.5" width="144.3" height="33.5" rx="6" fill="white" stroke="#770bd6" stroke-width="2"/>
+<text x="187.0" y="99.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Initialize_variable</text>
+</g>
+<g class="cluster"><rect x="8.0" y="147.0" width="486.2" height="522.5" fill="#ffffff" stroke="#000090"/></g>
+<g class="node"><rect x="213.1" y="159.0" width="76.0" height="33.5" rx="6" fill="white" stroke="#8c3900" stroke-width="2"/>
+<text x="221.1" y="181.0" font-family="Helvetica,Arial,sans-serif" font-size="14">Try</text>
+</g>
+<g class="node"><rect x="101.3" y="228.5" width="299.7" height="33.5" rx="6" fill="white" stroke="#088142" stroke-width="2"/>
+<text x="109.3" y="250.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Check_if_user_has_favourite_team_set</text>
+</g>
+<g class="cluster"><rect x="20.0" y="298.0" width="462.2" height="359.5" fill="#ffffff" stroke="#000090"/></g>
+<g class="node"><rect x="209.2" y="310.0" width="83.8" height="33.5" rx="6" fill="white" stroke="#484f58" stroke-width="2"/>
+<text x="217.2" y="332.0" font-family="Helvetica,Arial,sans-serif" font-size="14">Condition</text>
+</g>
+<g class="cluster"><rect x="32.0" y="379.5" width="230.6" height="266.0" fill="#88da8d" stroke="#88da8d"/></g>
+<g class="node"><rect x="44.0" y="391.5" width="206.6" height="33.5" rx="6" fill="white" stroke="#770bd6" stroke-width="2"/>
+<text x="52.0" y="413.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Append_to_string_variable</text>
+</g>
+<g class="node"><rect x="105.9" y="461.0" width="82.8" height="33.5" rx="6" fill="white" stroke="#8c6cff" stroke-width="2"/>
+<text x="113.9" y="483.0" font-family="Helvetica,Arial,sans-serif" font-size="14">Compose</text>
+</g>
+<g class="node"><rect x="97.1" y="530.5" width="100.4" height="33.5" rx="6" fill="white" stroke="#8c6cff" stroke-width="2"/>
+<text x="105.1" y="552.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Compose_1</text>
+</g>
+<g class="node"><rect x="57.7" y="600.0" width="179.3" height="33.5" rx="6" fill="white" stroke="blue" stroke-width="2"/>
+<text x="65.7" y="622.0" font-family="Helvetica,Arial,sans-serif" font-size="14">Respond_to_the_agent</text>
+</g>
+<g class="cluster"><rect x="286.6" y="379.5" width="183.6" height="266.0" fill="#fb8981" stroke="#fb8981"/></g>
+<g class="node"><rect x="328.2" y="391.5" width="100.4" height="33.5" rx="6" fill="white" stroke="#8c6cff" stroke-width="2"/>
+<text x="336.2" y="413.5" font-family="Helvetica,Arial,sans-serif" font-size="14">Compose_2</text>
+</g>
+<g class="node"><rect x="298.6" y="461.0" width="159.6" height="33.5" rx="6" fill="white" stroke="blue" stroke-width="2"/>
+<text x="306.6" y="483.0" font-family="Helvetica,Arial,sans-serif" font-size="14">Respond_to_Copilot</text>
+</g>
+<g class="edge"><path d="M147.3,425.0 C147.3,438.5 147.3,438.5 147.3,452.0" fill="none" stroke="black"/><polygon points="143.3,452.0 151.3,452.0 147.3,460.0" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M147.3,494.5 C147.3,508.0 147.3,508.0 147.3,521.5" fill="none" stroke="black"/><polygon points="143.3,521.5 151.3,521.5 147.3,529.5" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M147.3,564.0 C147.3,577.5 147.3,577.5 147.3,591.0" fill="none" stroke="black"/><polygon points="143.3,591.0 151.3,591.0 147.3,599.0" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M378.4,425.0 C378.4,438.5 378.4,438.5 378.4,452.0" fill="none" stroke="black"/><polygon points="374.4,452.0 382.4,452.0 378.4,460.0" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M251.1,343.5 C251.1,363.0 147.3,363.0 147.3,382.5" fill="none" stroke="black"/><polygon points="143.3,382.5 151.3,382.5 147.3,390.5" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M251.1,343.5 C251.1,363.0 378.4,363.0 378.4,382.5" fill="none" stroke="black"/><polygon points="374.4,382.5 382.4,382.5 378.4,390.5" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M251.1,262.0 C251.1,275.5 251.1,275.5 251.1,289.0" fill="none" stroke="black"/><polygon points="247.1,289.0 255.1,289.0 251.1,297.0" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M251.1,192.5 C251.1,206.0 251.1,206.0 251.1,219.5" fill="none" stroke="black"/><polygon points="247.1,219.5 255.1,219.5 251.1,227.5" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M251.1,111.0 C251.1,124.5 251.1,124.5 251.1,138.0" fill="none" stroke="black"/><polygon points="247.1,138.0 255.1,138.0 251.1,146.0" fill="black" stroke="black"/></g>
+<g class="edge"><path d="M251.1,41.5 C251.1,55.0 251.1,55.0 251.1,68.5" fill="none" stroke="black"/><polygon points="247.1,68.5 255.1,68.5 251.1,76.5" fill="black" stroke="black"/></g>
+</svg>

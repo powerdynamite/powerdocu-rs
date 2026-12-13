@@ -11,8 +11,8 @@ use crate::common::config::Config;
 use crate::common::source::{SolutionFiles, bytes_to_string};
 use crate::context::Context;
 use crate::documenters::{
-    ai_model, app, bpf, classic_workflow, component_graph, dataflow, dataverse_graph, desktop_flow,
-    flow, flow_graph, mda, solution, webresources,
+    agent, ai_model, app, bpf, classic_workflow, component_graph, dataflow, dataverse_graph,
+    desktop_flow, flow, flow_graph, mda, solution, webresources,
 };
 use crate::entities::app::{App, parse_msapp};
 use crate::entities::flow::FlowType;
@@ -94,6 +94,26 @@ pub fn parse(files: &SolutionFiles, config: Config, full: bool) -> Result<Contex
             dataflows = crate::entities::dataflow::parse_dataflows(&c.xml);
         }
     }
+    // AgentDocumentationGenerator.ParseAgents (always, as in PowerDocu)
+    let agents = crate::entities::agent::parse_agents(
+        files,
+        solution.customizations.as_ref(),
+        solution
+            .customizations
+            .as_ref()
+            .map(|c| {
+                let mut v: Vec<crate::documenters::ai_model::AiModel> = c
+                    .ai_model_nodes()
+                    .into_iter()
+                    .map(|xml| crate::documenters::ai_model::AiModel { xml })
+                    .collect();
+                v.sort_by(|a, b| {
+                    crate::entities::table::culture_cmp(&a.localized_name(), &b.localized_name())
+                });
+                v
+            })
+            .unwrap_or_default(),
+    );
     let mut ctx = Context {
         config,
         full_documentation: full,
@@ -101,7 +121,7 @@ pub fn parse(files: &SolutionFiles, config: Config, full: bool) -> Result<Contex
         flows,
         apps,
         app_modules,
-        agents: Vec::new(),
+        agents,
         business_process_flows,
         dataflows,
         classic_workflows,
@@ -229,6 +249,13 @@ pub fn generate(
 
     // AppDocumentationGenerator.GenerateOutput
     document_apps(&ctx, &folder)?;
+
+    // AgentDocumentationGenerator.GenerateOutput
+    if config.documentAgents {
+        for a in &ctx.agents {
+            agent::write(&ctx, a, &folder, opts.full_documentation)?;
+        }
+    }
 
     // AIModelDocumentationGenerator.GenerateOutput
     if config.documentSolution && opts.full_documentation {
@@ -483,6 +510,54 @@ mod tests {
         assert!(html.contains("<td>Created</td><td>01/20/2025 04:25:09</td>"));
         let solution = std::fs::read_to_string(dir.join("solution-ProcessSamples.md")).unwrap();
         assert!(solution.contains("DataflowDoc%20Load%20accounts/dataflow-Load-accounts.md"));
+        let _ = std::fs::remove_dir_all(&out);
+    }
+
+    #[test]
+    fn agent_documentation() {
+        let out =
+            std::env::temp_dir().join(format!("powerdocu-rs-test-{}-agent", std::process::id()));
+        let _ = std::fs::remove_dir_all(&out);
+        let input = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/varify-bot.zip");
+        let config = Config {
+            outputFormat: "All".into(),
+            ..Config::default()
+        };
+        let opts = RunOptions {
+            full_documentation: true,
+            hide_publisher_contact: true,
+        };
+        let dir = generate(&input, Some(&out), &config, &opts).unwrap().folder;
+        let a = dir.join("AgentDoc VARify Bot");
+        for name in [
+            "index-VARify-Bot.md",
+            "index-VARify-Bot.html",
+            "tools-VARify-Bot.md",
+            "topics-VARify-Bot.html",
+            "settings-VARify-Bot.md",
+            "agentlogo-VARify-Bot.png",
+            "topic-dataflow.svg",
+            "Topics/topic-FavouriteTeam-VARify-Bot.md",
+            "Topics/FavouriteTeam-detailed.svg",
+            "Topics/FavouriteTeam-detailed.png",
+            "Topics/Resources/Trigger.png",
+        ] {
+            assert!(a.join(name).exists(), "{name} is missing");
+        }
+        let tools = std::fs::read_to_string(a.join("tools-VARify-Bot.md")).unwrap();
+        assert!(
+            tools.contains(
+                "| Get fixtures         | Connector | VARify Bot   | By agent | On      |"
+            )
+        );
+        assert!(tools.contains("##### OpenAPI Definition"));
+        let html = std::fs::read_to_string(a.join("tools-VARify-Bot.html")).unwrap();
+        assert!(html.contains("<h3 id=\"get-fixtures\">Get fixtures</h3>"));
+        let svg = std::fs::read_to_string(a.join("Topics/FavouriteTeam-detailed.svg")).unwrap();
+        assert!(
+            !svg.contains("Resources/Trigger.png\""),
+            "icons are embedded"
+        );
         let _ = std::fs::remove_dir_all(&out);
     }
 }

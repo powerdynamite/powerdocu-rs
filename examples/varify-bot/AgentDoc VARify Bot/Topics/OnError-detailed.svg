@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="373pt" height="821pt" viewBox="0.00 0.00 373.14 820.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>On Error(OnError)</title>
+<rect x="0" y="0" width="373.14" height="820.80" fill="white" stroke="none"/>
+<g id="clust1" class="cluster"><title>cluster_ConditionGroupcondition_1</title>
+<rect x="8.00" y="223.20" width="357.14" height="421.60" rx="0" fill="#e7f4ff" stroke="#118dff" stroke-width="1"/>
+</g>
+<g id="edge1" class="edge"><title>Trigger On Error (OnError)&#45;&#45;SetVariablesetVariable_timestamp</title>
+<path fill="none" stroke="black" stroke-width="1" d="M186.57,58.80C186.57,78.80 186.57,78.80 186.57,88.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="183.07,88.80 186.57,98.80 190.07,88.80 183.07,88.80"/>
+</g>
+<g id="edge2" class="edge"><title>SetVariablesetVariable_timestamp&#45;&#45;conditionnode-bL4wmY</title>
+<path fill="none" stroke="black" stroke-width="1" d="M153.91,183.20C153.91,210.20 186.57,210.20 186.57,227.20"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="183.07,227.20 186.57,237.20 190.07,227.20 183.07,227.20"/>
+</g>
+<g id="edge3" class="edge"><title>conditionnode-bL4wmY&#45;&#45;SendActivitysendMessage_XJBYMo</title>
+<path fill="none" stroke="black" stroke-width="1" d="M186.57,321.60C186.57,328.60 186.57,328.60 186.57,325.60"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="183.07,325.60 186.57,335.60 190.07,325.60 183.07,325.60"/>
+</g>
+<g id="edge4" class="edge"><title>SetVariablesetVariable_timestamp&#45;&#45;elseactionsnode-ConditionGroupcondition_1</title>
+<path fill="none" stroke="black" stroke-width="1" d="M219.24,183.20C219.24,317.00 186.57,317.00 186.57,440.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="183.07,440.80 186.57,450.80 190.07,440.80 183.07,440.80"/>
+</g>
+<g id="edge5" class="edge"><title>elseactionsnode-ConditionGroupcondition_1&#45;&#45;SendActivitysendMessage_dZ0gaF</title>
+<path fill="none" stroke="black" stroke-width="1" d="M186.57,501.60C186.57,508.60 186.57,508.60 186.57,505.60"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="183.07,505.60 186.57,515.60 190.07,505.60 183.07,505.60"/>
+</g>
+<g id="edge8" class="edge"><title>ConditionGroupcondition_1_cluster_exit&#45;&#45;LogCustomTelemetryEvent9KwEAn</title>
+<path fill="none" stroke="black" stroke-width="1" d="M186.57,634.80C186.57,659.80 186.57,659.80 186.57,674.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="183.07,674.80 186.57,684.80 190.07,674.80 183.07,674.80"/>
+</g>
+<g id="edge9" class="edge"><title>LogCustomTelemetryEvent9KwEAn&#45;&#45;CancelAllDialogsNW7NyY</title>
+<path fill="none" stroke="black" stroke-width="1" d="M186.57,728.80C186.57,748.80 186.57,748.80 186.57,758.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="183.07,758.80 186.57,768.80 190.07,758.80 183.07,758.80"/>
+</g>
+<g id="node1" class="node"><title>Trigger On Error (OnError)</title>
+<rect fill="white" stroke="#0077ff" stroke-width="2" x="98.10" y="8.00" width="176.95" height="50.80" rx="6"/>
+<rect fill="#0077ff" stroke="#0077ff" x="98.10" y="8.00" width="176.95" height="22.80" rx="6"/>
+<text text-anchor="middle" x="186.57" y="24.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Trigger - On Error</text>
+<text text-anchor="middle" x="186.57" y="46.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">When an error occurs</text>
+</g>
+<g id="node2" class="node"><title>SetVariablesetVariable_timestamp</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="46.58" y="98.80" width="279.99" height="84.40" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="46.58" y="98.80" width="279.99" height="22.80" rx="6"/>
+<text text-anchor="middle" x="186.57" y="115.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Set Variable</text>
+<text text-anchor="middle" x="186.57" y="137.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) init:Topic.CurrentTime</text>
+<text text-anchor="middle" x="186.57" y="154.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">To Value</text>
+<text text-anchor="middle" x="186.57" y="171.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Text(Now(), DateTimeFormat.UTC)</text>
+</g>
+<g id="node3" class="node"><title>conditionnode-bL4wmY</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="40.22" y="237.20" width="292.71" height="84.40" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="40.22" y="237.20" width="292.71" height="22.80" rx="6"/>
+<text text-anchor="middle" x="186.57" y="253.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="186.57" y="275.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">(x) System.Conversation.InTestMode</text>
+<text text-anchor="middle" x="186.57" y="292.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">is equal to</text>
+<text text-anchor="middle" x="186.57" y="309.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">true</text>
+</g>
+<g id="node4" class="node"><title>SendActivitysendMessage_XJBYMo</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="18.00" y="335.60" width="337.14" height="101.20" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="18.00" y="335.60" width="337.14" height="22.80" rx="6"/>
+<text text-anchor="middle" x="186.57" y="351.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Message</text>
+<text text-anchor="middle" x="186.57" y="374.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Error Message- {System.Error.Message}</text>
+<text text-anchor="middle" x="186.57" y="391.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Error Code- {System.Error.Code}</text>
+<text text-anchor="middle" x="186.57" y="407.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Conversation Id- {System.Conversation.Id}</text>
+<text text-anchor="middle" x="186.57" y="424.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Time (UTC)- {Topic.CurrentTime}</text>
+</g>
+<g id="node5" class="node"><title>elseactionsnode-ConditionGroupcondition_1</title>
+<rect fill="white" stroke="#118dff" stroke-width="2" x="101.96" y="450.80" width="169.22" height="50.80" rx="6"/>
+<rect fill="#118dff" stroke="#118dff" x="101.96" y="450.80" width="169.22" height="22.80" rx="6"/>
+<text text-anchor="middle" x="186.57" y="467.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Condition</text>
+<text text-anchor="middle" x="186.57" y="489.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">All Other Conditions</text>
+</g>
+<g id="node6" class="node"><title>SendActivitysendMessage_dZ0gaF</title>
+<rect fill="white" stroke="#672367" stroke-width="2" x="18.00" y="515.60" width="337.14" height="101.20" rx="6"/>
+<rect fill="#672367" stroke="#672367" x="18.00" y="515.60" width="337.14" height="22.80" rx="6"/>
+<text text-anchor="middle" x="186.57" y="531.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Message</text>
+<text text-anchor="middle" x="186.57" y="554.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">An error has occurred.</text>
+<text text-anchor="middle" x="186.57" y="571.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Error code- {System.Error.Code}</text>
+<text text-anchor="middle" x="186.57" y="587.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Conversation Id- {System.Conversation.Id}</text>
+<text text-anchor="middle" x="186.57" y="604.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Time (UTC)- {Topic.CurrentTime}.</text>
+</g>
+<g id="node8" class="node"><title>LogCustomTelemetryEvent9KwEAn</title>
+<rect fill="white" stroke="#242424" stroke-width="2" x="63.71" y="684.80" width="245.72" height="44.00" rx="6"/>
+<rect fill="#242424" stroke="#242424" x="63.71" y="684.80" width="245.72" height="22.80" rx="6"/>
+<text text-anchor="middle" x="186.57" y="701.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">Log custom telemetry event</text>
+</g>
+<g id="node9" class="node"><title>CancelAllDialogsNW7NyY</title>
+<rect fill="white" stroke="#6bb700" stroke-width="2" x="120.23" y="768.80" width="132.68" height="44.00" rx="6"/>
+<rect fill="#6bb700" stroke="#6bb700" x="120.23" y="768.80" width="132.68" height="22.80" rx="6"/>
+<text text-anchor="middle" x="186.57" y="785.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="white" font-weight="bold">End all topics</text>
+</g>
+</g>
+</svg>
