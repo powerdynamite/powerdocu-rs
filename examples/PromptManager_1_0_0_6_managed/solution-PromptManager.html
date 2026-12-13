@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solution - PromptManager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">PromptManager</div>
+<ul class="nav-list">
+  <li><a href="solution-PromptManager.html">Solution Overview</a></li>
+  <li><a href="solution-PromptManager.html#publisher-details">Publisher Details</a></li>
+  <li><a href="solution-PromptManager.html#statistics">Statistics</a></li>
+  <li class="nav-parent collapsed">
+    <div class="nav-parent-row"><a href="solution-PromptManager.html#solution-components">Solution Components</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+    <ul class="nav-children">
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-PromptManager.html#canvas-app">Canvas App</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-PromptManager.html#comp-prompt-manager">Prompt Manager</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-PromptManager.html#model-driven-app">Model-Driven App</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-PromptManager.html#comp-ppa_promptmanageradministration">ppa_PromptManagerAdministration</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-PromptManager.html#security-roles">Security Roles</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-PromptManager.html#role-prompt-library-admin">Prompt Library Admin</a></li>
+          <li class="nav-sub-2"><a href="solution-PromptManager.html#role-prompt-library-user">Prompt Library User</a></li>
+          <li class="nav-sub-2"><a href="solution-PromptManager.html#role-prompt-manager-contributor">Prompt Manager Contributor</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-PromptManager.html#site-map">Site Map</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-PromptManager.html#comp-ppa_promptmanageradministration">ppa_PromptManagerAdministration</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-PromptManager.html#tables">Tables</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-PromptManager.html#table-cr84c_newtable">Prompt Categories</a></li>
+          <li class="nav-sub-2"><a href="solution-PromptManager.html#table-cr84c_newtable3">Prompt Favorites</a></li>
+          <li class="nav-sub-2"><a href="solution-PromptManager.html#table-cr84c_promptlibrary">Prompt Library</a></li>
+          <li class="nav-sub-2"><a href="solution-PromptManager.html#table-cr84c_newtable1">Prompt Products</a></li>
+          <li class="nav-sub-2"><a href="solution-PromptManager.html#table-cr84c_newtable2">Prompt Ratings</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li><a href="solution-PromptManager.html#component-relationships">Component Relationships</a></li>
+  <li class="nav-parent collapsed">
+    <div class="nav-parent-row"><a href="solution-PromptManager.html#dependencies">Dependencies</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+    <ul class="nav-children">
+      <li class="nav-sub-1"><a href="solution-PromptManager.html#dep-appmodulewebresources-25">AppModuleWebResources (2.5)</a></li>
+    </ul>
+  </li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>PromptManager</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Status</td><td>Managed</td></tr><tr><td>Version</td><td>1.0.0.6</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 6:37 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.2.0)</td></tr></tbody></table>
+<h2 id="publisher-details">Publisher Details</h2>
+<table>
+<thead><tr>
+  <th>Publisher</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>PowerPlatformAdvocates</td></tr><tr><td>Email</td><td></td></tr><tr><td>CustomizationPrefix</td><td>ppa</td></tr><tr><td>CustomizationOptionValuePrefix</td><td>89425</td></tr><tr><td>SupportingWebsiteUrl</td><td></td></tr></tbody></table>
+<p>Localized Names:</p>
+<table>
+<thead><tr>
+  <th>Language Code</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>1033</td><td>Power Platform Advocates</td></tr></tbody></table>
+<h2 id="statistics">Statistics</h2>
+<table>
+<thead><tr>
+  <th>Component Type</th>
+  <th>Number of Components</th>
+</tr></thead>
+<tbody>
+<tr><td><a href="#canvas-app">Canvas App</a></td><td>1</td></tr><tr><td><a href="#model-driven-app">Model-Driven App</a></td><td>1</td></tr><tr><td><a href="#security-roles">Security Roles</a></td><td>3</td></tr><tr><td><a href="#site-map">Site Map</a></td><td>1</td></tr><tr><td><a href="#tables">Tables</a></td><td>5</td></tr></tbody></table>
+<h2 id="solution-components">Solution Components</h2>
+<p>This solution contains the following components</p>
+<h3 id="canvas-app">Canvas App</h3>
+<table>
+<thead><tr>
+  <th>Canvas App</th>
+</tr></thead>
+<tbody>
+<tr id="comp-prompt-manager"><td>Prompt Manager</td></tr></tbody></table>
+<h3 id="model-driven-app">Model-Driven App</h3>
+<table>
+<thead><tr>
+  <th>Model-Driven App</th>
+</tr></thead>
+<tbody>
+<tr id="comp-ppa_promptmanageradministration"><td>ppa_PromptManagerAdministration</td></tr></tbody></table>
+<h3 id="security-roles">Security Roles</h3>
+<h4 id="role-prompt-library-admin">Prompt Library Admin ({cdd4650a-4648-ee11-be6d-0022482a45d2})</h4>
+<table>
+<thead><tr>
+  <th>Table</th>
+  <th>Create</th>
+  <th>Read</th>
+  <th>Write</th>
+  <th>Delete</th>
+  <th>Append</th>
+  <th>Append To</th>
+  <th>Assign</th>
+  <th>Share</th>
+</tr></thead>
+<tbody>
+<tr><td></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>AppConfigMaster</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>AppModule</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>AsyncOperation</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Attribute</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>AttributeMap</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>BusinessUnit</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>ComplexControl</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>cr84c_newtable</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td></tr><tr><td>cr84c_newtable1</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td></tr><tr><td>cr84c_newtable2</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td></tr><tr><td>cr84c_newtable3</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td></tr><tr><td>cr84c_PromptLibrary</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td></tr><tr><td>Customization</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Entity</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>EntityKey</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>EntityMap</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>HierarchyRule</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>NewProcess</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>OptionSet</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Organization</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>PluginAssembly</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>PluginTraceLog</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>PluginType</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Query</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Relationship</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Report</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Role</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SavedQueryVisualizations</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SdkMessage</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SdkMessageProcessingStep</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SdkMessageProcessingStepImage</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SharePointData</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SharePointDocument</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SystemApplicationMetadata</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SystemForm</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Team</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>TraceLog</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>TransactionCurrency</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>TranslationProcess</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>User</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>UserApplicationMetadata</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>UserEntityUISettings</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr><tr><td>UserQuery</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>UserSettings</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>WebResource</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Workflow</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr><tr><td>WorkflowSession</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr></tbody></table>
+<p>Miscellaneous Privileges associated with this role:</p>
+<table>
+<thead><tr>
+  <th>Miscellaneous Privilege</th>
+  <th>Level</th>
+</tr></thead>
+<tbody>
+<tr><td>prvActivateSynchronousWorkflow</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr><tr><td>prvWorkflowExecution</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td></tr></tbody></table>
+<h4 id="role-prompt-library-user">Prompt Library User ({93f61239-8447-ee11-be6d-0022482a4279})</h4>
+<table>
+<thead><tr>
+  <th>Table</th>
+  <th>Create</th>
+  <th>Read</th>
+  <th>Write</th>
+  <th>Delete</th>
+  <th>Append</th>
+  <th>Append To</th>
+  <th>Assign</th>
+  <th>Share</th>
+</tr></thead>
+<tbody>
+<tr><td></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>AppConfigMaster</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>AppModule</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>AsyncOperation</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Attribute</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>AttributeMap</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>BusinessUnit</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>ComplexControl</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>cr84c_newtable</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-local.png" alt="Local" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr><tr><td>cr84c_newtable1</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-local.png" alt="Local" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>cr84c_newtable2</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr><tr><td>cr84c_newtable3</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr><tr><td>cr84c_PromptLibrary</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Customization</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Entity</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>EntityKey</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>EntityMap</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>HierarchyRule</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>NewProcess</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>OptionSet</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Organization</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>PluginAssembly</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>PluginTraceLog</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>PluginType</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Query</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Relationship</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Report</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Role</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SavedQueryVisualizations</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SdkMessage</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SdkMessageProcessingStep</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SdkMessageProcessingStepImage</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SharePointData</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SharePointDocument</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SystemApplicationMetadata</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SystemForm</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Team</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>TraceLog</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>TransactionCurrency</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>TranslationProcess</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>User</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>UserApplicationMetadata</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>UserEntityUISettings</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr><tr><td>UserQuery</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>UserSettings</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>WebResource</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>Workflow</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr><tr><td>WorkflowSession</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr></tbody></table>
+<p>Miscellaneous Privileges associated with this role:</p>
+<table>
+<thead><tr>
+  <th>Miscellaneous Privilege</th>
+  <th>Level</th>
+</tr></thead>
+<tbody>
+<tr><td>prvActivateSynchronousWorkflow</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr><tr><td>prvWorkflowExecution</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td></tr></tbody></table>
+<h4 id="role-prompt-manager-contributor">Prompt Manager Contributor ({4c14c79f-8548-ee11-be6d-0022482a45d2})</h4>
+<table>
+<thead><tr>
+  <th>Table</th>
+  <th>Create</th>
+  <th>Read</th>
+  <th>Write</th>
+  <th>Delete</th>
+  <th>Append</th>
+  <th>Append To</th>
+  <th>Assign</th>
+  <th>Share</th>
+</tr></thead>
+<tbody>
+<tr><td>cr84c_newtable</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>cr84c_newtable1</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>cr84c_newtable2</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>cr84c_newtable3</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr><tr><td>cr84c_PromptLibrary</td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-basic.png" alt="Basic" class="icon-inline" /></td></tr><tr><td>PluginAssembly</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>PluginType</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SdkMessage</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SdkMessageProcessingStep</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SdkMessageProcessingStepImage</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SharePointData</td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr><tr><td>SharePointDocument</td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-global.png" alt="Global" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td><td><img src="Resources/security-role-access-level-none.png" alt="None" class="icon-inline" /></td></tr></tbody></table>
+<h3 id="site-map">Site Map</h3>
+<table>
+<thead><tr>
+  <th>Site Map</th>
+</tr></thead>
+<tbody>
+<tr id="comp-ppa_promptmanageradministration"><td>ppa_PromptManagerAdministration</td></tr></tbody></table>
+<h3 id="tables">Tables</h3>
+<h4 id="table-cr84c_newtable">Prompt Categories (cr84c_newtable)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td>Category</td></tr><tr><td>Description</td><td>Categories for Prompts
+</td></tr><tr><td>Entity Set Name</td><td>cr84c_newtables</td></tr><tr><td>Record Ownership</td><td>User or Team</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>Yes</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Disabled</td></tr><tr><td>Duplicate Detection</td><td>Enabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>1.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td>Category (Primary name column)</td><td>cr84c_category</td><td>cr84c_Category</td><td>Single line of text</td></tr><tr><td>Order</td><td>cr84c_order</td><td>cr84c_Order</td><td>Whole number</td></tr><tr><td>Prompt Categories</td><td>cr84c_newtableid</td><td>cr84c_newtableId</td><td>Primary Key</td></tr></tbody></table>
+<h6>Category (cr84c_category) (Primary name column)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Category</td></tr><tr><td>Logical Name</td><td>cr84c_category</td></tr><tr><td>Physical Name</td><td>cr84c_Category</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>True</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Order (cr84c_order)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Order</td></tr><tr><td>Logical Name</td><td>cr84c_order</td></tr><tr><td>Physical Name</td><td>cr84c_Order</td></tr><tr><td>Data Type</td><td>Whole number</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Prompt Categories (cr84c_newtableid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Prompt Categories</td></tr><tr><td>Logical Name</td><td>cr84c_newtableid</td></tr><tr><td>Physical Name</td><td>cr84c_newtableId</td></tr><tr><td>Data Type</td><td>Primary Key</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>Yes</td></tr></tbody></table>
+<h5>Forms</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>State</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Information</td><td>Card</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Main</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Quick Create</td><td>No</td><td>Active</td><td>Yes</td></tr></tbody></table>
+<h6>Form (Card): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_newtable-form-Card-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Main): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_newtable-form-Main-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Quick Create): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_newtable-form-Quick-Create-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h5>Views</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Active Prompt Categories</td><td>Public</td><td>Yes</td><td>Yes</td></tr><tr><td>Inactive Prompt Categories</td><td>Public</td><td>No</td><td>Yes</td></tr><tr><td>My Prompt Categories</td><td>My</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Categories Advanced Find View</td><td>Advanced Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Categories Associated View</td><td>Associated</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Categories Copilot View</td><td>1048576</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Categories Lookup View</td><td>Lookup</td><td>Yes</td><td>Yes</td></tr><tr><td>Quick Find Active Prompt Categories</td><td>Quick Find</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<h6>View: Active Prompt Categories</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Category (cr84c_category)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Category (cr84c_category) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Inactive Prompt Categories</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Category (cr84c_category)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Category (cr84c_category) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 1</td></tr></tbody></table>
+<h6>View: Prompt Categories Advanced Find View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Category (cr84c_category)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Category (cr84c_category) ascending</td></tr></tbody></table>
+<h6>View: Prompt Categories Associated View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Category (cr84c_category)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Category (cr84c_category) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Prompt Categories Copilot View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Category (cr84c_category)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Category (cr84c_category) ascending</td></tr><tr><td>Filter</td><td>Category (cr84c_category) like {0}</td></tr></tbody></table>
+<h6>View: Prompt Categories Lookup View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Category (cr84c_category)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Quick Find Active Prompt Categories</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Category (cr84c_category)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Category (cr84c_category) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h4 id="table-cr84c_newtable3">Prompt Favorites (cr84c_newtable3)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td>User</td></tr><tr><td>Description</td><td>Holds a users bookmarked prompts from the prompt library</td></tr><tr><td>Entity Set Name</td><td>cr84c_newtable3s</td></tr><tr><td>Record Ownership</td><td>User or Team</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>Yes</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Disabled</td></tr><tr><td>Duplicate Detection</td><td>Enabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>1.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td>Prompt</td><td>cr84c_prompt</td><td>cr84c_Prompt</td><td>Lookup</td></tr><tr><td>Prompt Favorites</td><td>cr84c_newtable3id</td><td>cr84c_newtable3Id</td><td>Primary Key</td></tr><tr><td>User (Primary name column)</td><td>cr84c_user</td><td>cr84c_User</td><td>Single line of text</td></tr><tr><td>User Email</td><td>cr84c_useremail</td><td>cr84c_UserEmail</td><td>Single line of text</td></tr></tbody></table>
+<h6>Prompt (cr84c_prompt)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Prompt</td></tr><tr><td>Logical Name</td><td>cr84c_prompt</td></tr><tr><td>Physical Name</td><td>cr84c_Prompt</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Prompt Favorites (cr84c_newtable3id)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Prompt Favorites</td></tr><tr><td>Logical Name</td><td>cr84c_newtable3id</td></tr><tr><td>Physical Name</td><td>cr84c_newtable3Id</td></tr><tr><td>Data Type</td><td>Primary Key</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>Yes</td></tr></tbody></table>
+<h6>User (cr84c_user) (Primary name column)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>User</td></tr><tr><td>Logical Name</td><td>cr84c_user</td></tr><tr><td>Physical Name</td><td>cr84c_User</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>True</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>User Email (cr84c_useremail)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>User Email</td></tr><tr><td>Logical Name</td><td>cr84c_useremail</td></tr><tr><td>Physical Name</td><td>cr84c_UserEmail</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h5>Forms</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>State</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Information</td><td>Card</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Main</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Quick Create</td><td>No</td><td>Active</td><td>Yes</td></tr></tbody></table>
+<h6>Form (Card): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_newtable3-form-Card-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Main): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_newtable3-form-Main-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Quick Create): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_newtable3-form-Quick-Create-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h5>Views</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Active Prompt Favorites</td><td>Public</td><td>Yes</td><td>Yes</td></tr><tr><td>Inactive Prompt Favorites</td><td>Public</td><td>No</td><td>Yes</td></tr><tr><td>My Prompt Favorites</td><td>My</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Favorites Advanced Find View</td><td>Advanced Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Favorites Associated View</td><td>Associated</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Favorites Copilot View</td><td>1048576</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Favorites Lookup View</td><td>Lookup</td><td>Yes</td><td>Yes</td></tr><tr><td>Quick Find Active Prompt Favorites</td><td>Quick Find</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<h6>View: Active Prompt Favorites</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr><tr><td>3</td><td>User Email (cr84c_useremail)</td><td>150</td></tr><tr><td>4</td><td>Prompt (cr84c_prompt)</td><td>100</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>User (cr84c_user) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Inactive Prompt Favorites</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>User (cr84c_user) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 1</td></tr></tbody></table>
+<h6>View: Prompt Favorites Advanced Find View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>User (cr84c_user) ascending</td></tr></tbody></table>
+<h6>View: Prompt Favorites Associated View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>User (cr84c_user) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Prompt Favorites Copilot View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>User (cr84c_user) ascending</td></tr><tr><td>Filter</td><td>User (cr84c_user) like {0}</td></tr></tbody></table>
+<h6>View: Prompt Favorites Lookup View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Quick Find Active Prompt Favorites</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>User (cr84c_user) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h4 id="table-cr84c_promptlibrary">Prompt Library (cr84c_PromptLibrary)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td>Name</td></tr><tr><td>Description</td><td></td></tr><tr><td>Entity Set Name</td><td>cr84c_promptlibraries</td></tr><tr><td>Record Ownership</td><td>User or Team</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>Yes</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Disabled</td></tr><tr><td>Duplicate Detection</td><td>Enabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>1.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td>Category</td><td>cr84c_category</td><td>cr84c_Category</td><td>Lookup</td></tr><tr><td>Name (Primary name column)</td><td>cr84c_name</td><td>cr84c_Name</td><td>Single line of text</td></tr><tr><td>Notes</td><td>cr84c_notes</td><td>cr84c_Notes</td><td>Single line of text</td></tr><tr><td>Product</td><td>cr84c_product</td><td>cr84c_Product</td><td>Lookup</td></tr><tr><td>Prompt</td><td>cr84c_prompt</td><td>cr84c_Prompt</td><td>Multiple lines of text</td></tr><tr><td>Prompt Library</td><td>cr84c_promptlibraryid</td><td>cr84c_PromptLibraryId</td><td>Primary Key</td></tr><tr><td>Rating</td><td>cr84c_rating</td><td>cr84c_Rating</td><td>Whole number</td></tr></tbody></table>
+<h6>Category (cr84c_category)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Category</td></tr><tr><td>Logical Name</td><td>cr84c_category</td></tr><tr><td>Physical Name</td><td>cr84c_Category</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Name (cr84c_name) (Primary name column)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Name</td></tr><tr><td>Logical Name</td><td>cr84c_name</td></tr><tr><td>Physical Name</td><td>cr84c_Name</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>True</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Notes (cr84c_notes)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Notes</td></tr><tr><td>Logical Name</td><td>cr84c_notes</td></tr><tr><td>Physical Name</td><td>cr84c_Notes</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Product (cr84c_product)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Product</td></tr><tr><td>Logical Name</td><td>cr84c_product</td></tr><tr><td>Physical Name</td><td>cr84c_Product</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Prompt (cr84c_prompt)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Prompt</td></tr><tr><td>Logical Name</td><td>cr84c_prompt</td></tr><tr><td>Physical Name</td><td>cr84c_Prompt</td></tr><tr><td>Data Type</td><td>Multiple lines of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Prompt Library (cr84c_promptlibraryid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Prompt Library</td></tr><tr><td>Logical Name</td><td>cr84c_promptlibraryid</td></tr><tr><td>Physical Name</td><td>cr84c_PromptLibraryId</td></tr><tr><td>Data Type</td><td>Primary Key</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>Yes</td></tr></tbody></table>
+<h6>Rating (cr84c_rating)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Rating</td></tr><tr><td>Logical Name</td><td>cr84c_rating</td></tr><tr><td>Physical Name</td><td>cr84c_Rating</td></tr><tr><td>Data Type</td><td>Whole number</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h5>Forms</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>State</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Information</td><td>Card</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Main</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Quick Create</td><td>No</td><td>Active</td><td>Yes</td></tr></tbody></table>
+<h6>Form (Card): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_PromptLibrary-form-Card-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Main): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_PromptLibrary-form-Main-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Quick Create): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_PromptLibrary-form-Quick-Create-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h5>Views</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Active Prompt Libraries</td><td>Public</td><td>Yes</td><td>Yes</td></tr><tr><td>cr84c_PromptLibrary Copilot View</td><td>1048576</td><td>Yes</td><td>Yes</td></tr><tr><td>Inactive Prompt Libraries</td><td>Public</td><td>No</td><td>Yes</td></tr><tr><td>My Prompt Libraries</td><td>My</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Library Advanced Find View</td><td>Advanced Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Library Associated View</td><td>Associated</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Library Lookup View</td><td>Lookup</td><td>Yes</td><td>Yes</td></tr><tr><td>Quick Find Active Prompt Libraries</td><td>Quick Find</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<h6>View: Active Prompt Libraries</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Name (cr84c_name)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr><tr><td>3</td><td>Category (cr84c_category)</td><td>100</td></tr><tr><td>4</td><td>Product (cr84c_product)</td><td>100</td></tr><tr><td>5</td><td>Prompt (cr84c_prompt)</td><td>100</td></tr><tr><td>6</td><td>Notes (cr84c_notes)</td><td>100</td></tr><tr><td>7</td><td>Created By (createdby)</td><td>104</td></tr><tr><td>8</td><td>Rating (cr84c_rating)</td><td>100</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Name (cr84c_name) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Inactive Prompt Libraries</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Name (cr84c_name)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Name (cr84c_name) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 1</td></tr></tbody></table>
+<h6>View: Prompt Library Advanced Find View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Name (cr84c_name)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Name (cr84c_name) ascending</td></tr></tbody></table>
+<h6>View: Prompt Library Associated View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Name (cr84c_name)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Name (cr84c_name) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Prompt Library Lookup View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Name (cr84c_name)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Quick Find Active Prompt Libraries</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Name (cr84c_name)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Name (cr84c_name) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h4 id="table-cr84c_newtable1">Prompt Products (cr84c_newtable1)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td>Product</td></tr><tr><td>Description</td><td>Products options for Prompts</td></tr><tr><td>Entity Set Name</td><td>cr84c_newtable1s</td></tr><tr><td>Record Ownership</td><td>User or Team</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>Yes</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Disabled</td></tr><tr><td>Duplicate Detection</td><td>Enabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>1.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td>Order</td><td>cr84c_order</td><td>cr84c_Order</td><td>Whole number</td></tr><tr><td>Product (Primary name column)</td><td>cr84c_product</td><td>cr84c_Product</td><td>Single line of text</td></tr><tr><td>Prompt Products</td><td>cr84c_newtable1id</td><td>cr84c_newtable1Id</td><td>Primary Key</td></tr></tbody></table>
+<h6>Order (cr84c_order)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Order</td></tr><tr><td>Logical Name</td><td>cr84c_order</td></tr><tr><td>Physical Name</td><td>cr84c_Order</td></tr><tr><td>Data Type</td><td>Whole number</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Product (cr84c_product) (Primary name column)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Product</td></tr><tr><td>Logical Name</td><td>cr84c_product</td></tr><tr><td>Physical Name</td><td>cr84c_Product</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>True</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Prompt Products (cr84c_newtable1id)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Prompt Products</td></tr><tr><td>Logical Name</td><td>cr84c_newtable1id</td></tr><tr><td>Physical Name</td><td>cr84c_newtable1Id</td></tr><tr><td>Data Type</td><td>Primary Key</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>Yes</td></tr></tbody></table>
+<h5>Forms</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>State</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Information</td><td>Card</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Main</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Quick Create</td><td>No</td><td>Active</td><td>Yes</td></tr></tbody></table>
+<h6>Form (Card): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_newtable1-form-Card-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Main): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_newtable1-form-Main-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Quick Create): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_newtable1-form-Quick-Create-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h5>Views</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Active Prompt Products</td><td>Public</td><td>Yes</td><td>Yes</td></tr><tr><td>Inactive Prompt Products</td><td>Public</td><td>No</td><td>Yes</td></tr><tr><td>My Prompt Products</td><td>My</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Products Advanced Find View</td><td>Advanced Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Products Associated View</td><td>Associated</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Products Copilot View</td><td>1048576</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Products Lookup View</td><td>Lookup</td><td>Yes</td><td>Yes</td></tr><tr><td>Quick Find Active Prompt Products</td><td>Quick Find</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<h6>View: Active Prompt Products</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Product (cr84c_product)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr><tr><td>3</td><td>Order (cr84c_order)</td><td>150</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Product (cr84c_product) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Inactive Prompt Products</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Product (cr84c_product)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Product (cr84c_product) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 1</td></tr></tbody></table>
+<h6>View: Prompt Products Advanced Find View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Product (cr84c_product)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Product (cr84c_product) ascending</td></tr></tbody></table>
+<h6>View: Prompt Products Associated View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Product (cr84c_product)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Product (cr84c_product) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Prompt Products Copilot View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Product (cr84c_product)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Product (cr84c_product) ascending</td></tr><tr><td>Filter</td><td>Product (cr84c_product) like {0}</td></tr></tbody></table>
+<h6>View: Prompt Products Lookup View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Product (cr84c_product)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Quick Find Active Prompt Products</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Product (cr84c_product)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Product (cr84c_product) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h4 id="table-cr84c_newtable2">Prompt Ratings (cr84c_newtable2)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td>User</td></tr><tr><td>Description</td><td>Holds Ratings for prompts in prompt library</td></tr><tr><td>Entity Set Name</td><td>cr84c_newtable2s</td></tr><tr><td>Record Ownership</td><td>User or Team</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>Yes</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Disabled</td></tr><tr><td>Duplicate Detection</td><td>Enabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>1.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td>Prompt</td><td>cr84c_prompt</td><td>cr84c_Prompt</td><td>Lookup</td></tr><tr><td>Prompt Ratings</td><td>cr84c_newtable2id</td><td>cr84c_newtable2Id</td><td>Primary Key</td></tr><tr><td>Rating</td><td>cr84c_rating</td><td>cr84c_Rating</td><td>Whole number</td></tr><tr><td>User (Primary name column)</td><td>cr84c_user</td><td>cr84c_User</td><td>Single line of text</td></tr></tbody></table>
+<h6>Prompt (cr84c_prompt)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Prompt</td></tr><tr><td>Logical Name</td><td>cr84c_prompt</td></tr><tr><td>Physical Name</td><td>cr84c_Prompt</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Prompt Ratings (cr84c_newtable2id)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Prompt Ratings</td></tr><tr><td>Logical Name</td><td>cr84c_newtable2id</td></tr><tr><td>Physical Name</td><td>cr84c_newtable2Id</td></tr><tr><td>Data Type</td><td>Primary Key</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>Yes</td></tr></tbody></table>
+<h6>Rating (cr84c_rating)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Rating</td></tr><tr><td>Logical Name</td><td>cr84c_rating</td></tr><tr><td>Physical Name</td><td>cr84c_Rating</td></tr><tr><td>Data Type</td><td>Whole number</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>User (cr84c_user) (Primary name column)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>User</td></tr><tr><td>Logical Name</td><td>cr84c_user</td></tr><tr><td>Physical Name</td><td>cr84c_User</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>True</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h5>Forms</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>State</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Information</td><td>Card</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Main</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Quick Create</td><td>No</td><td>Active</td><td>Yes</td></tr></tbody></table>
+<h6>Form (Card): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_newtable2-form-Card-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Main): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_newtable2-form-Main-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Quick Create): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/cr84c_newtable2-form-Quick-Create-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h5>Views</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Active Prompt Ratings</td><td>Public</td><td>Yes</td><td>Yes</td></tr><tr><td>Inactive Prompt Ratings</td><td>Public</td><td>No</td><td>Yes</td></tr><tr><td>My Prompt Ratings</td><td>My</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Ratings Advanced Find View</td><td>Advanced Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Ratings Associated View</td><td>Associated</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Ratings Copilot View</td><td>1048576</td><td>Yes</td><td>Yes</td></tr><tr><td>Prompt Ratings Lookup View</td><td>Lookup</td><td>Yes</td><td>Yes</td></tr><tr><td>Quick Find Active Prompt Ratings</td><td>Quick Find</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<h6>View: Active Prompt Ratings</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr><tr><td>3</td><td>Rating (cr84c_rating)</td><td>150</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>User (cr84c_user) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Inactive Prompt Ratings</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>User (cr84c_user) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 1</td></tr></tbody></table>
+<h6>View: Prompt Ratings Advanced Find View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>User (cr84c_user) ascending</td></tr></tbody></table>
+<h6>View: Prompt Ratings Associated View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>User (cr84c_user) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Prompt Ratings Copilot View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>User (cr84c_user) ascending</td></tr><tr><td>Filter</td><td>User (cr84c_user) like {0}</td></tr></tbody></table>
+<h6>View: Prompt Ratings Lookup View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Quick Find Active Prompt Ratings</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>User (cr84c_user)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>User (cr84c_user) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h4>Table Relationships</h4>
+<p><img src="dataverse.svg" alt="Dataverse Table Relationships" /></p>
+<h2 id="component-relationships">Solution Component Relationships</h2>
+<p><img src="solution-components.svg" alt="Solution Component Relationships" /></p>
+<h2 id="dependencies">Solution Component Dependencies</h2>
+<p>This solution has the following dependencies: </p>
+<h3 id="dep-appmodulewebresources-25">Solution: AppModuleWebResources (2.5)</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Required Component</th>
+  <th>Required By</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>msdyn_/Images/AppModule_Default_Icon.png</td><td>Prompt Manager Administration</td></tr><tr><td>Type</td><td>Web Resource</td><td>Model-Driven App</td></tr><tr><td>Schema Name</td><td>msdyn_/Images/AppModule_Default_Icon.png</td><td>ppa_PromptManagerAdministration</td></tr><tr><td>Solution</td><td>AppModuleWebResources (2.5)</td><td></td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

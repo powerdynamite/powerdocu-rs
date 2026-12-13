@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="542pt" height="378pt" viewBox="0.00 0.00 542.25 378.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>SolutionComponentRelationships</title>
+<rect x="0" y="0" width="542.25" height="378.00" fill="white" stroke="none"/>
+<text text-anchor="middle" x="271.12" y="26.00" font-family="Helvetica,Arial,sans-serif" font-size="18.00">Solution Component Relationships</text>
+<g id="clust1" class="cluster"><title>cluster_legend</title>
+<rect x="48.31" y="38.00" width="107.64" height="136.00" rx="6" fill="none" stroke="#999999" stroke-width="1"/>
+<text text-anchor="middle" x="102.13" y="53.00" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Legend</text>
+</g>
+<g id="edge2" class="edge"><title>Table-Prompt Favorites&#45;&#45;Table-Prompt Library</title>
+<path fill="none" stroke="#D35400" stroke-width="1.5" d="M153.08,220.00C209.67,220.00 209.67,198.87 256.26,198.87"/>
+<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="256.26,202.37 266.26,198.87 256.26,195.37 256.26,202.37"/>
+<text text-anchor="middle" x="196.56" y="211.05" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
+</g>
+<g id="edge3" class="edge"><title>Table-Prompt Library&#45;&#45;Table-Prompt Categories</title>
+<path fill="none" stroke="#D35400" stroke-width="1.5" d="M356.51,198.87C391.51,198.87 391.51,170.00 416.51,170.00"/>
+<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="416.51,173.50 426.51,170.00 416.51,166.50 416.51,173.50"/>
+<text text-anchor="middle" x="383.40" y="187.73" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
+</g>
+<g id="edge4" class="edge"><title>Table-Prompt Library&#45;&#45;Table-Prompt Products</title>
+<path fill="none" stroke="#D35400" stroke-width="1.5" d="M356.51,209.13C393.74,209.13 393.74,238.00 420.96,238.00"/>
+<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="420.96,241.50 430.96,238.00 420.96,234.50 420.96,241.50"/>
+<text text-anchor="middle" x="385.11" y="214.27" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
+</g>
+<g id="edge5" class="edge"><title>Table-Prompt Ratings&#45;&#45;Table-Prompt Library</title>
+<path fill="none" stroke="#D35400" stroke-width="1.5" d="M148.35,288.00C207.31,288.00 207.31,209.13 256.26,209.13"/>
+<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="256.26,212.63 266.26,209.13 256.26,205.63 256.26,212.63"/>
+<text text-anchor="middle" x="193.65" y="262.78" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
+</g>
+<g id="node1" class="node"><title>Model-Driven App-ppa_PromptManagerAdministration</title>
+<rect fill="#117A65" stroke="#333333" stroke-width="1" x="8.00" y="334.00" width="188.26" height="36.00"/>
+<text text-anchor="middle" x="102.13" y="355.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">ppa_PromptManagerAdministration</text>
+</g>
+<g id="node2" class="node"><title>Table-Prompt Categories</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M426.51,153.00A53.87,5 0 0 0 534.25,153.00V187.00A53.87,5 0 0 1 426.51,187.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M426.51,153.00A53.87,5 0 0 1 534.25,153.00"/>
+<text text-anchor="middle" x="480.38" y="173.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Prompt Categories</text>
+</g>
+<g id="node3" class="node"><title>Table-Prompt Favorites</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M51.17,203.00A50.96,5 0 0 0 153.08,203.00V237.00A50.96,5 0 0 1 51.17,237.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M51.17,203.00A50.96,5 0 0 1 153.08,203.00"/>
+<text text-anchor="middle" x="102.13" y="223.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Prompt Favorites</text>
+</g>
+<g id="node4" class="node"><title>Table-Prompt Library</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M266.26,187.00A45.13,5 0 0 0 356.51,187.00V221.00A45.13,5 0 0 1 266.26,221.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M266.26,187.00A45.13,5 0 0 1 356.51,187.00"/>
+<text text-anchor="middle" x="311.38" y="207.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Prompt Library</text>
+</g>
+<g id="node5" class="node"><title>Table-Prompt Products</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M430.96,221.00A49.42,5 0 0 0 529.79,221.00V255.00A49.42,5 0 0 1 430.96,255.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M430.96,221.00A49.42,5 0 0 1 529.79,221.00"/>
+<text text-anchor="middle" x="480.38" y="241.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Prompt Products</text>
+</g>
+<g id="node6" class="node"><title>Table-Prompt Ratings</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M55.90,271.00A46.23,5 0 0 0 148.35,271.00V305.00A46.23,5 0 0 1 55.90,305.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M55.90,271.00A46.23,5 0 0 1 148.35,271.00"/>
+<text text-anchor="middle" x="102.13" y="291.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Prompt Ratings</text>
+</g>
+<g id="node7" class="node"><title>legend_Model-Driven App</title>
+<rect fill="#117A65" stroke="#333333" stroke-width="1" x="58.31" y="70.00" width="87.64" height="36.00"/>
+<text text-anchor="middle" x="102.13" y="91.15" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#ffffff">Model-Driven App</text>
+</g>
+<g id="node8" class="node"><title>legend_Table</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M75.13,125.00A27.00,5 0 0 0 129.13,125.00V159.00A27.00,5 0 0 1 75.13,159.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M75.13,125.00A27.00,5 0 0 1 129.13,125.00"/>
+<text text-anchor="middle" x="102.13" y="145.15" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#ffffff">Table</text>
+</g>
+</g>
+</svg>

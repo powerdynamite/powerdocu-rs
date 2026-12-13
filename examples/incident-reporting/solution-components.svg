@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="294pt" height="488pt" viewBox="0.00 0.00 293.74 488.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>SolutionComponentRelationships</title>
+<rect x="0" y="0" width="293.74" height="488.00" fill="white" stroke="none"/>
+<text text-anchor="middle" x="146.87" y="26.00" font-family="Helvetica,Arial,sans-serif" font-size="18.00">Solution Component Relationships</text>
+<g id="clust1" class="cluster"><title>cluster_legend</title>
+<rect x="23.94" y="38.00" width="107.64" height="186.00" rx="6" fill="none" stroke="#999999" stroke-width="1"/>
+<text text-anchor="middle" x="77.76" y="53.00" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Legend</text>
+</g>
+<g id="edge3" class="edge"><title>Table-Incident&#45;&#45;Table-SLA</title>
+<path fill="none" stroke="#D35400" stroke-width="1.5" d="M105.51,337.70C162.06,337.70 162.06,327.00 208.60,327.00"/>
+<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="208.60,330.50 218.60,327.00 208.60,323.50 208.60,330.50"/>
+<text text-anchor="middle" x="148.95" y="331.69" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
+</g>
+<g id="edge4" class="edge"><title>Table-Incident&#45;&#45;Table-Account</title>
+<path fill="none" stroke="#D35400" stroke-width="1.5" d="M105.51,322.30C161.52,322.30 161.52,191.00 207.53,191.00"/>
+<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="207.53,194.50 217.53,191.00 207.53,187.50 207.53,194.50"/>
+<text text-anchor="middle" x="148.54" y="282.31" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
+</g>
+<g id="edge5" class="edge"><title>Table-Incident&#45;&#45;Table-Mailbox</title>
+<path fill="none" stroke="#D35400" stroke-width="1.5" d="M105.51,330.00C161.90,330.00 161.90,259.00 208.30,259.00"/>
+<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="208.30,262.50 218.30,259.00 208.30,255.50 208.30,262.50"/>
+<text text-anchor="middle" x="148.84" y="307.00" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
+</g>
+<g id="node1" class="node"><title>Flow-IncidentAssignment</title>
+<rect fill="#2874A6" stroke="#333333" stroke-width="1" x="20.92" y="248.00" width="113.68" height="36.00"/>
+<text text-anchor="middle" x="77.76" y="269.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">IncidentAssignment</text>
+</g>
+<g id="node2" class="node"><title>Model-Driven App-csa_HealthandSafetyApp</title>
+<rect fill="#117A65" stroke="#333333" stroke-width="1" x="8.00" y="376.00" width="139.53" height="36.00"/>
+<text text-anchor="middle" x="77.76" y="397.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">csa_HealthandSafetyApp</text>
+</g>
+<g id="node3" class="node"><title>Table-Account</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M217.53,174.00A28.08,5 0 0 0 273.68,174.00V208.00A28.08,5 0 0 1 217.53,208.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M217.53,174.00A28.08,5 0 0 1 273.68,174.00"/>
+<text text-anchor="middle" x="245.60" y="194.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Account</text>
+</g>
+<g id="node4" class="node"><title>Table-Incident</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M50.02,313.00A27.75,5 0 0 0 105.51,313.00V347.00A27.75,5 0 0 1 50.02,347.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M50.02,313.00A27.75,5 0 0 1 105.51,313.00"/>
+<text text-anchor="middle" x="77.76" y="333.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Incident</text>
+</g>
+<g id="node5" class="node"><title>Table-Mailbox</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M218.30,242.00A27.31,5 0 0 0 272.91,242.00V276.00A27.31,5 0 0 1 218.30,276.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M218.30,242.00A27.31,5 0 0 1 272.91,242.00"/>
+<text text-anchor="middle" x="245.60" y="262.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Mailbox</text>
+</g>
+<g id="node6" class="node"><title>Table-SLA</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M218.60,310.00A27.00,5 0 0 0 272.60,310.00V344.00A27.00,5 0 0 1 218.60,344.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M218.60,310.00A27.00,5 0 0 1 272.60,310.00"/>
+<text text-anchor="middle" x="245.60" y="330.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">SLA</text>
+</g>
+<g id="node7" class="node"><title>Table-Team</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M50.76,441.00A27.00,5 0 0 0 104.76,441.00V475.00A27.00,5 0 0 1 50.76,475.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M50.76,441.00A27.00,5 0 0 1 104.76,441.00"/>
+<text text-anchor="middle" x="77.76" y="461.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Team</text>
+</g>
+<g id="node8" class="node"><title>legend_Flow</title>
+<rect fill="#2874A6" stroke="#333333" stroke-width="1" x="50.76" y="70.00" width="54.00" height="36.00"/>
+<text text-anchor="middle" x="77.76" y="91.15" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#ffffff">Flow</text>
+</g>
+<g id="node9" class="node"><title>legend_Model-Driven App</title>
+<rect fill="#117A65" stroke="#333333" stroke-width="1" x="33.94" y="120.00" width="87.64" height="36.00"/>
+<text text-anchor="middle" x="77.76" y="141.15" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#ffffff">Model-Driven App</text>
+</g>
+<g id="node10" class="node"><title>legend_Table</title>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M50.76,175.00A27.00,5 0 0 0 104.76,175.00V209.00A27.00,5 0 0 1 50.76,209.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M50.76,175.00A27.00,5 0 0 1 104.76,175.00"/>
+<text text-anchor="middle" x="77.76" y="195.15" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#ffffff">Table</text>
+</g>
+</g>
+</svg>

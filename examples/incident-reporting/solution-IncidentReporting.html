@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solution - IncidentReporting</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">IncidentReporting</div>
+<ul class="nav-list">
+  <li><a href="solution-IncidentReporting.html">Solution Overview</a></li>
+  <li><a href="solution-IncidentReporting.html#publisher-details">Publisher Details</a></li>
+  <li><a href="solution-IncidentReporting.html#statistics">Statistics</a></li>
+  <li class="nav-parent collapsed">
+    <div class="nav-parent-row"><a href="solution-IncidentReporting.html#solution-components">Solution Components</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+    <ul class="nav-children">
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-IncidentReporting.html#canvas-app">Canvas App</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-IncidentReporting.html#comp-incedent-reporting">Incedent Reporting</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-IncidentReporting.html#environment-variables">Environment Variables</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-IncidentReporting.html#envvar-csa_shared_sharepointonline_7d107e7e625d454bb4fcf242b2c1a0bd">Incident Images - SharePoint List</a></li>
+          <li class="nav-sub-2"><a href="solution-IncidentReporting.html#envvar-csa_shared_sharepointonline_c459cc46bfd247029488ddc02494a7ff">Incident Reporting - SharePoint Site</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-IncidentReporting.html#model-driven-app">Model-Driven App</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-IncidentReporting.html#comp-csa_healthandsafetyapp">csa_HealthandSafetyApp</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-IncidentReporting.html#option-sets">Option Sets</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-IncidentReporting.html#optionset-csa_incidenttype">Incident Type</a></li>
+          <li class="nav-sub-2"><a href="solution-IncidentReporting.html#optionset-csa_severity">Severity</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-IncidentReporting.html#site-map">Site Map</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-IncidentReporting.html#comp-csa_healthandsafetyapp">csa_HealthandSafetyApp</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-IncidentReporting.html#system-form">System Form</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-IncidentReporting.html#comp-ea2c2a0d-ff59-ee11-be6f-000d3a45ed19">ea2c2a0d-ff59-ee11-be6f-000d3a45ed19</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-IncidentReporting.html#tables">Tables</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-IncidentReporting.html#table-csa_csincident">Incident</a></li>
+          <li class="nav-sub-2"><a href="solution-IncidentReporting.html#table-team">Team</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-IncidentReporting.html#workflow">Workflow</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-IncidentReporting.html#comp-incidentassignment-when_a_row_is_added_modified_or_deleted-openapiconnectionwebhook-cloud-flow">IncidentAssignment (When_a_row_is_added,_modified_or_deleted: OpenApiConnectionWebhook) [Cloud Flow]</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li><a href="solution-IncidentReporting.html#component-relationships">Component Relationships</a></li>
+  <li class="nav-parent collapsed">
+    <div class="nav-parent-row"><a href="solution-IncidentReporting.html#dependencies">Dependencies</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+    <ul class="nav-children">
+      <li class="nav-sub-1"><a href="solution-IncidentReporting.html#dep-appmodulewebresources-25">AppModuleWebResources (2.5)</a></li>
+      <li class="nav-sub-1"><a href="solution-IncidentReporting.html#dep-mobileofflinemembership-1003">MobileOfflineMembership (1.0.0.3)</a></li>
+      <li class="nav-sub-1"><a href="solution-IncidentReporting.html#dep-powerpages_appresources-1023081">PowerPages_AppResources (1.0.2308.1)</a></li>
+    </ul>
+  </li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>IncidentReporting</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Status</td><td>Unmanaged</td></tr><tr><td>Version</td><td>1.0.0.4</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 6:37 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.2.0)</td></tr></tbody></table>
+<h2 id="publisher-details">Publisher Details</h2>
+<table>
+<thead><tr>
+  <th>Publisher</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Shaheer</td></tr><tr><td>Email</td><td></td></tr><tr><td>CustomizationPrefix</td><td>sa</td></tr><tr><td>CustomizationOptionValuePrefix</td><td>12638</td></tr><tr><td>SupportingWebsiteUrl</td><td>shaheer365.blogspot.com</td></tr></tbody></table>
+<p>Descriptions:</p>
+<table>
+<thead><tr>
+  <th>Language Code</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>1033</td><td>Shaheer</td></tr></tbody></table>
+<p>Localized Names:</p>
+<table>
+<thead><tr>
+  <th>Language Code</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>1033</td><td>Shaheer Ahmad</td></tr></tbody></table>
+<h2 id="statistics">Statistics</h2>
+<table>
+<thead><tr>
+  <th>Component Type</th>
+  <th>Number of Components</th>
+</tr></thead>
+<tbody>
+<tr><td><a href="#canvas-app">Canvas App</a></td><td>1</td></tr><tr><td><a href="#environment-variables">Environment Variables</a></td><td>2</td></tr><tr><td><a href="#model-driven-app">Model-Driven App</a></td><td>1</td></tr><tr><td><a href="#option-sets">Option Sets</a></td><td>2</td></tr><tr><td><a href="#site-map">Site Map</a></td><td>1</td></tr><tr><td><a href="#system-form">System Form</a></td><td>1</td></tr><tr><td><a href="#tables">Tables</a></td><td>2</td></tr><tr><td><a href="#workflow">Workflow</a></td><td>1</td></tr></tbody></table>
+<h2 id="solution-components">Solution Components</h2>
+<p>This solution contains the following components</p>
+<h3 id="canvas-app">Canvas App</h3>
+<table>
+<thead><tr>
+  <th>Canvas App</th>
+</tr></thead>
+<tbody>
+<tr id="comp-incedent-reporting"><td>Incedent Reporting</td></tr></tbody></table>
+<h3 id="environment-variables">Environment Variables</h3>
+<h4 id="envvar-csa_shared_sharepointonline_7d107e7e625d454bb4fcf242b2c1a0bd">Incident Images - SharePoint List</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Internal Name</td><td>csa_shared_sharepointonline_7d107e7e625d454bb4fcf242b2c1a0bd</td></tr><tr><td>Type</td><td>Data Source</td></tr><tr><td>Default Value</td><td></td></tr><tr><td>Description</td><td></td></tr><tr><td>IntroducedVersion</td><td>1.0.0.0</td></tr><tr><td>Is Required</td><td>No</td></tr><tr><td>Is Customizable</td><td>Yes</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>Language Code</th>
+  <th>Name</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>1033</td><td>Incident Images - SharePoint List</td><td></td></tr></tbody></table>
+<h4 id="envvar-csa_shared_sharepointonline_c459cc46bfd247029488ddc02494a7ff">Incident Reporting - SharePoint Site</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Internal Name</td><td>csa_shared_sharepointonline_c459cc46bfd247029488ddc02494a7ff</td></tr><tr><td>Type</td><td>Data Source</td></tr><tr><td>Default Value</td><td></td></tr><tr><td>Description</td><td></td></tr><tr><td>IntroducedVersion</td><td>1.0.0.0</td></tr><tr><td>Is Required</td><td>No</td></tr><tr><td>Is Customizable</td><td>Yes</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>Language Code</th>
+  <th>Name</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>1033</td><td>Incident Reporting - SharePoint Site</td><td></td></tr></tbody></table>
+<h3 id="model-driven-app">Model-Driven App</h3>
+<table>
+<thead><tr>
+  <th>Model-Driven App</th>
+</tr></thead>
+<tbody>
+<tr id="comp-csa_healthandsafetyapp"><td>csa_HealthandSafetyApp</td></tr></tbody></table>
+<h3 id="option-sets">Option Sets</h3>
+<h4 id="optionset-csa_incidenttype">Incident Type (csa_incidenttype)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Type</td><td>picklist</td></tr><tr><td>Is Global</td><td>Yes</td></tr><tr><td>Is Customizable</td><td>Yes</td></tr></tbody></table>
+<p>Options:</p>
+<table>
+<thead><tr>
+  <th>Value</th>
+  <th>Label</th>
+</tr></thead>
+<tbody>
+<tr><td>770250001</td><td>Non-Medical</td></tr><tr><td>770250000</td><td>Medical</td></tr></tbody></table>
+<h4 id="optionset-csa_severity">Severity (csa_severity)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Type</td><td>picklist</td></tr><tr><td>Is Global</td><td>Yes</td></tr><tr><td>Is Customizable</td><td>Yes</td></tr></tbody></table>
+<p>Options:</p>
+<table>
+<thead><tr>
+  <th>Value</th>
+  <th>Label</th>
+</tr></thead>
+<tbody>
+<tr><td>770250000</td><td>Low</td></tr><tr><td>770250001</td><td>Medium</td></tr><tr><td>770250002</td><td>High</td></tr></tbody></table>
+<h3 id="site-map">Site Map</h3>
+<table>
+<thead><tr>
+  <th>Site Map</th>
+</tr></thead>
+<tbody>
+<tr id="comp-csa_healthandsafetyapp"><td>csa_HealthandSafetyApp</td></tr></tbody></table>
+<h3 id="system-form">System Form</h3>
+<table>
+<thead><tr>
+  <th>System Form</th>
+</tr></thead>
+<tbody>
+<tr id="comp-ea2c2a0d-ff59-ee11-be6f-000d3a45ed19"><td>ea2c2a0d-ff59-ee11-be6f-000d3a45ed19</td></tr></tbody></table>
+<h3 id="tables">Tables</h3>
+<h4 id="table-csa_csincident">Incident (csa_csIncident)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td>Subject</td></tr><tr><td>Description</td><td></td></tr><tr><td>Entity Set Name</td><td>csa_csincidents</td></tr><tr><td>Record Ownership</td><td>User or Team</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>Yes</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>Yes</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Enabled</td></tr><tr><td>Duplicate Detection</td><td>Enabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>5.0.0.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td>Activity</td><td>activityid</td><td>ActivityId</td><td>Primary Key</td></tr><tr><td>Activity Additional Parameters</td><td>activityadditionalparams</td><td>ActivityAdditionalParams</td><td>Multiple lines of text</td></tr><tr><td>Activity Type</td><td>activitytypecode</td><td>ActivityTypeCode</td><td>picklist</td></tr><tr><td>Actual Duration</td><td>actualdurationminutes</td><td>ActualDurationMinutes</td><td>Whole number</td></tr><tr><td>Actual End</td><td>actualend</td><td>ActualEnd</td><td>Date and time</td></tr><tr><td>Actual Start</td><td>actualstart</td><td>ActualStart</td><td>Date and time</td></tr><tr><td>BCC</td><td>bcc</td><td>BCC</td><td>partylist</td></tr><tr><td>CC</td><td>cc</td><td>CC</td><td>partylist</td></tr><tr><td>Customers</td><td>customers</td><td>Customers</td><td>partylist</td></tr><tr><td>Date</td><td>csa_date</td><td>csa_Date</td><td>Date and time</td></tr><tr><td>Date Delivery Last Attempted</td><td>deliverylastattemptedon</td><td>DeliveryLastAttemptedOn</td><td>Date and time</td></tr><tr><td>Date Sent</td><td>senton</td><td>SentOn</td><td>Date and time</td></tr><tr><td>Delay activity processing until</td><td>postponeactivityprocessinguntil</td><td>PostponeActivityProcessingUntil</td><td>Date and time</td></tr><tr><td>Delivery Priority</td><td>deliveryprioritycode</td><td>DeliveryPriorityCode</td><td>picklist</td></tr><tr><td>Description</td><td>description</td><td>Description</td><td>Multiple lines of text</td></tr><tr><td>Due Date</td><td>scheduledend</td><td>ScheduledEnd</td><td>Date and time</td></tr><tr><td>Exchange Item ID</td><td>exchangeitemid</td><td>ExchangeItemId</td><td>Single line of text</td></tr><tr><td>Exchange WebLink</td><td>exchangeweblink</td><td>ExchangeWebLink</td><td>Single line of text</td></tr><tr><td>From</td><td>from</td><td>From</td><td>partylist</td></tr><tr><td>Incident Type</td><td>csa_incidenttype</td><td>csa_IncidentType</td><td>picklist</td></tr><tr><td>Is Billed</td><td>isbilled</td><td>IsBilled</td><td>Yes/No</td></tr><tr><td>Is Private</td><td>ismapiprivate</td><td>IsMapiPrivate</td><td>Yes/No</td></tr><tr><td>Is Regular Activity</td><td>isregularactivity</td><td>IsRegularActivity</td><td>Yes/No</td></tr><tr><td>Is Workflow Created</td><td>isworkflowcreated</td><td>IsWorkflowCreated</td><td>Yes/No</td></tr><tr><td>Last On Hold Time</td><td>lastonholdtime</td><td>LastOnHoldTime</td><td>Date and time</td></tr><tr><td>Last SLA applied</td><td>slainvokedid</td><td>SLAInvokedId</td><td>Lookup</td></tr><tr><td>Left Voice Mail</td><td>leftvoicemail</td><td>LeftVoiceMail</td><td>Yes/No</td></tr><tr><td>Location</td><td>csa_location</td><td>csa_location</td><td>Single line of text</td></tr><tr><td>On Hold Time (Minutes)</td><td>onholdtime</td><td>OnHoldTime</td><td>Whole number</td></tr><tr><td>Optional Attendees</td><td>optionalattendees</td><td>OptionalAttendees</td><td>partylist</td></tr><tr><td>Organizer</td><td>organizer</td><td>Organizer</td><td>partylist</td></tr><tr><td>Outsource Vendors</td><td>partners</td><td>Partners</td><td>partylist</td></tr><tr><td>Priority</td><td>prioritycode</td><td>PriorityCode</td><td>picklist</td></tr><tr><td>Process</td><td>processid</td><td>ProcessId</td><td>uniqueidentifier</td></tr><tr><td>Recurring Instance Type</td><td>instancetypecode</td><td>InstanceTypeCode</td><td>picklist</td></tr><tr><td>Regarding</td><td>regardingobjectid</td><td>RegardingObjectId</td><td>Lookup</td></tr><tr><td>Required Attendees</td><td>requiredattendees</td><td>RequiredAttendees</td><td>partylist</td></tr><tr><td>Resources</td><td>resources</td><td>Resources</td><td>partylist</td></tr><tr><td>Scheduled Duration</td><td>scheduleddurationminutes</td><td>ScheduledDurationMinutes</td><td>Whole number</td></tr><tr><td>Sender&#39;s Mailbox</td><td>sendermailboxid</td><td>SenderMailboxId</td><td>Lookup</td></tr><tr><td>Series Id</td><td>seriesid</td><td>SeriesId</td><td>uniqueidentifier</td></tr><tr><td>Severity</td><td>csa_severity</td><td>csa_Severity</td><td>picklist</td></tr><tr><td>SLA</td><td>slaid</td><td>SLAId</td><td>Lookup</td></tr><tr><td>Social Channel</td><td>community</td><td>Community</td><td>picklist</td></tr><tr><td>Sort Date</td><td>sortdate</td><td>SortDate</td><td>Date and time</td></tr><tr><td>Start Date</td><td>scheduledstart</td><td>ScheduledStart</td><td>Date and time</td></tr><tr><td>Subject (Primary name column)</td><td>subject</td><td>Subject</td><td>Single line of text</td></tr><tr><td>To</td><td>to</td><td>To</td><td>partylist</td></tr></tbody></table>
+<h6>Activity (activityid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Activity</td></tr><tr><td>Logical Name</td><td>activityid</td></tr><tr><td>Physical Name</td><td>ActivityId</td></tr><tr><td>Data Type</td><td>Primary Key</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>Yes</td></tr></tbody></table>
+<h6>Activity Additional Parameters (activityadditionalparams)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Activity Additional Parameters</td></tr><tr><td>Logical Name</td><td>activityadditionalparams</td></tr><tr><td>Physical Name</td><td>ActivityAdditionalParams</td></tr><tr><td>Data Type</td><td>Multiple lines of text</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Activity Type (activitytypecode)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Activity Type</td></tr><tr><td>Logical Name</td><td>activitytypecode</td></tr><tr><td>Physical Name</td><td>ActivityTypeCode</td></tr><tr><td>Data Type</td><td>picklist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Actual Duration (actualdurationminutes)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Actual Duration</td></tr><tr><td>Logical Name</td><td>actualdurationminutes</td></tr><tr><td>Physical Name</td><td>ActualDurationMinutes</td></tr><tr><td>Data Type</td><td>Whole number</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Actual End (actualend)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Actual End</td></tr><tr><td>Logical Name</td><td>actualend</td></tr><tr><td>Physical Name</td><td>ActualEnd</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Actual Start (actualstart)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Actual Start</td></tr><tr><td>Logical Name</td><td>actualstart</td></tr><tr><td>Physical Name</td><td>ActualStart</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>BCC (bcc)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>BCC</td></tr><tr><td>Logical Name</td><td>bcc</td></tr><tr><td>Physical Name</td><td>BCC</td></tr><tr><td>Data Type</td><td>partylist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>CC (cc)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>CC</td></tr><tr><td>Logical Name</td><td>cc</td></tr><tr><td>Physical Name</td><td>CC</td></tr><tr><td>Data Type</td><td>partylist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Customers (customers)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Customers</td></tr><tr><td>Logical Name</td><td>customers</td></tr><tr><td>Physical Name</td><td>Customers</td></tr><tr><td>Data Type</td><td>partylist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Date (csa_date)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Date</td></tr><tr><td>Logical Name</td><td>csa_date</td></tr><tr><td>Physical Name</td><td>csa_Date</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Date Delivery Last Attempted (deliverylastattemptedon)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Date Delivery Last Attempted</td></tr><tr><td>Logical Name</td><td>deliverylastattemptedon</td></tr><tr><td>Physical Name</td><td>DeliveryLastAttemptedOn</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Date Sent (senton)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Date Sent</td></tr><tr><td>Logical Name</td><td>senton</td></tr><tr><td>Physical Name</td><td>SentOn</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Delay activity processing until (postponeactivityprocessinguntil)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Delay activity processing until</td></tr><tr><td>Logical Name</td><td>postponeactivityprocessinguntil</td></tr><tr><td>Physical Name</td><td>PostponeActivityProcessingUntil</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Delivery Priority (deliveryprioritycode)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Delivery Priority</td></tr><tr><td>Logical Name</td><td>deliveryprioritycode</td></tr><tr><td>Physical Name</td><td>DeliveryPriorityCode</td></tr><tr><td>Data Type</td><td>picklist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Description (description)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Description</td></tr><tr><td>Logical Name</td><td>description</td></tr><tr><td>Physical Name</td><td>Description</td></tr><tr><td>Data Type</td><td>Multiple lines of text</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Due Date (scheduledend)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Due Date</td></tr><tr><td>Logical Name</td><td>scheduledend</td></tr><tr><td>Physical Name</td><td>ScheduledEnd</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Exchange Item ID (exchangeitemid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Exchange Item ID</td></tr><tr><td>Logical Name</td><td>exchangeitemid</td></tr><tr><td>Physical Name</td><td>ExchangeItemId</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Exchange WebLink (exchangeweblink)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Exchange WebLink</td></tr><tr><td>Logical Name</td><td>exchangeweblink</td></tr><tr><td>Physical Name</td><td>ExchangeWebLink</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>From (from)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>From</td></tr><tr><td>Logical Name</td><td>from</td></tr><tr><td>Physical Name</td><td>From</td></tr><tr><td>Data Type</td><td>partylist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Incident Type (csa_incidenttype)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Incident Type</td></tr><tr><td>Logical Name</td><td>csa_incidenttype</td></tr><tr><td>Physical Name</td><td>csa_IncidentType</td></tr><tr><td>Data Type</td><td>picklist</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Is Billed (isbilled)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Is Billed</td></tr><tr><td>Logical Name</td><td>isbilled</td></tr><tr><td>Physical Name</td><td>IsBilled</td></tr><tr><td>Data Type</td><td>Yes/No</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Is Private (ismapiprivate)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Is Private</td></tr><tr><td>Logical Name</td><td>ismapiprivate</td></tr><tr><td>Physical Name</td><td>IsMapiPrivate</td></tr><tr><td>Data Type</td><td>Yes/No</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Is Regular Activity (isregularactivity)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Is Regular Activity</td></tr><tr><td>Logical Name</td><td>isregularactivity</td></tr><tr><td>Physical Name</td><td>IsRegularActivity</td></tr><tr><td>Data Type</td><td>Yes/No</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Is Workflow Created (isworkflowcreated)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Is Workflow Created</td></tr><tr><td>Logical Name</td><td>isworkflowcreated</td></tr><tr><td>Physical Name</td><td>IsWorkflowCreated</td></tr><tr><td>Data Type</td><td>Yes/No</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Last On Hold Time (lastonholdtime)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Last On Hold Time</td></tr><tr><td>Logical Name</td><td>lastonholdtime</td></tr><tr><td>Physical Name</td><td>LastOnHoldTime</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Last SLA applied (slainvokedid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Last SLA applied</td></tr><tr><td>Logical Name</td><td>slainvokedid</td></tr><tr><td>Physical Name</td><td>SLAInvokedId</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Left Voice Mail (leftvoicemail)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Left Voice Mail</td></tr><tr><td>Logical Name</td><td>leftvoicemail</td></tr><tr><td>Physical Name</td><td>LeftVoiceMail</td></tr><tr><td>Data Type</td><td>Yes/No</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Location (csa_location)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Location</td></tr><tr><td>Logical Name</td><td>csa_location</td></tr><tr><td>Physical Name</td><td>csa_location</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>On Hold Time (Minutes) (onholdtime)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>On Hold Time (Minutes)</td></tr><tr><td>Logical Name</td><td>onholdtime</td></tr><tr><td>Physical Name</td><td>OnHoldTime</td></tr><tr><td>Data Type</td><td>Whole number</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Optional Attendees (optionalattendees)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Optional Attendees</td></tr><tr><td>Logical Name</td><td>optionalattendees</td></tr><tr><td>Physical Name</td><td>OptionalAttendees</td></tr><tr><td>Data Type</td><td>partylist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Organizer (organizer)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Organizer</td></tr><tr><td>Logical Name</td><td>organizer</td></tr><tr><td>Physical Name</td><td>Organizer</td></tr><tr><td>Data Type</td><td>partylist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Outsource Vendors (partners)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Outsource Vendors</td></tr><tr><td>Logical Name</td><td>partners</td></tr><tr><td>Physical Name</td><td>Partners</td></tr><tr><td>Data Type</td><td>partylist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Priority (prioritycode)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Priority</td></tr><tr><td>Logical Name</td><td>prioritycode</td></tr><tr><td>Physical Name</td><td>PriorityCode</td></tr><tr><td>Data Type</td><td>picklist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Process (processid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Process</td></tr><tr><td>Logical Name</td><td>processid</td></tr><tr><td>Physical Name</td><td>ProcessId</td></tr><tr><td>Data Type</td><td>uniqueidentifier</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Recurring Instance Type (instancetypecode)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Recurring Instance Type</td></tr><tr><td>Logical Name</td><td>instancetypecode</td></tr><tr><td>Physical Name</td><td>InstanceTypeCode</td></tr><tr><td>Data Type</td><td>picklist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Regarding (regardingobjectid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Regarding</td></tr><tr><td>Logical Name</td><td>regardingobjectid</td></tr><tr><td>Physical Name</td><td>RegardingObjectId</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Required Attendees (requiredattendees)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Required Attendees</td></tr><tr><td>Logical Name</td><td>requiredattendees</td></tr><tr><td>Physical Name</td><td>RequiredAttendees</td></tr><tr><td>Data Type</td><td>partylist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Resources (resources)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Resources</td></tr><tr><td>Logical Name</td><td>resources</td></tr><tr><td>Physical Name</td><td>Resources</td></tr><tr><td>Data Type</td><td>partylist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Scheduled Duration (scheduleddurationminutes)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Scheduled Duration</td></tr><tr><td>Logical Name</td><td>scheduleddurationminutes</td></tr><tr><td>Physical Name</td><td>ScheduledDurationMinutes</td></tr><tr><td>Data Type</td><td>Whole number</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Sender&#39;s Mailbox (sendermailboxid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Sender&#39;s Mailbox</td></tr><tr><td>Logical Name</td><td>sendermailboxid</td></tr><tr><td>Physical Name</td><td>SenderMailboxId</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Series Id (seriesid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Series Id</td></tr><tr><td>Logical Name</td><td>seriesid</td></tr><tr><td>Physical Name</td><td>SeriesId</td></tr><tr><td>Data Type</td><td>uniqueidentifier</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Severity (csa_severity)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Severity</td></tr><tr><td>Logical Name</td><td>csa_severity</td></tr><tr><td>Physical Name</td><td>csa_Severity</td></tr><tr><td>Data Type</td><td>picklist</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>SLA (slaid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>SLA</td></tr><tr><td>Logical Name</td><td>slaid</td></tr><tr><td>Physical Name</td><td>SLAId</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Social Channel (community)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Social Channel</td></tr><tr><td>Logical Name</td><td>community</td></tr><tr><td>Physical Name</td><td>Community</td></tr><tr><td>Data Type</td><td>picklist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Sort Date (sortdate)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Sort Date</td></tr><tr><td>Logical Name</td><td>sortdate</td></tr><tr><td>Physical Name</td><td>SortDate</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Start Date (scheduledstart)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Start Date</td></tr><tr><td>Logical Name</td><td>scheduledstart</td></tr><tr><td>Physical Name</td><td>ScheduledStart</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Subject (subject) (Primary name column)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Subject</td></tr><tr><td>Logical Name</td><td>subject</td></tr><tr><td>Physical Name</td><td>Subject</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>True</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>To (to)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>To</td></tr><tr><td>Logical Name</td><td>to</td></tr><tr><td>Physical Name</td><td>To</td></tr><tr><td>Data Type</td><td>partylist</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h5>Forms</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>State</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Information</td><td>Card</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Main</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Quick Create</td><td>No</td><td>Active</td><td>Yes</td></tr></tbody></table>
+<h6>Form (Card): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/csa_csIncident-form-Card-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Main): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/csa_csIncident-form-Main-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Quick Create): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/csa_csIncident-form-Quick-Create-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h5>Views</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>My Incidents</td><td>My</td><td>Yes</td><td>Yes</td></tr><tr><td>Incident Advanced Find View</td><td>Advanced Find</td><td>Yes</td><td>Yes</td></tr><tr><td>My Open Incidents</td><td>Public</td><td>Yes</td><td>Yes</td></tr><tr><td>Closed Incidents</td><td>Public</td><td>No</td><td>Yes</td></tr><tr><td>Incident Associated View</td><td>Associated</td><td>Yes</td><td>Yes</td></tr><tr><td>Quick Find Active Incidents</td><td>Quick Find</td><td>Yes</td><td>Yes</td></tr><tr><td>All Incidents</td><td>Public</td><td>No</td><td>Yes</td></tr><tr><td>Incident Lookup View</td><td>Lookup</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<h6>View: Incident Advanced Find View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Subject (subject)</td><td>300</td></tr><tr><td>2</td><td>Reported On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Subject (subject) ascending</td></tr></tbody></table>
+<h6>View: My Open Incidents</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Subject (subject)</td><td>300</td></tr><tr><td>2</td><td>Assigned to (ownerid)</td><td>107</td></tr><tr><td>3</td><td>Incident Type (csa_incidenttype)</td><td>118</td></tr><tr><td>4</td><td>Severity (csa_severity)</td><td>100</td></tr><tr><td>5</td><td>Reported On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Subject (subject) ascending</td></tr><tr><td>Filter</td><td>Activity Status (statecode) in</td></tr></tbody></table>
+<h6>View: Closed Incidents</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Subject (subject)</td><td>300</td></tr><tr><td>2</td><td>Assigned to (ownerid)</td><td>107</td></tr><tr><td>3</td><td>Incident Type (csa_incidenttype)</td><td>118</td></tr><tr><td>4</td><td>Severity (csa_severity)</td><td>100</td></tr><tr><td>5</td><td>Reported On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Subject (subject) ascending</td></tr><tr><td>Filter</td><td>Activity Status (statecode) in</td></tr></tbody></table>
+<h6>View: Incident Associated View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Subject (subject)</td><td>300</td></tr><tr><td>2</td><td>Reported On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Subject (subject) ascending</td></tr><tr><td>Filter</td><td>Activity Status (statecode) in</td></tr></tbody></table>
+<h6>View: Quick Find Active Incidents</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Subject (subject)</td><td>300</td></tr><tr><td>2</td><td>Reported On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Subject (subject) ascending</td></tr><tr><td>Filter</td><td>Subject (subject) like {0}</td></tr></tbody></table>
+<h6>View: All Incidents</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Subject (subject)</td><td>300</td></tr><tr><td>2</td><td>Assigned to (ownerid)</td><td>107</td></tr><tr><td>3</td><td>Incident Type (csa_incidenttype)</td><td>118</td></tr><tr><td>4</td><td>Severity (csa_severity)</td><td>100</td></tr><tr><td>5</td><td>Reported On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Subject (subject) ascending</td></tr><tr><td>Filter</td><td>Activity Status (statecode) is not null</td></tr></tbody></table>
+<h6>View: Incident Lookup View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Subject (subject)</td><td>300</td></tr><tr><td>2</td><td>Incident Type (csa_incidenttype)</td><td>118</td></tr><tr><td>3</td><td>Location (csa_location)</td><td>100</td></tr><tr><td>4</td><td>Date (csa_date)</td><td>100</td></tr><tr><td>5</td><td>Description (description)</td><td>106</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Filter</td><td>Activity Status (statecode) in</td></tr></tbody></table>
+<h4 id="table-team">Team (Team)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td></td></tr><tr><td>Description</td><td></td></tr><tr><td>Entity Set Name</td><td>teams</td></tr><tr><td>Record Ownership</td><td>BusinessOwned</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>No</td></tr><tr><td>Change Tracking</td><td>Enabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Enabled</td></tr><tr><td>Duplicate Detection</td><td>Disabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>5.0.0.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td></td><td>issastokenset</td><td>IsSasTokenSet</td><td>Yes/No</td></tr></tbody></table>
+<h6>issastokenset</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td></td></tr><tr><td>Logical Name</td><td>issastokenset</td></tr><tr><td>Physical Name</td><td>IsSasTokenSet</td></tr><tr><td>Data Type</td><td>Yes/No</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>False</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h4>Table Relationships</h4>
+<p><img src="dataverse.svg" alt="Dataverse Table Relationships" /></p>
+<h3 id="workflow">Workflow</h3>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Trigger Type</th>
+  <th>Flow Type</th>
+</tr></thead>
+<tbody>
+<tr id="comp-incidentassignment"><td><a href="FlowDoc IncidentAssignment/index-IncidentAssignment.html">IncidentAssignment</a></td><td>When_a_row_is_added,_modified_or_deleted: OpenApiConnectionWebhook</td><td>Cloud Flow</td></tr></tbody></table>
+<h2 id="component-relationships">Solution Component Relationships</h2>
+<p><img src="solution-components.svg" alt="Solution Component Relationships" /></p>
+<h2 id="dependencies">Solution Component Dependencies</h2>
+<p>This solution has the following dependencies: </p>
+<h3 id="dep-appmodulewebresources-25">Solution: AppModuleWebResources (2.5)</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Required Component</th>
+  <th>Required By</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>msdyn_/Images/AppModule_Default_Icon.png</td><td>Incident Monitoring</td></tr><tr><td>Type</td><td>Web Resource</td><td>Model-Driven App</td></tr><tr><td>Schema Name</td><td>msdyn_/Images/AppModule_Default_Icon.png</td><td>csa_HealthandSafetyApp</td></tr><tr><td>Solution</td><td>AppModuleWebResources (2.5)</td><td></td></tr></tbody></table>
+<h3 id="dep-mobileofflinemembership-1003">Solution: MobileOfflineMembership (1.0.0.3)</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Required Component</th>
+  <th>Required By</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>TeamMobileOfflineProfileMembership</td><td>Team</td></tr><tr><td>Type</td><td>Entity</td><td>Entity</td></tr><tr><td>Schema Name</td><td>teammobileofflineprofilemembership</td><td>team</td></tr><tr><td>Solution</td><td>MobileOfflineMembership (1.0.0.3)</td><td></td></tr></tbody></table>
+<h3 id="dep-powerpages_appresources-1023081">Solution: PowerPages_AppResources (1.0.2308.1)</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Required Component</th>
+  <th>Required By</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>mspp_entity_permissions.svg</td><td></td></tr><tr><td>Type</td><td>Web Resource</td><td>Site Map</td></tr><tr><td>Schema Name</td><td>mspp_entity_permissions.svg</td><td>csa_HealthandSafetyApp</td></tr><tr><td>Solution</td><td>PowerPages_AppResources (1.0.2308.1)</td><td></td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="802" height="332" viewBox="0 0 802 332" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs>
+  <style>
+    .form-label { font-size: 9px; fill: #605e5c; }
+    .form-control-text { font-size: 11px; fill: #323130; }
+    .section-header-text { font-size: 11px; fill: #323130; font-weight: 600; }
+    .tab-text-active { font-size: 12px; fill: #0078d4; font-weight: 600; }
+    .tab-text-inactive { font-size: 12px; fill: #605e5c; }
+    .form-header-text { font-size: 14px; fill: #ffffff; font-weight: 600; }
+    .hidden-text { font-size: 9px; fill: #a19f9d; font-style: italic; }
+  </style>
+</defs>
+<rect x="1" y="0" width="800" height="30" rx="4" ry="4" fill="#0078d4" />
+<text x="20" y="20" class="form-header-text">Information — Leave Types (Card)</text>
+<rect x="1" y="30" width="800" height="36" fill="#f3f2f1" stroke="#d2d0ce" stroke-width="1" />
+<rect x="5" y="30" width="32" height="36" fill="#ffffff" />
+<rect x="5" y="63" width="32" height="3" fill="#0078d4" />
+<text x="21" y="52" class="tab-text-active"></text>
+<rect x="1" y="66" width="800" height="242" fill="#ffffff" stroke="#d2d0ce" stroke-width="1" />
+<rect x="13" y="74" width="384" height="30" rx="2" ry="2" fill="#ffffff" stroke="#edebe9" stroke-width="1" />
+<rect x="13" y="74" width="384" height="22" rx="2" ry="2" fill="#faf9f8" />
+<text x="21" y="89" class="section-header-text">ColorStrip</text>
+<rect x="405" y="74" width="384" height="58" rx="2" ry="2" fill="#ffffff" stroke="#edebe9" stroke-width="1" />
+<rect x="405" y="74" width="384" height="22" rx="2" ry="2" fill="#faf9f8" />
+<text x="413" y="89" class="section-header-text">Header</text>
+<text x="417" y="110" class="form-label">Status Reason (statuscode)</text>
+<rect x="415" y="112" width="364" height="14" rx="2" ry="2" fill="#ffffff" stroke="#8a8886" stroke-width="0.5" />
+<rect x="405" y="140" width="384" height="58" rx="2" ry="2" fill="#ffffff" stroke="#edebe9" stroke-width="1" />
+<rect x="405" y="140" width="384" height="22" rx="2" ry="2" fill="#faf9f8" />
+<text x="413" y="155" class="section-header-text">Details</text>
+<text x="417" y="176" class="form-label">Title (ad_title)</text>
+<rect x="415" y="178" width="364" height="14" rx="2" ry="2" fill="#ffffff" stroke="#8a8886" stroke-width="0.5" />
+<rect x="405" y="206" width="384" height="86" rx="2" ry="2" fill="#ffffff" stroke="#edebe9" stroke-width="1" />
+<rect x="405" y="206" width="384" height="22" rx="2" ry="2" fill="#faf9f8" />
+<text x="413" y="221" class="section-header-text">Footer</text>
+<text x="417" y="242" class="form-label">Owner (ownerid)</text>
+<rect x="415" y="244" width="364" height="14" rx="2" ry="2" fill="#ffffff" stroke="#8a8886" stroke-width="0.5" />
+<text x="417" y="270" class="form-label">Created On (createdon)</text>
+<rect x="415" y="272" width="364" height="14" rx="2" ry="2" fill="#ffffff" stroke="#8a8886" stroke-width="0.5" />
+</svg>

@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solution - LeaveRequestTemplateDataverse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">LeaveRequestTemplateDataverse</div>
+<ul class="nav-list">
+  <li><a href="solution-LeaveRequestTemplateDataverse.html">Solution Overview</a></li>
+  <li><a href="solution-LeaveRequestTemplateDataverse.html#publisher-details">Publisher Details</a></li>
+  <li><a href="solution-LeaveRequestTemplateDataverse.html#statistics">Statistics</a></li>
+  <li class="nav-parent collapsed">
+    <div class="nav-parent-row"><a href="solution-LeaveRequestTemplateDataverse.html#solution-components">Solution Components</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+    <ul class="nav-children">
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-LeaveRequestTemplateDataverse.html#canvas-app">Canvas App</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-LeaveRequestTemplateDataverse.html#comp-leave-request-template---dataverse">Leave Request Template - Dataverse</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-LeaveRequestTemplateDataverse.html#model-driven-app">Model-Driven App</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-LeaveRequestTemplateDataverse.html#comp-ad_leaverequestmanagement">ad_LeaveRequestManagement</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-LeaveRequestTemplateDataverse.html#site-map">Site Map</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-LeaveRequestTemplateDataverse.html#comp-ad_leaverequestmanagement">ad_LeaveRequestManagement</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-LeaveRequestTemplateDataverse.html#tables">Tables</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-LeaveRequestTemplateDataverse.html#table-ad_companyholidays">Company Holidays</a></li>
+          <li class="nav-sub-2"><a href="solution-LeaveRequestTemplateDataverse.html#table-ad_leaveapprovers">Leave Approvers</a></li>
+          <li class="nav-sub-2"><a href="solution-LeaveRequestTemplateDataverse.html#table-ad_leavebalances">Leave Balances</a></li>
+          <li class="nav-sub-2"><a href="solution-LeaveRequestTemplateDataverse.html#table-ad_leaverequests">Leave Requests</a></li>
+          <li class="nav-sub-2"><a href="solution-LeaveRequestTemplateDataverse.html#table-ad_leavetypes">Leave Types</a></li>
+          <li class="nav-sub-2"><a href="solution-LeaveRequestTemplateDataverse.html#table-systemuser">User</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li><a href="solution-LeaveRequestTemplateDataverse.html#component-relationships">Component Relationships</a></li>
+  <li class="nav-parent collapsed">
+    <div class="nav-parent-row"><a href="solution-LeaveRequestTemplateDataverse.html#dependencies">Dependencies</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+    <ul class="nav-children">
+      <li class="nav-sub-1"><a href="solution-LeaveRequestTemplateDataverse.html#dep-appmodulewebresources-25">AppModuleWebResources (2.5)</a></li>
+      <li class="nav-sub-1"><a href="solution-LeaveRequestTemplateDataverse.html#dep-msdyn_appframeworkinfraextensions-1007">msdyn_AppFrameworkInfraExtensions (1.0.0.7)</a></li>
+    </ul>
+  </li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>LeaveRequestTemplateDataverse</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Status</td><td>Unmanaged</td></tr><tr><td>Version</td><td>1.0.0.1</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 6:37 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.2.0)</td></tr></tbody></table>
+<h2 id="publisher-details">Publisher Details</h2>
+<table>
+<thead><tr>
+  <th>Publisher</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>AprilDunnam</td></tr><tr><td>Email</td><td></td></tr><tr><td>CustomizationPrefix</td><td>ad</td></tr><tr><td>CustomizationOptionValuePrefix</td><td>12083</td></tr><tr><td>SupportingWebsiteUrl</td><td></td></tr></tbody></table>
+<p>Localized Names:</p>
+<table>
+<thead><tr>
+  <th>Language Code</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>1033</td><td>AprilDunnam</td></tr></tbody></table>
+<h2 id="statistics">Statistics</h2>
+<table>
+<thead><tr>
+  <th>Component Type</th>
+  <th>Number of Components</th>
+</tr></thead>
+<tbody>
+<tr><td><a href="#canvas-app">Canvas App</a></td><td>1</td></tr><tr><td><a href="#model-driven-app">Model-Driven App</a></td><td>1</td></tr><tr><td><a href="#site-map">Site Map</a></td><td>1</td></tr><tr><td><a href="#tables">Tables</a></td><td>6</td></tr></tbody></table>
+<h2 id="solution-components">Solution Components</h2>
+<p>This solution contains the following components</p>
+<h3 id="canvas-app">Canvas App</h3>
+<table>
+<thead><tr>
+  <th>Canvas App</th>
+</tr></thead>
+<tbody>
+<tr id="comp-leave-request-template---dataverse"><td>Leave Request Template - Dataverse</td></tr></tbody></table>
+<h3 id="model-driven-app">Model-Driven App</h3>
+<table>
+<thead><tr>
+  <th>Model-Driven App</th>
+</tr></thead>
+<tbody>
+<tr id="comp-ad_leaverequestmanagement"><td>ad_LeaveRequestManagement</td></tr></tbody></table>
+<h3 id="site-map">Site Map</h3>
+<table>
+<thead><tr>
+  <th>Site Map</th>
+</tr></thead>
+<tbody>
+<tr id="comp-ad_leaverequestmanagement"><td>ad_LeaveRequestManagement</td></tr></tbody></table>
+<h3 id="tables">Tables</h3>
+<h4 id="table-ad_companyholidays">Company Holidays (ad_CompanyHolidays)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td>Title</td></tr><tr><td>Description</td><td></td></tr><tr><td>Entity Set Name</td><td>ad_companyholidayses</td></tr><tr><td>Record Ownership</td><td>User or Team</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>Yes</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Disabled</td></tr><tr><td>Duplicate Detection</td><td>Disabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>1.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td>Company Holidays</td><td>ad_companyholidaysid</td><td>ad_CompanyHolidaysId</td><td>Primary Key</td></tr><tr><td>Date</td><td>ad_date</td><td>ad_Date</td><td>Date and time</td></tr><tr><td>Title (Primary name column)</td><td>ad_title</td><td>ad_Title</td><td>Single line of text</td></tr></tbody></table>
+<h6>Company Holidays (ad_companyholidaysid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Company Holidays</td></tr><tr><td>Logical Name</td><td>ad_companyholidaysid</td></tr><tr><td>Physical Name</td><td>ad_CompanyHolidaysId</td></tr><tr><td>Data Type</td><td>Primary Key</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>Yes</td></tr></tbody></table>
+<h6>Date (ad_date)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Date</td></tr><tr><td>Logical Name</td><td>ad_date</td></tr><tr><td>Physical Name</td><td>ad_Date</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Title (ad_title) (Primary name column)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Title</td></tr><tr><td>Logical Name</td><td>ad_title</td></tr><tr><td>Physical Name</td><td>ad_Title</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>True</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h5>Forms</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>State</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Information</td><td>Main</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Quick Create</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Card</td><td>No</td><td>Active</td><td>Yes</td></tr></tbody></table>
+<h6>Form (Main): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_CompanyHolidays-form-Main-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Quick Create): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_CompanyHolidays-form-Quick-Create-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Card): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_CompanyHolidays-form-Card-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h5>Views</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Company Holidays Associated View</td><td>Associated</td><td>Yes</td><td>Yes</td></tr><tr><td>Inactive Company Holidays</td><td>Public</td><td>No</td><td>Yes</td></tr><tr><td>Quick Find Active Company Holidays</td><td>Quick Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Company Holidays Lookup View</td><td>Lookup</td><td>Yes</td><td>Yes</td></tr><tr><td>Company Holidays Advanced Find View</td><td>Advanced Find</td><td>Yes</td><td>Yes</td></tr><tr><td>My Company Holidays</td><td>My</td><td>Yes</td><td>Yes</td></tr><tr><td>Active Company Holidays</td><td>Public</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<h6>View: Company Holidays Associated View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Inactive Company Holidays</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 1</td></tr></tbody></table>
+<h6>View: Quick Find Active Company Holidays</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Company Holidays Lookup View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Company Holidays Advanced Find View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr></tbody></table>
+<h6>View: Active Company Holidays</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Date (ad_date)</td><td>100</td></tr><tr><td>3</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h4 id="table-ad_leaveapprovers">Leave Approvers (ad_LeaveApprovers)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td>Title</td></tr><tr><td>Description</td><td></td></tr><tr><td>Entity Set Name</td><td>ad_leaveapproverses</td></tr><tr><td>Record Ownership</td><td>User or Team</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>Yes</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Disabled</td></tr><tr><td>Duplicate Detection</td><td>Disabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>1.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td>Leave Approvers</td><td>ad_leaveapproversid</td><td>ad_LeaveApproversId</td><td>Primary Key</td></tr><tr><td>Name</td><td>ad_name</td><td>ad_Name</td><td>Lookup</td></tr><tr><td>Title (Primary name column)</td><td>ad_title</td><td>ad_Title</td><td>Single line of text</td></tr></tbody></table>
+<h6>Leave Approvers (ad_leaveapproversid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Leave Approvers</td></tr><tr><td>Logical Name</td><td>ad_leaveapproversid</td></tr><tr><td>Physical Name</td><td>ad_LeaveApproversId</td></tr><tr><td>Data Type</td><td>Primary Key</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>Yes</td></tr></tbody></table>
+<h6>Name (ad_name)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Name</td></tr><tr><td>Logical Name</td><td>ad_name</td></tr><tr><td>Physical Name</td><td>ad_Name</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Title (ad_title) (Primary name column)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Title</td></tr><tr><td>Logical Name</td><td>ad_title</td></tr><tr><td>Physical Name</td><td>ad_Title</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>True</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h5>Forms</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>State</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Information</td><td>Card</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Main</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Quick Create</td><td>No</td><td>Active</td><td>Yes</td></tr></tbody></table>
+<h6>Form (Card): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_LeaveApprovers-form-Card-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Main): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_LeaveApprovers-form-Main-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Quick Create): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_LeaveApprovers-form-Quick-Create-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h5>Views</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Leave Approvers Advanced Find View</td><td>Advanced Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Inactive Leave Approvers</td><td>Public</td><td>No</td><td>Yes</td></tr><tr><td>My Leave Approvers</td><td>My</td><td>Yes</td><td>Yes</td></tr><tr><td>Quick Find Active Leave Approvers</td><td>Quick Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Leave Approvers Lookup View</td><td>Lookup</td><td>Yes</td><td>Yes</td></tr><tr><td>Leave Approvers Associated View</td><td>Associated</td><td>Yes</td><td>Yes</td></tr><tr><td>Active Leave Approvers</td><td>Public</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<h6>View: Leave Approvers Advanced Find View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr></tbody></table>
+<h6>View: Inactive Leave Approvers</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 1</td></tr></tbody></table>
+<h6>View: Quick Find Active Leave Approvers</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Leave Approvers Lookup View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Leave Approvers Associated View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Active Leave Approvers</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Name (ad_name)</td><td>100</td></tr><tr><td>3</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h4 id="table-ad_leavebalances">Leave Balances (ad_LeaveBalances)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td>Title</td></tr><tr><td>Description</td><td></td></tr><tr><td>Entity Set Name</td><td>ad_leavebalanceses</td></tr><tr><td>Record Ownership</td><td>User or Team</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>Yes</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Disabled</td></tr><tr><td>Duplicate Detection</td><td>Disabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>1.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td>Approved</td><td>ad_approved</td><td>ad_Approved</td><td>Whole number</td></tr><tr><td>Employee</td><td>ad_employee</td><td>ad_Employee</td><td>Lookup</td></tr><tr><td>Leave Balances</td><td>ad_leavebalancesid</td><td>ad_LeaveBalancesId</td><td>Primary Key</td></tr><tr><td>Leave Type</td><td>ad_leavetype</td><td>ad_LeaveType</td><td>Lookup</td></tr><tr><td>Requested</td><td>ad_requested</td><td>ad_Requested</td><td>Whole number</td></tr><tr><td>Title (Primary name column)</td><td>ad_title</td><td>ad_Title</td><td>Single line of text</td></tr></tbody></table>
+<h6>Approved (ad_approved)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Approved</td></tr><tr><td>Logical Name</td><td>ad_approved</td></tr><tr><td>Physical Name</td><td>ad_Approved</td></tr><tr><td>Data Type</td><td>Whole number</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Employee (ad_employee)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Employee</td></tr><tr><td>Logical Name</td><td>ad_employee</td></tr><tr><td>Physical Name</td><td>ad_Employee</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Leave Balances (ad_leavebalancesid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Leave Balances</td></tr><tr><td>Logical Name</td><td>ad_leavebalancesid</td></tr><tr><td>Physical Name</td><td>ad_LeaveBalancesId</td></tr><tr><td>Data Type</td><td>Primary Key</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>Yes</td></tr></tbody></table>
+<h6>Leave Type (ad_leavetype)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Leave Type</td></tr><tr><td>Logical Name</td><td>ad_leavetype</td></tr><tr><td>Physical Name</td><td>ad_LeaveType</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Requested (ad_requested)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Requested</td></tr><tr><td>Logical Name</td><td>ad_requested</td></tr><tr><td>Physical Name</td><td>ad_Requested</td></tr><tr><td>Data Type</td><td>Whole number</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Title (ad_title) (Primary name column)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Title</td></tr><tr><td>Logical Name</td><td>ad_title</td></tr><tr><td>Physical Name</td><td>ad_Title</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>True</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h5>Forms</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>State</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Information</td><td>Quick Create</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Card</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Main</td><td>No</td><td>Active</td><td>Yes</td></tr></tbody></table>
+<h6>Form (Quick Create): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_LeaveBalances-form-Quick-Create-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Card): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_LeaveBalances-form-Card-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Main): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_LeaveBalances-form-Main-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h5>Views</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Active Leave Balances</td><td>Public</td><td>Yes</td><td>Yes</td></tr><tr><td>Leave Balances Associated View</td><td>Associated</td><td>Yes</td><td>Yes</td></tr><tr><td>My Leave Balances</td><td>My</td><td>Yes</td><td>Yes</td></tr><tr><td>Quick Find Active Leave Balances</td><td>Quick Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Leave Balances Lookup View</td><td>Lookup</td><td>Yes</td><td>Yes</td></tr><tr><td>Leave Balances Advanced Find View</td><td>Advanced Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Inactive Leave Balances</td><td>Public</td><td>No</td><td>Yes</td></tr></tbody></table>
+<h6>View: Active Leave Balances</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Employee (ad_employee)</td><td>100</td></tr><tr><td>3</td><td>Requested (ad_requested)</td><td>100</td></tr><tr><td>4</td><td>Approved (ad_approved)</td><td>100</td></tr><tr><td>5</td><td>Leave Type (ad_leavetype)</td><td>106</td></tr><tr><td>6</td><td>a_364875a64e1e48f68a8dc31d07bd07f0.ad_standardhours</td><td>206</td></tr><tr><td>7</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Leave Balances Associated View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Quick Find Active Leave Balances</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Leave Balances Lookup View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Leave Balances Advanced Find View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr></tbody></table>
+<h6>View: Inactive Leave Balances</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 1</td></tr></tbody></table>
+<h4 id="table-ad_leaverequests">Leave Requests (ad_LeaveRequests)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td>Title</td></tr><tr><td>Description</td><td></td></tr><tr><td>Entity Set Name</td><td>ad_leaverequestses</td></tr><tr><td>Record Ownership</td><td>User or Team</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>Yes</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Disabled</td></tr><tr><td>Duplicate Detection</td><td>Disabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>1.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td>Approval Notes</td><td>ad_approvalnotes</td><td>ad_ApprovalNotes</td><td>Multiple lines of text</td></tr><tr><td>Days</td><td>ad_days</td><td>ad_Days</td><td>Whole number</td></tr><tr><td>Detail</td><td>ad_detail</td><td>ad_Detail</td><td>Multiple lines of text</td></tr><tr><td>Employee</td><td>ad_employee</td><td>ad_Employee</td><td>Lookup</td></tr><tr><td>From</td><td>ad_from</td><td>ad_From</td><td>Date and time</td></tr><tr><td>Hours</td><td>ad_hours</td><td>ad_Hours</td><td>Whole number</td></tr><tr><td>ID</td><td>ad_id</td><td>ad_ID</td><td>Single line of text</td></tr><tr><td>Leave Requests</td><td>ad_leaverequestsid</td><td>ad_LeaveRequestsId</td><td>Primary Key</td></tr><tr><td>Leave Status</td><td>ad_leavestatus</td><td>ad_LeaveStatus</td><td>picklist</td></tr><tr><td>Leave Type</td><td>ad_leavetype</td><td>ad_LeaveType</td><td>Lookup</td></tr><tr><td>Manager</td><td>ad_manager</td><td>ad_Manager</td><td>Lookup</td></tr><tr><td>Title (Primary name column)</td><td>ad_title</td><td>ad_Title</td><td>Single line of text</td></tr><tr><td>To</td><td>ad_to</td><td>ad_To</td><td>Date and time</td></tr></tbody></table>
+<h6>Approval Notes (ad_approvalnotes)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Approval Notes</td></tr><tr><td>Logical Name</td><td>ad_approvalnotes</td></tr><tr><td>Physical Name</td><td>ad_ApprovalNotes</td></tr><tr><td>Data Type</td><td>Multiple lines of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Days (ad_days)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Days</td></tr><tr><td>Logical Name</td><td>ad_days</td></tr><tr><td>Physical Name</td><td>ad_Days</td></tr><tr><td>Data Type</td><td>Whole number</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Detail (ad_detail)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Detail</td></tr><tr><td>Logical Name</td><td>ad_detail</td></tr><tr><td>Physical Name</td><td>ad_Detail</td></tr><tr><td>Data Type</td><td>Multiple lines of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Employee (ad_employee)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Employee</td></tr><tr><td>Logical Name</td><td>ad_employee</td></tr><tr><td>Physical Name</td><td>ad_Employee</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>From (ad_from)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>From</td></tr><tr><td>Logical Name</td><td>ad_from</td></tr><tr><td>Physical Name</td><td>ad_From</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Hours (ad_hours)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Hours</td></tr><tr><td>Logical Name</td><td>ad_hours</td></tr><tr><td>Physical Name</td><td>ad_Hours</td></tr><tr><td>Data Type</td><td>Whole number</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>ID (ad_id)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>ID</td></tr><tr><td>Logical Name</td><td>ad_id</td></tr><tr><td>Physical Name</td><td>ad_ID</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Leave Requests (ad_leaverequestsid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Leave Requests</td></tr><tr><td>Logical Name</td><td>ad_leaverequestsid</td></tr><tr><td>Physical Name</td><td>ad_LeaveRequestsId</td></tr><tr><td>Data Type</td><td>Primary Key</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>Yes</td></tr></tbody></table>
+<h6>Leave Status (ad_leavestatus)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Leave Status</td></tr><tr><td>Logical Name</td><td>ad_leavestatus</td></tr><tr><td>Physical Name</td><td>ad_LeaveStatus</td></tr><tr><td>Data Type</td><td>picklist</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Leave Type (ad_leavetype)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Leave Type</td></tr><tr><td>Logical Name</td><td>ad_leavetype</td></tr><tr><td>Physical Name</td><td>ad_LeaveType</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Manager (ad_manager)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Manager</td></tr><tr><td>Logical Name</td><td>ad_manager</td></tr><tr><td>Physical Name</td><td>ad_Manager</td></tr><tr><td>Data Type</td><td>Lookup</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Title (ad_title) (Primary name column)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Title</td></tr><tr><td>Logical Name</td><td>ad_title</td></tr><tr><td>Physical Name</td><td>ad_Title</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>True</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>To (ad_to)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>To</td></tr><tr><td>Logical Name</td><td>ad_to</td></tr><tr><td>Physical Name</td><td>ad_To</td></tr><tr><td>Data Type</td><td>Date and time</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h5>Forms</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>State</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Information</td><td>Card</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Main</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Quick Create</td><td>No</td><td>Active</td><td>Yes</td></tr></tbody></table>
+<h6>Form (Card): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_LeaveRequests-form-Card-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Main): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_LeaveRequests-form-Main-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Quick Create): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_LeaveRequests-form-Quick-Create-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h5>Views</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Quick Find Active Leave Requests</td><td>Quick Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Active Leave Requests</td><td>Public</td><td>Yes</td><td>Yes</td></tr><tr><td>My Leave Requests</td><td>My</td><td>Yes</td><td>Yes</td></tr><tr><td>Inactive Leave Requests</td><td>Public</td><td>No</td><td>Yes</td></tr><tr><td>Leave Requests Advanced Find View</td><td>Advanced Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Leave Requests Associated View</td><td>Associated</td><td>Yes</td><td>Yes</td></tr><tr><td>Leave Requests Lookup View</td><td>Lookup</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<h6>View: Quick Find Active Leave Requests</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Active Leave Requests</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>ID (ad_id)</td><td>100</td></tr><tr><td>2</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>3</td><td>Employee (ad_employee)</td><td>100</td></tr><tr><td>4</td><td>Manager (ad_manager)</td><td>100</td></tr><tr><td>5</td><td>Leave Type (ad_leavetype)</td><td>106</td></tr><tr><td>6</td><td>From (ad_from)</td><td>100</td></tr><tr><td>7</td><td>To (ad_to)</td><td>100</td></tr><tr><td>8</td><td>Days (ad_days)</td><td>100</td></tr><tr><td>9</td><td>Hours (ad_hours)</td><td>100</td></tr><tr><td>10</td><td>Detail (ad_detail)</td><td>100</td></tr><tr><td>11</td><td>Leave Status (ad_leavestatus)</td><td>112</td></tr><tr><td>12</td><td>Approval Notes (ad_approvalnotes)</td><td>130</td></tr><tr><td>13</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Inactive Leave Requests</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 1</td></tr></tbody></table>
+<h6>View: Leave Requests Advanced Find View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr></tbody></table>
+<h6>View: Leave Requests Associated View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Leave Requests Lookup View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h4 id="table-ad_leavetypes">Leave Types (ad_LeaveTypes)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td>Title</td></tr><tr><td>Description</td><td></td></tr><tr><td>Entity Set Name</td><td>ad_leavetypeses</td></tr><tr><td>Record Ownership</td><td>User or Team</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>Yes</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Disabled</td></tr><tr><td>Duplicate Detection</td><td>Disabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td>1.0</td></tr></tbody></table>
+<h5>Columns</h5>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Logical Name</th>
+  <th>Name</th>
+  <th>Data type</th>
+</tr></thead>
+<tbody>
+<tr><td>Leave Types</td><td>ad_leavetypesid</td><td>ad_LeaveTypesId</td><td>Primary Key</td></tr><tr><td>Standard Hours</td><td>ad_standardhours</td><td>ad_StandardHours</td><td>Whole number</td></tr><tr><td>Title (Primary name column)</td><td>ad_title</td><td>ad_Title</td><td>Single line of text</td></tr></tbody></table>
+<h6>Leave Types (ad_leavetypesid)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Leave Types</td></tr><tr><td>Logical Name</td><td>ad_leavetypesid</td></tr><tr><td>Physical Name</td><td>ad_LeaveTypesId</td></tr><tr><td>Data Type</td><td>Primary Key</td></tr><tr><td>Custom Field</td><td>No</td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>Yes</td></tr></tbody></table>
+<h6>Standard Hours (ad_standardhours)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Standard Hours</td></tr><tr><td>Logical Name</td><td>ad_standardhours</td></tr><tr><td>Physical Name</td><td>ad_StandardHours</td></tr><tr><td>Data Type</td><td>Whole number</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>False</td></tr><tr><td>Searchable</td><td>False</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h6>Title (ad_title) (Primary name column)</h6>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>Title</td></tr><tr><td>Logical Name</td><td>ad_title</td></tr><tr><td>Physical Name</td><td>ad_Title</td></tr><tr><td>Data Type</td><td>Single line of text</td></tr><tr><td>Custom Field</td><td>Yes</td></tr><tr><td>Auditing</td><td>Enabled</td></tr><tr><td>Customizable</td><td>True</td></tr><tr><td>Required</td><td>True</td></tr><tr><td>Searchable</td><td>True</td></tr><tr><td>Secured</td><td>No</td></tr><tr><td>Filterable</td><td>No</td></tr></tbody></table>
+<h5>Forms</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>State</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Information</td><td>Quick Create</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Card</td><td>No</td><td>Active</td><td>Yes</td></tr><tr><td>Information</td><td>Main</td><td>No</td><td>Active</td><td>Yes</td></tr></tbody></table>
+<h6>Form (Quick Create): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_LeaveTypes-form-Quick-Create-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Card): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_LeaveTypes-form-Card-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h6>Form (Main): Information</h6>
+<div class="form-svg-mockup" style="margin: 12px 0; overflow-x: auto;">
+<img src="Dataverse/ad_LeaveTypes-form-Main-Information.svg" alt="Form layout: Information" style="max-width: 100%;" />
+</div>
+<h5>Views</h5>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Default</th>
+  <th>Customizable</th>
+</tr></thead>
+<tbody>
+<tr><td>Leave Types Advanced Find View</td><td>Advanced Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Leave Types Associated View</td><td>Associated</td><td>Yes</td><td>Yes</td></tr><tr><td>My Leave Types</td><td>My</td><td>Yes</td><td>Yes</td></tr><tr><td>Quick Find Active Leave Types</td><td>Quick Find</td><td>Yes</td><td>Yes</td></tr><tr><td>Inactive Leave Types</td><td>Public</td><td>No</td><td>Yes</td></tr><tr><td>Leave Types Lookup View</td><td>Lookup</td><td>Yes</td><td>Yes</td></tr><tr><td>Active Leave Types</td><td>Public</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<h6>View: Leave Types Advanced Find View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr></tbody></table>
+<h6>View: Leave Types Associated View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Quick Find Active Leave Types</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Inactive Leave Types</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 1</td></tr></tbody></table>
+<h6>View: Leave Types Lookup View</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h6>View: Active Leave Types</h6>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Column</th>
+  <th>Width</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Title (ad_title)</td><td>300</td></tr><tr><td>2</td><td>Standard Hours (ad_standardhours)</td><td>128</td></tr><tr><td>3</td><td>Created On (createdon)</td><td>125</td></tr></tbody></table>
+<table>
+<thead><tr>
+  <th>View Controls</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Sort by</td><td>Title (ad_title) ascending</td></tr><tr><td>Filter</td><td>Status (statecode) = 0</td></tr></tbody></table>
+<h4 id="table-systemuser">User (SystemUser)</h4>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Primary Column</td><td></td></tr><tr><td>Description</td><td></td></tr><tr><td>Entity Set Name</td><td></td></tr><tr><td>Record Ownership</td><td></td></tr><tr><td>Auditing</td><td>Disabled</td></tr><tr><td>Customizable</td><td>No</td></tr><tr><td>Change Tracking</td><td>Disabled</td></tr><tr><td>Is Activity</td><td>No</td></tr><tr><td>Quick Create</td><td>Disabled</td></tr><tr><td>Connections</td><td>Disabled</td></tr><tr><td>Duplicate Detection</td><td>Disabled</td></tr><tr><td>Mobile Visible</td><td>No</td></tr><tr><td>Introduced Version</td><td></td></tr></tbody></table>
+<h4>Table Relationships</h4>
+<p><img src="dataverse.svg" alt="Dataverse Table Relationships" /></p>
+<h2 id="component-relationships">Solution Component Relationships</h2>
+<p><img src="solution-components.svg" alt="Solution Component Relationships" /></p>
+<h2 id="dependencies">Solution Component Dependencies</h2>
+<p>This solution has the following dependencies: </p>
+<h3 id="dep-appmodulewebresources-25">Solution: AppModuleWebResources (2.5)</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Required Component</th>
+  <th>Required By</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>msdyn_/Images/AppModule_Default_Icon.png</td><td>Leave Request Management</td></tr><tr><td>Type</td><td>Web Resource</td><td>Model-Driven App</td></tr><tr><td>Schema Name</td><td>msdyn_/Images/AppModule_Default_Icon.png</td><td>ad_LeaveRequestManagement</td></tr><tr><td>Solution</td><td>AppModuleWebResources (2.5)</td><td></td></tr></tbody></table>
+<h3 id="dep-msdyn_appframeworkinfraextensions-1007">Solution: msdyn_AppFrameworkInfraExtensions (1.0.0.7)</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Required Component</th>
+  <th>Required By</th>
+</tr></thead>
+<tbody>
+<tr><td>Display Name</td><td>AppChannel</td><td>parentappmoduleid.uniquename=ad_LeaveRequestManagement,settingdefinitionid.uniquename=AppChannel</td></tr><tr><td>Type</td><td>Unknown</td><td>Unknown</td></tr><tr><td>Solution</td><td>msdyn_AppFrameworkInfraExtensions (1.0.0.7)</td><td></td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

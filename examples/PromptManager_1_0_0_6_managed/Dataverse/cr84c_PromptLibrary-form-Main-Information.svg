@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="802" height="312" viewBox="0 0 802 312" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs>
+  <style>
+    .form-label { font-size: 9px; fill: #605e5c; }
+    .form-control-text { font-size: 11px; fill: #323130; }
+    .section-header-text { font-size: 11px; fill: #323130; font-weight: 600; }
+    .tab-text-active { font-size: 12px; fill: #0078d4; font-weight: 600; }
+    .tab-text-inactive { font-size: 12px; fill: #605e5c; }
+    .form-header-text { font-size: 14px; fill: #ffffff; font-weight: 600; }
+    .hidden-text { font-size: 9px; fill: #a19f9d; font-style: italic; }
+  </style>
+</defs>
+<rect x="1" y="0" width="800" height="30" rx="4" ry="4" fill="#0078d4" />
+<text x="20" y="20" class="form-header-text">Information — Prompt Library (Main)</text>
+<rect x="1" y="30" width="800" height="36" fill="#f3f2f1" stroke="#d2d0ce" stroke-width="1" />
+<rect x="5" y="30" width="81" height="36" fill="#ffffff" />
+<rect x="5" y="63" width="81" height="3" fill="#0078d4" />
+<text x="21" y="52" class="tab-text-active">General</text>
+<rect x="1" y="66" width="800" height="222" fill="#ffffff" stroke="#d2d0ce" stroke-width="1" />
+<rect x="13" y="74" width="776" height="198" rx="2" ry="2" fill="#ffffff" stroke="#edebe9" stroke-width="1" />
+<rect x="13" y="74" width="776" height="22" rx="2" ry="2" fill="#faf9f8" />
+<text x="21" y="89" class="section-header-text">General</text>
+<text x="25" y="110" class="form-label">Name (cr84c_name)</text>
+<rect x="23" y="112" width="756" height="14" rx="2" ry="2" fill="#ffffff" stroke="#8a8886" stroke-width="0.5" />
+<text x="25" y="138" class="form-label">Prompt (cr84c_prompt)</text>
+<rect x="23" y="140" width="756" height="14" rx="2" ry="2" fill="#ffffff" stroke="#8a8886" stroke-width="0.5" />
+<text x="25" y="166" class="form-label">Category (cr84c_category)</text>
+<rect x="23" y="168" width="756" height="14" rx="2" ry="2" fill="#ffffff" stroke="#8a8886" stroke-width="0.5" />
+<text x="25" y="194" class="form-label">Product (cr84c_product)</text>
+<rect x="23" y="196" width="756" height="14" rx="2" ry="2" fill="#ffffff" stroke="#8a8886" stroke-width="0.5" />
+<text x="25" y="222" class="form-label">Notes (cr84c_notes)</text>
+<rect x="23" y="224" width="756" height="14" rx="2" ry="2" fill="#ffffff" stroke="#8a8886" stroke-width="0.5" />
+<text x="25" y="250" class="form-label">Owner (ownerid)</text>
+<rect x="23" y="252" width="756" height="14" rx="2" ry="2" fill="#ffffff" stroke="#8a8886" stroke-width="0.5" />
+</svg>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="988pt" height="200pt" viewBox="0.00 0.00 988.31 200.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>PromptManager</title>
+<rect x="0" y="0" width="988.31" height="200.00" fill="white" stroke="none"/>
+<g id="clust1" class="cluster"><title>cluster_cr84c_newtable3</title>
+<rect x="8.00" y="8.00" width="273.95" height="80.00" rx="0" fill="white" stroke="#7070E0" stroke-width="1"/>
+<text text-anchor="middle" x="144.97" y="25.00" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Prompt Favorites (cr84c_newtable3)</text>
+</g>
+<g id="clust2" class="cluster"><title>cluster_cr84c_PromptLibrary</title>
+<rect x="351.95" y="10.00" width="284.88" height="180.00" rx="0" fill="white" stroke="#7070E0" stroke-width="1"/>
+<text text-anchor="middle" x="494.39" y="27.00" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Prompt Library (cr84c_PromptLibrary)</text>
+</g>
+<g id="clust3" class="cluster"><title>cluster_cr84c_newtable</title>
+<rect x="706.83" y="8.00" width="273.48" height="80.00" rx="0" fill="white" stroke="#000090" stroke-width="1"/>
+<text text-anchor="middle" x="843.57" y="25.00" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Prompt Categories (cr84c_newtable)</text>
+</g>
+<g id="clust4" class="cluster"><title>cluster_cr84c_newtable1</title>
+<rect x="708.75" y="112.00" width="269.63" height="80.00" rx="0" fill="white" stroke="#000090" stroke-width="1"/>
+<text text-anchor="middle" x="843.57" y="129.00" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Prompt Products (cr84c_newtable1)</text>
+</g>
+<g id="clust5" class="cluster"><title>cluster_cr84c_newtable2</title>
+<rect x="14.62" y="112.00" width="260.70" height="80.00" rx="0" fill="white" stroke="#7070E0" stroke-width="1"/>
+<text text-anchor="middle" x="144.97" y="129.00" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Prompt Ratings (cr84c_newtable2)</text>
+</g>
+<g id="edge1" class="edge"><title>cr84c_newtable3-Prompt&#45;&#45;cr84c_PromptLibrary-Name</title>
+<path fill="none" stroke="#d35400" stroke-width="3" d="M175.51,60.00C312.47,60.00 312.47,57.80 449.43,57.80"/>
+<text text-anchor="middle" x="280.73" y="56.38" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
+</g>
+<g id="edge2" class="edge"><title>cr84c_PromptLibrary-Category&#45;&#45;cr84c_newtable-Category</title>
+<path fill="none" stroke="#008000" stroke-width="3" d="M530.25,112.00C659.46,112.00 659.46,60.00 788.67,60.00"/>
+<text text-anchor="middle" x="629.51" y="94.35" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
+</g>
+<g id="edge3" class="edge"><title>cr84c_PromptLibrary-Product&#45;&#45;cr84c_newtable1-Product</title>
+<path fill="none" stroke="#3455DB" stroke-width="3" d="M526.54,162.00C659.46,162.00 659.46,164.00 792.38,164.00"/>
+<text text-anchor="middle" x="628.65" y="159.56" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
+</g>
+<g id="edge4" class="edge"><title>cr84c_newtable2-Prompt&#45;&#45;cr84c_PromptLibrary-Name</title>
+<path fill="none" stroke="#d35400" stroke-width="3" d="M175.51,164.00C312.47,164.00 312.47,66.20 449.43,66.20"/>
+<text text-anchor="middle" x="280.73" y="133.44" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
+</g>
+<g id="node1" class="node"><title>cr84c_PromptLibrary-Name</title>
+<rect fill="#d35400" stroke="#000090" stroke-width="1" x="449.43" y="44.00" width="89.92" height="36.00"/>
+<text text-anchor="middle" x="494.39" y="66.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="#ffffff">Name (Key)</text>
+</g>
+<g id="node2" class="node"><title>cr84c_newtable3-Prompt</title>
+<rect fill="#d35400" stroke="#000090" stroke-width="1" x="114.43" y="42.00" width="61.08" height="36.00"/>
+<text text-anchor="middle" x="144.97" y="64.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="#ffffff">Prompt</text>
+</g>
+<g id="node3" class="node"><title>cr84c_newtable-Category</title>
+<rect fill="#008000" stroke="#000090" stroke-width="1" x="788.67" y="42.00" width="109.80" height="36.00"/>
+<text text-anchor="middle" x="843.57" y="64.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="#ffffff">Category (Key)</text>
+</g>
+<g id="node4" class="node"><title>cr84c_PromptLibrary-Category</title>
+<rect fill="#008000" stroke="#000090" stroke-width="1" x="458.53" y="94.00" width="71.72" height="36.00"/>
+<text text-anchor="middle" x="494.39" y="116.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="#ffffff">Category</text>
+</g>
+<g id="node5" class="node"><title>cr84c_newtable1-Product</title>
+<rect fill="#3455DB" stroke="#000090" stroke-width="1" x="792.38" y="146.00" width="102.38" height="36.00"/>
+<text text-anchor="middle" x="843.57" y="168.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="#ffffff">Product (Key)</text>
+</g>
+<g id="node6" class="node"><title>cr84c_PromptLibrary-Product</title>
+<rect fill="#3455DB" stroke="#000090" stroke-width="1" x="462.24" y="144.00" width="64.30" height="36.00"/>
+<text text-anchor="middle" x="494.39" y="166.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="#ffffff">Product</text>
+</g>
+<g id="node7" class="node"><title>cr84c_newtable2-Prompt</title>
+<rect fill="#d35400" stroke="#000090" stroke-width="1" x="114.43" y="146.00" width="61.08" height="36.00"/>
+<text text-anchor="middle" x="144.97" y="168.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="#ffffff">Prompt</text>
+</g>
+</g>
+</svg>
