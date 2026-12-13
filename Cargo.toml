@@ -1,0 +1,21 @@
+[package]
+name = "powerdocu-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Generate Markdown and Mermaid documentation for Power Platform solutions. A Rust port of PowerDocu."
+license = "MIT"
+repository = "https://github.com/powerdynamite/powerdocu-rs"
+keywords = ["power-platform", "dataverse", "dynamics365", "documentation", "power-automate"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+roxmltree = "0.21.3"
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[profile.release]
+lto = true
+strip = true
+codegen-units = 1
