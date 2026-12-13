@@ -151,8 +151,7 @@ pub fn parse_solution(files: &SolutionFiles) -> Result<Solution> {
             .to_lowercase()
             .cmp(&b.display_name.to_lowercase())
     });
-    s.flows
-        .sort_by_key(|a| a.name.to_lowercase());
+    s.flows.sort_by_key(|a| a.name.to_lowercase());
     s.option_sets
         .sort_by(|a, b| a.display_name.cmp(&b.display_name));
     s.environment_variables
@@ -443,18 +442,19 @@ fn parse_canvas_app(a: Node) -> CanvasApp {
         app.connectors = set.into_iter().collect();
     }
     if let Ok(v) = serde_json::from_str::<Value>(&text(a, "CdsDependencies"))
-        && let Some(deps) = v.get("cdsdependencies").and_then(Value::as_array) {
-            let set: BTreeSet<String> = deps
-                .iter()
-                .filter(|d| d.get("componenttype").and_then(Value::as_str) == Some("entity"))
-                .filter_map(|d| {
-                    d.get("logicalname")
-                        .and_then(Value::as_str)
-                        .map(String::from)
-                })
-                .collect();
-            app.tables = set.into_iter().collect();
-        }
+        && let Some(deps) = v.get("cdsdependencies").and_then(Value::as_array)
+    {
+        let set: BTreeSet<String> = deps
+            .iter()
+            .filter(|d| d.get("componenttype").and_then(Value::as_str) == Some("entity"))
+            .filter_map(|d| {
+                d.get("logicalname")
+                    .and_then(Value::as_str)
+                    .map(String::from)
+            })
+            .collect();
+        app.tables = set.into_iter().collect();
+    }
     app
 }
 
