@@ -2,3 +2,7 @@ Test solutions from [pnp/powerplatform-samples](https://github.com/pnp/powerplat
 
 - `ContosoSchool.zip` (samples/contoso-school)
 - `leave-request.zip` (samples/leave-request)
+
+Made for this project (same license as this repository):
+
+- `process-samples.zip`: a classic workflow (`classic-workflow.xaml`), a desktop flow and a dataflow

@@ -60,10 +60,15 @@ pub fn render(g: &Graph) -> String {
     let mut size: Vec<(f64, f64)> = Vec::new();
     for n in 0..g.nodes.len() {
         let fs = num(g.nattr(n, "fontsize"), 14.0);
-        let label = node_label(g, n);
+        let lines = node_lines(g, n);
         let shape = g.nattr(n, "shape").unwrap_or("ellipse");
-        let mut w = (text_width(&label, fs) + 16.0).max(54.0);
-        let mut h = (fs + 12.0).max(36.0);
+        let tw = lines.iter().map(|l| text_width(l, fs)).fold(0.0, f64::max);
+        if shape == "point" {
+            size.push((4.0, 4.0));
+            continue;
+        }
+        let mut w = (tw + 16.0).max(54.0);
+        let mut h = (fs + 12.0 + (lines.len().max(1) - 1) as f64 * fs * 1.2).max(36.0);
         match shape {
             "ellipse" | "oval" => {
                 w *= 1.3;
@@ -484,14 +489,32 @@ pub fn render(g: &Graph) -> String {
     for n in 0..g.nodes.len() {
         let r = nrect[n];
         let style = g.nattr(n, "style").unwrap_or("");
-        let stroke = color(g.nattr(n, "color").unwrap_or("black"));
-        let fill = if style.contains("filled") {
+        if style.contains("invis") {
+            continue;
+        }
+        let mut stroke = color(g.nattr(n, "color").unwrap_or("black"));
+        let mut fill = if style.contains("filled") {
             color_or(g.nattr(n, "fillcolor"), "lightgrey")
         } else {
             "none".into()
         };
-        let pen = num(g.nattr(n, "penwidth"), 1.0);
+        let mut pen = num(g.nattr(n, "penwidth"), 1.0);
         let shape = g.nattr(n, "shape").unwrap_or("ellipse");
+        let mut rounded = false;
+        if matches!(shape, "plaintext" | "plain" | "none") {
+            // The node has no outline; an HTML table label can draw one.
+            stroke = "none".into();
+            if let Some(t) = html_table_style(g, n) {
+                if let Some(c) = t.color {
+                    stroke = color(&c);
+                    pen = t.border.unwrap_or(1.0);
+                }
+                if let Some(b) = t.bgcolor {
+                    fill = color(&b);
+                }
+                rounded = t.rounded;
+            }
+        }
         let fs = num(g.nattr(n, "fontsize"), 14.0);
         let fc = color(g.nattr(n, "fontcolor").unwrap_or("black"));
         let common = format!("fill=\"{fill}\" stroke=\"{stroke}\" stroke-width=\"{pen}\"");
@@ -550,17 +573,32 @@ pub fn render(g: &Graph) -> String {
                 )
             }
             _ => format!(
-                "<rect {common} x=\"{:.2}\" y=\"{:.2}\" width=\"{:.2}\" height=\"{:.2}\"/>",
-                r.x, r.y, r.w, r.h
+                "<rect {common} x=\"{:.2}\" y=\"{:.2}\" width=\"{:.2}\" height=\"{:.2}\"{}/>",
+                r.x,
+                r.y,
+                r.w,
+                r.h,
+                if rounded { " rx=\"6\"" } else { "" }
             ),
         };
+        let lines = node_lines(g, n);
+        let first_y = cy + fs * 0.35 - (lines.len().max(1) - 1) as f64 * fs * 1.2 / 2.0;
+        let mut texts = String::new();
+        for (i, l) in lines.iter().enumerate() {
+            if i > 0 {
+                texts.push('\n');
+            }
+            texts.push_str(&format!(
+                "<text text-anchor=\"middle\" x=\"{cx:.2}\" y=\"{:.2}\" font-family=\"{}\" font-size=\"{fs:.2}\" fill=\"{fc}\">{}</text>",
+                first_y + i as f64 * fs * 1.2,
+                font(g.nattr(n, "fontname")),
+                encode(l)
+            ));
+        }
         body.push_str(&format!(
-            "<g id=\"node{}\" class=\"node\"><title>{}</title>\n{shape_svg}\n<text text-anchor=\"middle\" x=\"{cx:.2}\" y=\"{:.2}\" font-family=\"{}\" font-size=\"{fs:.2}\" fill=\"{fc}\">{}</text>\n</g>\n",
+            "<g id=\"node{}\" class=\"node\"><title>{}</title>\n{shape_svg}\n{texts}\n</g>\n",
             n + 1,
             encode(&g.nodes[n].name),
-            cy + fs * 0.35,
-            font(g.nattr(n, "fontname")),
-            encode(&node_label(g, n))
         ));
     }
 
@@ -597,6 +635,68 @@ pub fn render(g: &Graph) -> String {
 fn polygon(common: &str, pts: &[(f64, f64)]) -> String {
     let p: Vec<String> = pts.iter().map(|(x, y)| format!("{x:.2},{y:.2}")).collect();
     format!("<polygon {common} points=\"{}\"/>", p.join(" "))
+}
+
+/// Label lines: `<br/>` in HTML-like labels and `\\n` in plain labels
+/// start a new line.
+fn node_lines(g: &Graph, n: usize) -> Vec<String> {
+    let label = if let (Some(h), None) = (
+        &g.nodes[n].html_label,
+        g.nodes[n].attrs.iter().find(|a| a.0 == "label"),
+    ) {
+        let h = h
+            .replace("<br/>", "\u{1}")
+            .replace("<br />", "\u{1}")
+            .replace("<BR/>", "\u{1}");
+        strip_tags(&h).replace('\u{1}', "\n")
+    } else {
+        node_label(g, n)
+    };
+    label.split('\n').map(|l| l.trim().to_string()).collect()
+}
+
+struct HtmlTableStyle {
+    color: Option<String>,
+    bgcolor: Option<String>,
+    border: Option<f64>,
+    rounded: bool,
+}
+
+/// Outline of the first `<table>` of an HTML-like label.
+fn html_table_style(g: &Graph, n: usize) -> Option<HtmlTableStyle> {
+    let h = g.nodes[n].html_label.as_ref()?;
+    let start = h.find("<table")?;
+    let end = start + h[start..].find('>')?;
+    let tag = &h[start..end];
+    let attr = |name: &str| -> Option<String> {
+        let key = format!(" {name}=\"");
+        let i = tag.find(&key)? + key.len();
+        let j = tag[i..].find('"')? + i;
+        Some(tag[i..j].to_string())
+    };
+    Some(HtmlTableStyle {
+        color: attr("color"),
+        bgcolor: attr("bgcolor"),
+        border: attr("border").and_then(|b| b.parse().ok()),
+        rounded: attr("style").is_some_and(|s| s.contains("rounded")),
+    })
+}
+
+fn strip_tags(h: &str) -> String {
+    let mut t = String::new();
+    let mut in_tag = false;
+    for ch in h.chars() {
+        match ch {
+            '<' => in_tag = true,
+            '>' => in_tag = false,
+            _ if !in_tag => t.push(ch),
+            _ => {}
+        }
+    }
+    t.replace("&amp;", "&")
+        .replace("&lt;", "<")
+        .replace("&gt;", ">")
+        .replace("&quot;", "\"")
 }
 
 fn node_label(g: &Graph, n: usize) -> String {

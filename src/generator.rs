@@ -11,7 +11,8 @@ use crate::common::config::Config;
 use crate::common::source::{SolutionFiles, bytes_to_string};
 use crate::context::Context;
 use crate::documenters::{
-    app, component_graph, dataverse_graph, flow, flow_graph, solution, webresources,
+    ai_model, app, bpf, classic_workflow, component_graph, dataflow, dataverse_graph, desktop_flow,
+    flow, flow_graph, mda, solution, webresources,
 };
 use crate::entities::app::{App, parse_msapp};
 use crate::entities::flow::FlowType;
@@ -60,17 +61,64 @@ pub fn parse(files: &SolutionFiles, config: Config, full: bool) -> Result<Contex
             Err(e) => eprintln!("Could not parse the app {name}: {e}"),
         }
     }
-    Ok(Context {
+    let app_modules = match solution.customizations.as_ref() {
+        Some(c) if config.documentModelDrivenApps => {
+            crate::entities::app_module::parse_app_modules(&c.xml)
+        }
+        _ => Vec::new(),
+    };
+    let mut business_process_flows = match solution.customizations.as_ref() {
+        Some(c) if config.documentBusinessProcessFlows => crate::entities::bpf::parse_bpfs(&c.xml),
+        _ => Vec::new(),
+    };
+    crate::entities::bpf::attach_xaml(&mut business_process_flows, &solution.workflow_xaml_files);
+    let desktop_flows = match solution.customizations.as_ref() {
+        Some(c) if config.documentDesktopFlows => {
+            crate::entities::desktop_flow::parse_desktop_flows(&c.xml)
+        }
+        _ => Vec::new(),
+    };
+    // PowerDocu reads classic workflows (and, inside the same block, dataflows)
+    // only when documentClassicWorkflows is set.
+    let mut classic_workflows = Vec::new();
+    let mut dataflows = Vec::new();
+    if let Some(c) = solution.customizations.as_ref()
+        && config.documentClassicWorkflows
+    {
+        classic_workflows = crate::entities::classic_workflow::parse_classic_workflows(&c.xml);
+        crate::entities::classic_workflow::attach_xaml(
+            &mut classic_workflows,
+            &solution.workflow_xaml_files,
+        );
+        if config.documentDataflows {
+            dataflows = crate::entities::dataflow::parse_dataflows(&c.xml);
+        }
+    }
+    let mut ctx = Context {
         config,
         full_documentation: full,
         solution: Some(solution),
         flows,
         apps,
-        app_modules: Vec::new(),
+        app_modules,
         agents: Vec::new(),
-        business_process_flows: Vec::new(),
-        dataflows: Vec::new(),
-    })
+        business_process_flows,
+        dataflows,
+        classic_workflows,
+        desktop_flows,
+    };
+    // EnrichCustomActivityMetadata
+    let mut wfs = std::mem::take(&mut ctx.classic_workflows);
+    let root = ctx
+        .solution
+        .as_ref()
+        .and_then(|s| s.customizations.as_ref())
+        .map(|c| c.xml);
+    for wf in wfs.iter_mut() {
+        crate::entities::classic_workflow::enrich::enrich_steps(&ctx, root.as_ref(), &mut wf.steps);
+    }
+    ctx.classic_workflows = wfs;
+    Ok(ctx)
 }
 
 /// AppDocumentationGenerator.GenerateOutput: the screen navigation graph is
@@ -129,6 +177,8 @@ pub fn generate_msapp(
         agents: Vec::new(),
         business_process_flows: Vec::new(),
         dataflows: Vec::new(),
+        classic_workflows: Vec::new(),
+        desktop_flows: Vec::new(),
     };
     document_apps(&ctx, &base)?;
     Ok(ctx.apps.into_iter().next().unwrap())
@@ -179,6 +229,48 @@ pub fn generate(
 
     // AppDocumentationGenerator.GenerateOutput
     document_apps(&ctx, &folder)?;
+
+    // AIModelDocumentationGenerator.GenerateOutput
+    if config.documentSolution && opts.full_documentation {
+        for m in ai_model::ai_models(&ctx) {
+            ai_model::write(&ctx, &m, &folder)?;
+        }
+    }
+
+    // BPFDocumentationGenerator.GenerateOutput
+    if config.documentBusinessProcessFlows && opts.full_documentation {
+        for b in &ctx.business_process_flows {
+            bpf::write(&ctx, b, &folder)?;
+        }
+    }
+
+    // DesktopFlowDocumentationGenerator.GenerateOutput
+    if config.documentDesktopFlows && opts.full_documentation {
+        for d in &ctx.desktop_flows {
+            desktop_flow::write(&ctx, d, &folder)?;
+        }
+    }
+
+    // ClassicWorkflowDocumentationGenerator.GenerateOutput
+    if config.documentClassicWorkflows && opts.full_documentation {
+        for w in &ctx.classic_workflows {
+            classic_workflow::write(&classic_workflow::Content::new(&ctx, w, &folder))?;
+        }
+    }
+
+    // DataflowDocumentationGenerator.GenerateOutput
+    if config.documentDataflows && opts.full_documentation {
+        for d in &ctx.dataflows {
+            dataflow::write(&ctx, d, &folder)?;
+        }
+    }
+
+    // AppModuleDocumentationGenerator.GenerateOutput (inside the solution step)
+    if config.documentSolution && config.documentModelDrivenApps && opts.full_documentation {
+        for m in &ctx.app_modules {
+            mda::write(&mda::Content::new(&ctx, m, &folder))?;
+        }
+    }
 
     if config.documentSolution && opts.full_documentation {
         std::fs::create_dir_all(&folder)?;
@@ -331,5 +423,66 @@ mod tests {
         assert!(solution.contains("AppDoc Contoso School/index-Contoso-School.html"));
         let comp = std::fs::read_to_string(dir.join("solution-components.svg")).unwrap();
         assert!(comp.contains("Contoso School"));
+    }
+
+    #[test]
+    fn process_documentation() {
+        let out =
+            std::env::temp_dir().join(format!("powerdocu-rs-test-{}-proc", std::process::id()));
+        let _ = std::fs::remove_dir_all(&out);
+        let input =
+            Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/process-samples.zip");
+        let config = Config {
+            outputFormat: "All".into(),
+            documentDataflows: true,
+            ..Config::default()
+        };
+        let opts = RunOptions {
+            full_documentation: true,
+            hide_publisher_contact: true,
+        };
+        let dir = generate(&input, Some(&out), &config, &opts).unwrap().folder;
+
+        let w = dir.join("WorkflowDoc Key account check");
+        for name in [
+            "index-Key-account-check.md",
+            "triggersactions-Key-account-check.md",
+            "workflow-Key-account-check.html",
+            "triggersactions-Key-account-check.html",
+            "actions/Trigger.html",
+            "actions/Check credit limit.html",
+            "actions/Mark as key account.html",
+            "workflow.svg",
+            "workflow.png",
+        ] {
+            assert!(w.join(name).exists(), "{name} is missing");
+        }
+        let ta = std::fs::read_to_string(w.join("triggersactions-Key-account-check.md")).unwrap();
+        assert!(ta.contains("**Otherwise (Default):**"));
+        let check = std::fs::read_to_string(w.join("actions/Check credit limit.html")).unwrap();
+        assert!(check.contains(">If</h3>"));
+
+        let d = dir.join("DesktopFlowDoc Invoice reader");
+        for name in [
+            "desktopflow-Invoice-reader.md",
+            "desktopflow-Invoice-reader.html",
+            "desktopflow-detailed.svg",
+            "desktopflow-subflow-Cleanup-detailed.svg",
+        ] {
+            assert!(d.join(name).exists(), "{name} is missing");
+        }
+        let md = std::fs::read_to_string(d.join("desktopflow-Invoice-reader.md")).unwrap();
+        assert!(
+            md.contains(
+                "| 2   | Excel     | Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess |"
+            )
+        );
+
+        let f = dir.join("DataflowDoc Load accounts");
+        let html = std::fs::read_to_string(f.join("dataflow-Load-accounts.html")).unwrap();
+        assert!(html.contains("<td>Created</td><td>01/20/2025 04:25:09</td>"));
+        let solution = std::fs::read_to_string(dir.join("solution-ProcessSamples.md")).unwrap();
+        assert!(solution.contains("DataflowDoc%20Load%20accounts/dataflow-Load-accounts.md"));
+        let _ = std::fs::remove_dir_all(&out);
     }
 }

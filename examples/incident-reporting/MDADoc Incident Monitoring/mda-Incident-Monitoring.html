@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Model-Driven App - Incident Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">Incident Monitoring</div>
+<ul class="nav-list">
+  <li><a href="../solution-IncidentReporting.html">Solution</a></li>
+  <li><a href="#overview">Overview</a></li>
+  <li><a href="#security-roles">Security Roles</a></li>
+  <li><a href="#navigation">Navigation</a></li>
+  <li><a href="#tables">Tables</a></li>
+  <li><a href="#views">Views</a></li>
+  <li><a href="#custom-pages">Custom Pages</a></li>
+  <li><a href="#app-settings">App Settings</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1 id="overview">Incident Monitoring</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Unique Name</td><td>csa_HealthandSafetyApp</td></tr><tr><td>Display Name</td><td>Incident Monitoring</td></tr><tr><td>Description</td><td></td></tr><tr><td>Version</td><td>1.0.0.0</td></tr><tr><td>Status</td><td>Active</td></tr><tr><td>Form Factor</td><td>Web</td></tr><tr><td>Client Type</td><td>Unified Interface</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 8:27 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0)</td></tr></tbody></table>
+<h2 id="security-roles">Security Roles</h2>
+<p>This app has 2 security role(s) assigned.</p>
+<table>
+<thead><tr>
+  <th>Role Name</th>
+  <th>Role ID</th>
+</tr></thead>
+<tbody>
+<tr><td><a href="../solution-IncidentReporting.html#role-system-administrator">System Administrator</a></td><td>627090ff-40a3-4053-8790-584edc5be201</td></tr><tr><td><a href="../solution-IncidentReporting.html#role-system-customizer">System Customizer</a></td><td>119f245c-3cc8-4b62-b31c-d1a046ced15d</td></tr></tbody></table>
+<h2 id="navigation">Navigation (Site Map)</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Show Home</td><td>True</td></tr><tr><td>Show Pinned</td><td>True</td></tr><tr><td>Show Recents</td><td>True</td></tr><tr><td>Collapsible Groups</td><td>False</td></tr></tbody></table>
+<img src="sitemap-Incident-Monitoring.svg" alt="Site Map" class="sitemap-diagram" />
+<h3>Area: Area1</h3>
+<h4>Group: Analytics</h4>
+<table>
+<thead><tr>
+  <th>Navigation Item</th>
+  <th>Target</th>
+</tr></thead>
+<tbody>
+<tr><td>Incident Report</td><td>URL: /workplace/home_dashboards.aspx</td></tr></tbody></table>
+<h4>Group: Members</h4>
+<table>
+<thead><tr>
+  <th>Navigation Item</th>
+  <th>Target</th>
+</tr></thead>
+<tbody>
+<tr><td>subarea_954fafc3</td><td><a href="../solution-IncidentReporting.html#table-systemuser">Table: systemuser</a></td></tr><tr><td>subarea_8964e167</td><td><a href="../solution-IncidentReporting.html#table-csa_csincident">Table: csa_csincident</a></td></tr></tbody></table>
+<h4>Group: </h4>
+<h4>Group: Departments</h4>
+<table>
+<thead><tr>
+  <th>Navigation Item</th>
+  <th>Target</th>
+</tr></thead>
+<tbody>
+<tr><td>subarea_2c67c8ca</td><td><a href="../solution-IncidentReporting.html#table-team">Table: team</a></td></tr></tbody></table>
+<h2 id="tables">Tables</h2>
+<p>This app includes 3 table(s).</p>
+<table>
+<thead><tr>
+  <th>Display Name</th>
+  <th>Schema Name</th>
+</tr></thead>
+<tbody>
+<tr><td><a href="../solution-IncidentReporting.html#table-csa_csincident">Incident</a></td><td>csa_csincident</td></tr><tr><td><a href="../solution-IncidentReporting.html#table-systemuser">systemuser</a></td><td>systemuser</td></tr><tr><td><a href="../solution-IncidentReporting.html#table-team">Team</a></td><td>team</td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

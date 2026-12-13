@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dataflow - Load accounts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">Load accounts</div>
+<ul class="nav-list">
+  <li><a href="../solution-ProcessSamples.html">Solution</a></li>
+  <li><a href="#overview">Overview</a></li>
+  <li><a href="#metadata">Metadata</a></li>
+  <li><a href="#queries">Queries</a></li>
+  <li><a href="#query-0a1b2c3d-0000-0000-0000-000000000004">  Accounts</a></li>
+  <li><a href="#mcode">M Code</a></li>
+  <li><a href="#refresh-settings">Refresh Settings</a></li>
+  <li><a href="#settings">Settings</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1 id="overview">Load accounts</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Load accounts</td></tr><tr><td>Dataflow ID</td><td>0a1b2c3d-0000-0000-0000-000000000003</td></tr><tr><td>Original Dataflow ID</td><td></td></tr><tr><td>State</td><td>Active</td></tr><tr><td>Status</td><td>Active</td></tr><tr><td>Is Customizable</td><td>Yes</td></tr><tr><td>Queries</td><td>1</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 8:27 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0)</td></tr></tbody></table>
+<h2 id="metadata">Metadata</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Dataflow Type</td><td>Cdst</td></tr><tr><td>Created</td><td>01/20/2025 04:25:09</td></tr><tr><td>Locale</td><td>en-US</td></tr></tbody></table>
+<h2 id="queries">Queries</h2>
+<p>This Dataflow has 1 query/queries.</p>
+<h3 id="query-0a1b2c3d-0000-0000-0000-000000000004">account</h3>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Query Name</td><td>Accounts</td></tr><tr><td>Query ID</td><td>0a1b2c3d-0000-0000-0000-000000000004</td></tr><tr><td>Target Entity</td><td>account</td></tr><tr><td>Load Enabled</td><td>Yes</td></tr><tr><td>Delete Existing Data</td><td>No</td></tr></tbody></table>
+<h4>Field Mappings</h4>
+<table>
+<thead><tr>
+  <th>Destination Field</th>
+  <th>Source Column</th>
+  <th>Destination Type</th>
+</tr></thead>
+<tbody>
+<tr><td>name</td><td>Name</td><td>Text</td></tr></tbody></table>
+<h2 id="mcode">Power Query M Code</h2>
+<pre><code>section Section1;
+shared Accounts = let Source = Csv.Document(Web.Contents(&quot;https://example.com/accounts.csv&quot;)) in Source;</code></pre>
+<h2 id="refresh-settings">Refresh Settings</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Schedule Type</td><td>Daily</td></tr><tr><td>Refresh Period</td><td>1</td></tr><tr><td>Time Zone</td><td>UTC</td></tr></tbody></table>
+<h2 id="settings">Settings</h2>
+<table>
+<thead><tr>
+  <th>Setting</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Fast Combine</td><td>Enabled</td></tr><tr><td>Allow Native Queries</td><td>No</td></tr><tr><td>Skip Auto Type Detection</td><td>No</td></tr><tr><td>Disable Auto Anonymous Connection</td><td>No</td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

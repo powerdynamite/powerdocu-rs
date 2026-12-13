@@ -1,0 +1,9 @@
+digraph "Cleanup" {
+  graph [rankdir="TB", compound="true", fontname="helvetica", clusterrank="local", nodesep="0.4", ranksep="0.3"];
+  node [shape="plain", fontname="helvetica"];
+  "__start__" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#0077ff" bgcolor="white" style="rounded"><tr><td>Subflow: Cleanup (Global)</td></tr></table>>];
+  "action_1" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#217346" bgcolor="white" style="rounded"><tr><td>#1  Excel.CloseExcel.Close<br/><font point-size="10">Instance: ExcelInstance </font></td></tr></table>>];
+  "action_2" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#6b6b6b" bgcolor="white" style="rounded"><tr><td>#2  WAIT<br/><font point-size="10">Duration: 2 </font></td></tr></table>>];
+  "__start__" -> "action_1" [key="e___start___action_1"];
+  "action_1" -> "action_2" [key="e_action_1_action_2"];
+}

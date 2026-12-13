@@ -4,7 +4,7 @@
 | -------------------------- | ----------------------------------------------------------------------------------- |
 | Status                     | Unmanaged                                                                           |
 | Version                    | 1.0.0.1                                                                             |
-| Documentation generated at | Sunday, December 13, 2026 7:23 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.4.0) |
+| Documentation generated at | Sunday, December 13, 2026 8:27 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0) |
 
 ## Publisher Details
 
@@ -43,9 +43,9 @@ This solution contains the following components
 
 ### Model-Driven App
 
-| Model-Driven App           |
-| -------------------------- |
-| ad\_LeaveRequestManagement |
+| Model-Driven App                                                                                  |
+| ------------------------------------------------------------------------------------------------- |
+| [Leave Request Management](MDADoc%20Leave%20Request%20Management/mda-Leave-Request-Management.md) |
 
 ### Site Map
 

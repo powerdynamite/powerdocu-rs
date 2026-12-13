@@ -1,0 +1,36 @@
+digraph "Invoice reader" {
+  graph [rankdir="TB", compound="true", fontname="helvetica", clusterrank="local", nodesep="0.4", ranksep="0.3"];
+  node [shape="plain", fontname="helvetica"];
+  subgraph "cluster_1" {
+    graph [style="filled,rounded", fillcolor="#eef2f5", color="#486991", penwidth="2"];
+    "cf_1" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#486991" bgcolor="white" style="rounded"><tr><td>LOOP: FOREACH CurrentRow IN Rows</td></tr></table>>];
+    "exit_cluster_1" [shape="point", width="0", height="0", style="invis"];
+    subgraph "cluster_2" {
+      graph [style="filled,rounded", fillcolor="#edf9ee", color="#217346", penwidth="2"];
+      "cf_2" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#217346" bgcolor="white" style="rounded"><tr><td>IF: CurrentRow['Amount'] &gt; 1000 THEN</td></tr></table>>];
+      "action_4" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#484f58" bgcolor="white" style="rounded"><tr><td>#4  Display.ShowMessageDialog.ShowMessage<br/><font point-size="10">Title: $'''Large amount''' </font><br/><font point-size="10">Message: CurrentRow['Name'] </font><br/><font point-size="10">Icon: Display.Icon.Warning </font><br/><font point-size="10" color="#770bd6">Output: Button</font></td></tr></table>>];
+      "exit_cluster_2" [shape="point", width="0", height="0", style="invis"];
+      subgraph "cluster_3" {
+        graph [style="filled,rounded", fillcolor="#feedec", color="#c04030", penwidth="2"];
+        "else_3" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#c04030" bgcolor="white" style="rounded"><tr><td>ELSE</td></tr></table>>];
+        "action_5" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#008080" bgcolor="white" style="rounded"><tr><td>#5  Text.AppendLine<br/><font point-size="10">Text: Log </font><br/><font point-size="10">LineToAppend: CurrentRow['Name'] </font><br/><font point-size="10" color="#770bd6">Output: Log</font></td></tr></table>>];
+      }
+    }
+  }
+  "__start__" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#0077ff" bgcolor="white" style="rounded"><tr><td>Desktop Flow: Invoice reader</td></tr></table>>];
+  "action_1" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#770bd6" bgcolor="white" style="rounded"><tr><td>#1  SET Password<br/><font point-size="10" color="#770bd6">Output: Password</font></td></tr></table>>];
+  "action_2" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#217346" bgcolor="white" style="rounded"><tr><td>#2  Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess<br/><font point-size="10">Path: InputFile </font><br/><font point-size="10">Visible: True </font><br/><font point-size="10">ReadOnly: False </font><br/><font point-size="10" color="#770bd6">Output: ExcelInstance</font></td></tr></table>>];
+  "action_3" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#217346" bgcolor="white" style="rounded"><tr><td>#3  Excel.ReadFromExcel.ReadAllCells<br/><font point-size="10">Instance: ExcelInstance </font><br/><font point-size="10">ReadAsText: False </font><br/><font point-size="10">FirstLineIsHeader: True </font><br/><font point-size="10" color="#770bd6">Output: Rows</font></td></tr></table>>];
+  "action_6" [shape="plaintext", margin="0", label=<<table border="2" cellborder="0" cellspacing="0" cellpadding="6" color="#0077ff" bgcolor="white" style="rounded"><tr><td>#6  CALL Cleanup</td></tr></table>>];
+  "__start__" -> "action_1" [key="e___start___action_1"];
+  "action_1" -> "action_2" [key="e_action_1_action_2"];
+  "action_2" -> "action_3" [key="e_action_2_action_3"];
+  "action_3" -> "cf_1" [key="e_to_cf_1"];
+  "cf_1" -> "cf_2" [key="e_to_cf_2"];
+  "cf_2" -> "action_4" [key="e_cf_2_action_4"];
+  "cf_2" -> "else_3" [label="No", key="e_else_3"];
+  "else_3" -> "action_5" [key="e_else_3_action_5"];
+  "action_4" -> "exit_cluster_2" [style="invis", key="e_exit_cluster_2"];
+  "exit_cluster_2" -> "exit_cluster_1" [style="invis", key="e_exit_cluster_1"];
+  "exit_cluster_1" -> "action_6" [key="e_exit_cluster_1_action_6"];
+}

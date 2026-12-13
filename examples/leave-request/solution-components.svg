@@ -8,75 +8,125 @@
 <text text-anchor="middle" x="108.56" y="53.00" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Legend</text>
 </g>
 <g id="edge3" class="edge"><title>Canvas App-Leave Request Template - Dataverse&#45;&#45;Table-Leave Types</title>
-<path fill="none" stroke="#1D8348" stroke-width="1.5" d="M209.13,260.60C333.11,260.60 333.11,164.70 447.09,164.70"/>
-<polygon fill="#1D8348" stroke="#1D8348" stroke-width="1.5" points="447.09,168.20 457.09,164.70 447.09,161.20 447.09,168.20"/>
-<text text-anchor="middle" x="304.38" y="230.58" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#1D8348">data source</text>
+<path fill="none" stroke="#1D8348" stroke-width="1.5" d="M209.13,260.60C333.11,260.60 333.11,157.00 447.09,157.00"/>
+<polygon fill="#1D8348" stroke="#1D8348" stroke-width="1.5" points="447.09,160.50 457.09,157.00 447.09,153.50 447.09,160.50"/>
+<text text-anchor="middle" x="304.38" y="228.41" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#1D8348">data source</text>
 </g>
 <g id="edge4" class="edge"><title>Canvas App-Leave Request Template - Dataverse&#45;&#45;Table-Leave Approvers</title>
-<path fill="none" stroke="#1D8348" stroke-width="1.5" d="M209.13,275.00C246.14,275.00 246.14,293.00 273.14,293.00"/>
-<polygon fill="#1D8348" stroke="#1D8348" stroke-width="1.5" points="273.14,296.50 283.14,293.00 273.14,289.50 273.14,296.50"/>
-<text text-anchor="middle" x="237.56" y="277.07" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#1D8348">data source</text>
+<path fill="none" stroke="#1D8348" stroke-width="1.5" d="M209.13,267.80C246.14,267.80 246.14,217.30 273.14,217.30"/>
+<polygon fill="#1D8348" stroke="#1D8348" stroke-width="1.5" points="273.14,220.80 283.14,217.30 273.14,213.80 273.14,220.80"/>
+<text text-anchor="middle" x="237.56" y="250.57" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#1D8348">data source</text>
 </g>
 <g id="edge5" class="edge"><title>Canvas App-Leave Request Template - Dataverse&#45;&#45;Table-User</title>
-<path fill="none" stroke="#1D8348" stroke-width="1.5" d="M209.13,267.80C339.86,267.80 339.86,228.08 460.60,228.08"/>
-<polygon fill="#1D8348" stroke="#1D8348" stroke-width="1.5" points="460.60,231.58 470.60,228.08 460.60,224.58 460.60,231.58"/>
-<text text-anchor="middle" x="309.57" y="253.61" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#1D8348">data source</text>
+<path fill="none" stroke="#1D8348" stroke-width="1.5" d="M209.13,271.40C339.86,271.40 339.86,234.24 460.60,234.24"/>
+<polygon fill="#1D8348" stroke="#1D8348" stroke-width="1.5" points="460.60,237.74 470.60,234.24 460.60,230.74 460.60,237.74"/>
+<text text-anchor="middle" x="309.57" y="257.93" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#1D8348">data source</text>
 </g>
 <g id="edge6" class="edge"><title>Canvas App-Leave Request Template - Dataverse&#45;&#45;Table-Leave Balances</title>
-<path fill="none" stroke="#1D8348" stroke-width="1.5" d="M209.13,257.00C247.18,257.00 247.18,89.00 275.24,89.00"/>
-<polygon fill="#1D8348" stroke="#1D8348" stroke-width="1.5" points="275.24,92.50 285.24,89.00 275.24,85.50 275.24,92.50"/>
-<text text-anchor="middle" x="238.36" y="206.67" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#1D8348">data source</text>
+<path fill="none" stroke="#1D8348" stroke-width="1.5" d="M209.13,257.00C247.18,257.00 247.18,81.30 275.24,81.30"/>
+<polygon fill="#1D8348" stroke="#1D8348" stroke-width="1.5" points="275.24,84.80 285.24,81.30 275.24,77.80 275.24,84.80"/>
+<text text-anchor="middle" x="238.36" y="204.50" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#1D8348">data source</text>
 </g>
 <g id="edge7" class="edge"><title>Canvas App-Leave Request Template - Dataverse&#45;&#45;Table-Leave Requests</title>
-<path fill="none" stroke="#1D8348" stroke-width="1.5" d="M209.13,264.20C247.05,264.20 247.05,157.00 274.96,157.00"/>
-<polygon fill="#1D8348" stroke="#1D8348" stroke-width="1.5" points="274.96,160.50 284.96,157.00 274.96,153.50 274.96,160.50"/>
-<text text-anchor="middle" x="238.26" y="231.00" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#1D8348">data source</text>
+<path fill="none" stroke="#1D8348" stroke-width="1.5" d="M209.13,264.20C247.05,264.20 247.05,149.30 274.96,149.30"/>
+<polygon fill="#1D8348" stroke="#1D8348" stroke-width="1.5" points="274.96,152.80 284.96,149.30 274.96,145.80 274.96,152.80"/>
+<text text-anchor="middle" x="238.26" y="228.83" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#1D8348">data source</text>
 </g>
 <g id="edge8" class="edge"><title>Canvas App-Leave Request Template - Dataverse&#45;&#45;Table-Company Holidays</title>
-<path fill="none" stroke="#1D8348" stroke-width="1.5" d="M209.13,271.40C244.13,271.40 244.13,225.00 269.13,225.00"/>
-<polygon fill="#1D8348" stroke="#1D8348" stroke-width="1.5" points="269.13,228.50 279.13,225.00 269.13,221.50 269.13,228.50"/>
-<text text-anchor="middle" x="236.02" y="255.33" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#1D8348">data source</text>
+<path fill="none" stroke="#1D8348" stroke-width="1.5" d="M209.13,275.00C244.13,275.00 244.13,285.30 269.13,285.30"/>
+<polygon fill="#1D8348" stroke="#1D8348" stroke-width="1.5" points="269.13,288.80 279.13,285.30 269.13,281.80 269.13,288.80"/>
+<text text-anchor="middle" x="236.02" y="274.90" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#1D8348">data source</text>
 </g>
-<g id="edge9" class="edge"><title>Table-Leave Approvers&#45;&#45;Table-User</title>
-<path fill="none" stroke="#D35400" stroke-width="1.5" d="M383.07,293.00C426.84,293.00 426.84,234.24 460.60,234.24"/>
-<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="460.60,237.74 470.60,234.24 460.60,230.74 460.60,237.74"/>
-<text text-anchor="middle" x="416.69" y="273.44" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
+<g id="edge9" class="edge"><title>Model-Driven App-Leave Request Management&#45;&#45;Table-Company Holidays</title>
+<path fill="none" stroke="#B9770E" stroke-width="1.5" d="M186.96,334.02C233.05,334.02 233.05,293.00 269.13,293.00"/>
+<polygon fill="#B9770E" stroke="#B9770E" stroke-width="1.5" points="269.13,296.50 279.13,293.00 269.13,289.50 269.13,296.50"/>
+<text text-anchor="middle" x="222.37" y="319.46" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#B9770E">uses table</text>
 </g>
-<g id="edge10" class="edge"><title>Table-Leave Balances&#45;&#45;Table-User</title>
+<g id="edge10" class="edge"><title>Model-Driven App-Leave Request Management&#45;&#45;Table-Leave Approvers</title>
+<path fill="none" stroke="#B9770E" stroke-width="1.5" d="M186.96,329.44C235.05,329.44 235.05,225.00 273.14,225.00"/>
+<polygon fill="#B9770E" stroke="#B9770E" stroke-width="1.5" points="273.14,228.50 283.14,225.00 273.14,221.50 273.14,228.50"/>
+<text text-anchor="middle" x="223.91" y="297.01" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#B9770E">uses table</text>
+</g>
+<g id="edge11" class="edge"><title>Model-Driven App-Leave Request Management&#45;&#45;Table-Leave Balances</title>
+<path fill="none" stroke="#B9770E" stroke-width="1.5" d="M186.96,315.69C236.10,315.69 236.10,89.00 275.24,89.00"/>
+<polygon fill="#B9770E" stroke="#B9770E" stroke-width="1.5" points="275.24,92.50 285.24,89.00 275.24,85.50 275.24,92.50"/>
+<text text-anchor="middle" x="224.71" y="248.82" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#B9770E">uses table</text>
+</g>
+<g id="edge12" class="edge"><title>Model-Driven App-Leave Request Management&#45;&#45;Table-Leave Requests</title>
+<path fill="none" stroke="#B9770E" stroke-width="1.5" d="M186.96,320.27C235.96,320.27 235.96,157.00 274.96,157.00"/>
+<polygon fill="#B9770E" stroke="#B9770E" stroke-width="1.5" points="274.96,160.50 284.96,157.00 274.96,153.50 274.96,160.50"/>
+<text text-anchor="middle" x="224.61" y="271.27" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#B9770E">uses table</text>
+</g>
+<g id="edge13" class="edge"><title>Model-Driven App-Leave Request Management&#45;&#45;Table-Leave Types</title>
+<path fill="none" stroke="#B9770E" stroke-width="1.5" d="M186.96,322.56C322.03,322.56 322.03,162.13 447.09,162.13"/>
+<polygon fill="#B9770E" stroke="#B9770E" stroke-width="1.5" points="447.09,165.63 457.09,162.13 447.09,158.63 447.09,165.63"/>
+<text text-anchor="middle" x="290.73" y="274.36" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#B9770E">uses table</text>
+</g>
+<g id="edge14" class="edge"><title>Model-Driven App-Leave Request Management&#45;&#45;Table-Company Holidays</title>
+<path fill="none" stroke="#B9770E" stroke-width="1.5" d="M186.96,336.31C233.05,336.31 233.05,300.70 269.13,300.70"/>
+<polygon fill="#B9770E" stroke="#B9770E" stroke-width="1.5" points="269.13,304.20 279.13,300.70 269.13,297.20 269.13,304.20"/>
+<text text-anchor="middle" x="222.37" y="323.28" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#B9770E">navigates to</text>
+</g>
+<g id="edge15" class="edge"><title>Model-Driven App-Leave Request Management&#45;&#45;Table-Leave Approvers</title>
+<path fill="none" stroke="#B9770E" stroke-width="1.5" d="M186.96,331.73C235.05,331.73 235.05,232.70 273.14,232.70"/>
+<polygon fill="#B9770E" stroke="#B9770E" stroke-width="1.5" points="273.14,236.20 283.14,232.70 273.14,229.20 273.14,236.20"/>
+<text text-anchor="middle" x="223.91" y="300.83" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#B9770E">navigates to</text>
+</g>
+<g id="edge16" class="edge"><title>Model-Driven App-Leave Request Management&#45;&#45;Table-Leave Balances</title>
+<path fill="none" stroke="#B9770E" stroke-width="1.5" d="M186.96,317.98C236.10,317.98 236.10,96.70 275.24,96.70"/>
+<polygon fill="#B9770E" stroke="#B9770E" stroke-width="1.5" points="275.24,100.20 285.24,96.70 275.24,93.20 275.24,100.20"/>
+<text text-anchor="middle" x="224.71" y="252.64" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#B9770E">navigates to</text>
+</g>
+<g id="edge17" class="edge"><title>Model-Driven App-Leave Request Management&#45;&#45;Table-Leave Types</title>
+<path fill="none" stroke="#B9770E" stroke-width="1.5" d="M186.96,324.85C322.03,324.85 322.03,167.27 447.09,167.27"/>
+<polygon fill="#B9770E" stroke="#B9770E" stroke-width="1.5" points="447.09,170.77 457.09,167.27 447.09,163.77 447.09,170.77"/>
+<text text-anchor="middle" x="290.73" y="277.45" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#B9770E">navigates to</text>
+</g>
+<g id="edge18" class="edge"><title>Model-Driven App-Leave Request Management&#45;&#45;Table-Leave Requests</title>
+<path fill="none" stroke="#B9770E" stroke-width="1.5" d="M186.96,327.15C235.96,327.15 235.96,164.70 274.96,164.70"/>
+<polygon fill="#B9770E" stroke="#B9770E" stroke-width="1.5" points="274.96,168.20 284.96,164.70 274.96,161.20 274.96,168.20"/>
+<text text-anchor="middle" x="224.61" y="278.38" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#B9770E">navigates to</text>
+</g>
+<g id="edge19" class="edge"><title>Table-Leave Approvers&#45;&#45;Table-User</title>
+<path fill="none" stroke="#D35400" stroke-width="1.5" d="M383.07,225.00C426.84,225.00 426.84,228.08 460.60,228.08"/>
+<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="460.60,231.58 470.60,228.08 460.60,224.58 460.60,231.58"/>
+<text text-anchor="middle" x="416.69" y="222.87" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
+</g>
+<g id="edge20" class="edge"><title>Table-Leave Balances&#45;&#45;Table-User</title>
 <path fill="none" stroke="#D35400" stroke-width="1.5" d="M380.99,94.13C425.79,94.13 425.79,215.76 460.60,215.76"/>
 <polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="460.60,219.26 470.60,215.76 460.60,212.26 460.60,219.26"/>
 <text text-anchor="middle" x="415.41" y="125.40" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
 </g>
-<g id="edge11" class="edge"><title>Table-Leave Balances&#45;&#45;Table-Leave Types</title>
-<path fill="none" stroke="#D35400" stroke-width="1.5" d="M380.99,83.87C419.04,83.87 419.04,149.30 447.09,149.30"/>
-<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="447.09,152.80 457.09,149.30 447.09,145.80 447.09,152.80"/>
-<text text-anchor="middle" x="410.22" y="99.30" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
+<g id="edge21" class="edge"><title>Table-Leave Balances&#45;&#45;Table-Leave Types</title>
+<path fill="none" stroke="#D35400" stroke-width="1.5" d="M380.99,83.87C419.04,83.87 419.04,146.73 447.09,146.73"/>
+<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="447.09,150.23 457.09,146.73 447.09,143.23 447.09,150.23"/>
+<text text-anchor="middle" x="410.22" y="98.58" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
 </g>
-<g id="edge12" class="edge"><title>Table-Leave Requests&#45;&#45;Table-User</title>
+<g id="edge22" class="edge"><title>Table-Leave Requests&#45;&#45;Table-User</title>
 <path fill="none" stroke="#D35400" stroke-width="1.5" d="M381.26,162.13C425.93,162.13 425.93,221.92 460.60,221.92"/>
 <polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="460.60,225.42 470.60,221.92 460.60,218.42 460.60,225.42"/>
 <text text-anchor="middle" x="415.58" y="175.98" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
 </g>
-<g id="edge13" class="edge"><title>Table-Leave Requests&#45;&#45;Table-Leave Types</title>
-<path fill="none" stroke="#D35400" stroke-width="1.5" d="M381.26,151.87C419.18,151.87 419.18,157.00 447.09,157.00"/>
-<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="447.09,160.50 457.09,157.00 447.09,153.50 447.09,160.50"/>
-<text text-anchor="middle" x="410.39" y="150.31" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
+<g id="edge23" class="edge"><title>Table-Leave Requests&#45;&#45;Table-Leave Types</title>
+<path fill="none" stroke="#D35400" stroke-width="1.5" d="M381.26,151.87C419.18,151.87 419.18,151.87 447.09,151.87"/>
+<polygon fill="#D35400" stroke="#D35400" stroke-width="1.5" points="447.09,155.37 457.09,151.87 447.09,148.37 447.09,155.37"/>
+<text text-anchor="middle" x="410.39" y="148.87" font-family="Helvetica,Arial,sans-serif" font-size="9.00" fill="#D35400">lookup</text>
 </g>
 <g id="node1" class="node"><title>Canvas App-Leave Request Template - Dataverse</title>
 <rect fill="#1D8348" stroke="#333333" stroke-width="1" x="8.00" y="248.00" width="201.13" height="36.00"/>
 <text text-anchor="middle" x="108.56" y="269.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Leave Request Template - Dataverse</text>
 </g>
-<g id="node2" class="node"><title>Model-Driven App-ad_LeaveRequestManagement</title>
-<rect fill="#117A65" stroke="#333333" stroke-width="1" x="25.05" y="308.00" width="167.03" height="36.00"/>
-<text text-anchor="middle" x="108.56" y="329.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">ad_LeaveRequestManagement</text>
+<g id="node2" class="node"><title>Model-Driven App-Leave Request Management</title>
+<rect fill="#117A65" stroke="#333333" stroke-width="1" x="30.17" y="308.00" width="156.80" height="36.00"/>
+<text text-anchor="middle" x="108.56" y="329.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Leave Request Management</text>
 </g>
 <g id="node3" class="node"><title>Table-Company Holidays</title>
-<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M279.13,208.00A53.98,5 0 0 0 387.09,208.00V242.00A53.98,5 0 0 1 279.13,242.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M279.13,208.00A53.98,5 0 0 1 387.09,208.00"/>
-<text text-anchor="middle" x="333.11" y="228.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Company Holidays</text>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M279.13,276.00A53.98,5 0 0 0 387.09,276.00V310.00A53.98,5 0 0 1 279.13,310.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M279.13,276.00A53.98,5 0 0 1 387.09,276.00"/>
+<text text-anchor="middle" x="333.11" y="296.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Company Holidays</text>
 </g>
 <g id="node4" class="node"><title>Table-Leave Approvers</title>
-<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M283.14,276.00A49.97,5 0 0 0 383.07,276.00V310.00A49.97,5 0 0 1 283.14,310.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M283.14,276.00A49.97,5 0 0 1 383.07,276.00"/>
-<text text-anchor="middle" x="333.11" y="296.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Leave Approvers</text>
+<path fill="#B9770E" stroke="#333333" stroke-width="1" d="M283.14,208.00A49.97,5 0 0 0 383.07,208.00V242.00A49.97,5 0 0 1 283.14,242.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M283.14,208.00A49.97,5 0 0 1 383.07,208.00"/>
+<text text-anchor="middle" x="333.11" y="228.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#ffffff">Leave Approvers</text>
 </g>
 <g id="node5" class="node"><title>Table-Leave Balances</title>
 <path fill="#B9770E" stroke="#333333" stroke-width="1" d="M285.24,72.00A47.88,5 0 0 0 380.99,72.00V106.00A47.88,5 0 0 1 285.24,106.00Z"/><path fill="none" stroke="#333333" stroke-width="1" d="M285.24,72.00A47.88,5 0 0 1 380.99,72.00"/>

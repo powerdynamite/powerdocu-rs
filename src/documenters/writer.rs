@@ -159,3 +159,84 @@ pub fn cell_md(c: C) -> Inline {
         C::Raw { md, .. } => md,
     }
 }
+
+/// "Solution: <link>" paragraph of the Markdown pages of model-driven apps,
+/// BPFs and the other process types.
+pub fn md_solution_line(w: &mut W, ctx: &crate::context::Context) {
+    if w.html {
+        return;
+    }
+    if let Some(s) = &ctx.solution {
+        if ctx.config.documentSolution {
+            w.p_cells(vec![
+                t("Solution: "),
+                C::Link(
+                    s.unique_name.clone(),
+                    format!(
+                        "../{}",
+                        crate::common::crossdoc::solution_doc(&s.unique_name, Fmt::Md)
+                    ),
+                ),
+            ]);
+        } else {
+            w.p(&format!("Solution: {}", s.unique_name));
+        }
+    }
+}
+
+/// Write `<folder>/<stem>.md` or `<folder>/<stem>.html` (with style.css and a
+/// navigation of in-page anchors).
+pub fn save_page(
+    w: W,
+    ctx: &crate::context::Context,
+    folder: &std::path::Path,
+    stem: &str,
+    title: &str,
+    nav_title: &str,
+    nav_items: &[(&str, &str)],
+) -> anyhow::Result<()> {
+    std::fs::create_dir_all(folder)?;
+    let stem = stem.replace(' ', "-");
+    if !w.html {
+        std::fs::write(
+            folder.join(format!("{stem}.md")),
+            crate::doc::markdown::render(&w.md),
+        )?;
+        return Ok(());
+    }
+    std::fs::write(folder.join("style.css"), crate::doc::html::DEFAULT_CSS)?;
+    let mut items: Vec<(String, String)> = Vec::new();
+    if let Some(s) = &ctx.solution {
+        if ctx.config.documentSolution {
+            items.push((
+                "Solution".into(),
+                format!(
+                    "../{}",
+                    crate::common::crossdoc::solution_doc(&s.unique_name, Fmt::Html)
+                ),
+            ));
+        } else {
+            items.push((s.unique_name.clone(), String::new()));
+        }
+    }
+    for (l, h) in nav_items {
+        items.push((l.to_string(), h.to_string()));
+    }
+    let mut nav = format!(
+        "<div class=\"nav-title\">{}</div>\n<ul class=\"nav-list\">\n",
+        encode(nav_title)
+    );
+    for (l, h) in items {
+        nav.push_str(&format!(
+            "  <li><a href=\"{}\">{}</a></li>\n",
+            encode(&h),
+            encode(&l)
+        ));
+    }
+    nav.push_str("</ul>\n");
+    std::fs::write(
+        folder.join(format!("{stem}.html")),
+        crate::doc::html::wrap_page(title, &w.body, &nav, "style.css"),
+    )?;
+    Ok(())
+}

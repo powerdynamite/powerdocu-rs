@@ -345,15 +345,15 @@ fn components(ctx: &Context, w: &mut W, folder: &Path, opts: &Options) -> Result
             ctx.business_process_flows.len()
         ));
         let mut bpfs: Vec<_> = ctx.business_process_flows.iter().collect();
-        bpfs.sort_by(|a, b| ci_cmp(&a.0, &b.0));
+        bpfs.sort_by(|a, b| ci_cmp(&a.display_name(), &b.display_name()));
         let rows = bpfs
             .into_iter()
-            .map(|(name, entity, stages, state)| {
+            .map(|b| {
                 trow(vec![
-                    name.clone(),
-                    ctx.table_display_name(entity),
-                    stages.to_string(),
-                    state.clone(),
+                    b.display_name(),
+                    ctx.table_display_name(b.primary_entity.as_deref().unwrap_or("")),
+                    b.stages.len().to_string(),
+                    b.state_label().to_string(),
                 ])
             })
             .collect();
@@ -450,8 +450,8 @@ fn cross_doc_link(ctx: &Context, c: &SolutionComponent, name: &str, fmt: Fmt) ->
         "Model-Driven App" if cfg.documentModelDrivenApps => ctx
             .app_modules
             .iter()
-            .find(|(u, _)| u.eq_ignore_ascii_case(&c.schema_name))
-            .map(|(_, d)| crossdoc::mda_doc(d, fmt)),
+            .find(|m| m.unique_name.eq_ignore_ascii_case(&c.schema_name))
+            .map(|m| crossdoc::mda_doc(&m.display_name(), fmt)),
         _ => None,
     };
     match path {
@@ -918,21 +918,24 @@ fn agents(ctx: &Context, w: &mut W) {
 fn dataflows(ctx: &Context, w: &mut W) {
     w.h(3, "Dataflows", "dataflows");
     let mut dfs: Vec<_> = ctx.dataflows.iter().collect();
-    dfs.sort_by(|a, b| culture_cmp(&a.0, &b.0));
+    dfs.sort_by(|a, b| culture_cmp(&a.display_name(), &b.display_name()));
     let fmt = w.fmt();
     let rows = dfs
         .iter()
-        .map(|(n, q, state)| Row {
-            id: Some(sanitize_anchor_id(&format!("dataflow-{n}"))),
-            cells: vec![
-                if ctx.config.documentDataflows {
-                    C::Link(n.clone(), crossdoc::dataflow_doc(n, fmt))
-                } else {
-                    t(n.clone())
-                },
-                t(q.to_string()),
-                t(state.clone()),
-            ],
+        .map(|d| {
+            let n = d.display_name();
+            Row {
+                id: Some(sanitize_anchor_id(&format!("dataflow-{n}"))),
+                cells: vec![
+                    if ctx.config.documentDataflows {
+                        C::Link(n.clone(), crossdoc::dataflow_doc(&n, fmt))
+                    } else {
+                        t(n.clone())
+                    },
+                    t(d.queries.len().to_string()),
+                    t(d.state_label()),
+                ],
+            }
         })
         .collect();
     w.table(&["Dataflow", "Queries", "State"], rows);
@@ -1148,7 +1151,7 @@ fn navigation(ctx: &Context, f: &str) -> Vec<(String, String, u8)> {
     }
     if !ctx.dataflows.is_empty() {
         let mut g = vec![("Dataflows".to_string(), format!("{f}#dataflows"), 1)];
-        let mut v: Vec<_> = ctx.dataflows.iter().map(|x| x.0.clone()).collect();
+        let mut v: Vec<_> = ctx.dataflows.iter().map(|x| x.display_name()).collect();
         v.sort_by(|x, y| culture_cmp(x, y));
         g.extend(v.iter().map(|n| (n.clone(), a(format!("dataflow-{n}")), 2)));
         groups.push(g);
@@ -1267,8 +1270,8 @@ fn order_file(ctx: &Context, folder: &Path) -> Result<()> {
         o.push_str(&get_safe_name(&format!("AgentDoc {a}")));
         o.push_str("\r\n");
     }
-    for (d, _, _) in &ctx.dataflows {
-        o.push_str(&get_safe_name(&format!("DataflowDoc {d}")));
+    for d in &ctx.dataflows {
+        o.push_str(&get_safe_name(&format!("DataflowDoc {}", d.display_name())));
         o.push_str("\r\n");
     }
     std::fs::write(folder.join(".order"), o)?;

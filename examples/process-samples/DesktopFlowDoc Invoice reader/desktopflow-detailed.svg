@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="512pt" height="1115pt" viewBox="0.00 0.00 511.72 1114.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>Invoice reader</title>
+<rect x="0" y="0" width="511.72" height="1114.80" fill="white" stroke="none"/>
+<g id="clust1" class="cluster"><title>cluster_1</title>
+<rect x="113.19" y="553.20" width="285.34" height="78.00" rx="6" fill="#eef2f5" stroke="#486991" stroke-width="2"/>
+</g>
+<g id="clust2" class="cluster"><title>cluster_2</title>
+<rect x="8.00" y="701.20" width="338.68" height="185.20" rx="6" fill="#edf9ee" stroke="#217346" stroke-width="2"/>
+</g>
+<g id="clust3" class="cluster"><title>cluster_3</title>
+<rect x="124.46" y="956.40" width="262.80" height="150.40" rx="6" fill="#feedec" stroke="#c04030" stroke-width="2"/>
+</g>
+<g id="edge1" class="edge"><title>__start__&#45;&#45;action_1</title>
+<path fill="none" stroke="black" stroke-width="1" d="M255.86,44.00C255.86,79.00 255.86,79.00 255.86,104.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="252.36,104.00 255.86,114.00 259.36,104.00 252.36,104.00"/>
+</g>
+<g id="edge2" class="edge"><title>action_1&#45;&#45;action_2</title>
+<path fill="none" stroke="black" stroke-width="1" d="M255.86,156.80C255.86,191.80 255.86,191.80 255.86,216.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="252.36,216.80 255.86,226.80 259.36,216.80 252.36,216.80"/>
+</g>
+<g id="edge3" class="edge"><title>action_2&#45;&#45;action_3</title>
+<path fill="none" stroke="black" stroke-width="1" d="M255.86,320.00C255.86,355.00 255.86,355.00 255.86,380.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="252.36,380.00 255.86,390.00 259.36,380.00 252.36,380.00"/>
+</g>
+<g id="edge4" class="edge"><title>action_3&#45;&#45;cf_1</title>
+<path fill="none" stroke="black" stroke-width="1" d="M255.86,483.20C255.86,525.20 255.86,525.20 255.86,557.20"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="252.36,557.20 255.86,567.20 259.36,557.20 252.36,557.20"/>
+</g>
+<g id="edge5" class="edge"><title>cf_1&#45;&#45;cf_2</title>
+<path fill="none" stroke="black" stroke-width="1" d="M255.86,603.20C255.86,659.20 177.34,659.20 177.34,705.20"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="173.84,705.20 177.34,715.20 180.84,705.20 173.84,705.20"/>
+</g>
+<g id="edge6" class="edge"><title>cf_2&#45;&#45;action_4</title>
+<path fill="none" stroke="black" stroke-width="1" d="M146.12,751.20C146.12,758.20 177.34,758.20 177.34,755.20"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="173.84,755.20 177.34,765.20 180.84,755.20 173.84,755.20"/>
+</g>
+<g id="edge7" class="edge"><title>cf_2&#45;&#45;else_3</title>
+<path fill="none" stroke="black" stroke-width="1" d="M208.56,751.20C208.56,860.80 255.86,860.80 255.86,960.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="252.36,960.40 255.86,970.40 259.36,960.40 252.36,960.40"/>
+<text text-anchor="middle" x="221.89" y="832.40" font-family="Times,serif" font-size="14.00" fill="black">No</text>
+</g>
+<g id="edge8" class="edge"><title>else_3&#45;&#45;action_5</title>
+<path fill="none" stroke="black" stroke-width="1" d="M255.86,1006.40C255.86,1013.40 255.86,1013.40 255.86,1010.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="252.36,1010.40 255.86,1020.40 259.36,1010.40 252.36,1010.40"/>
+</g>
+<g id="edge11" class="edge"><title>exit_cluster_1&#45;&#45;action_6</title>
+<path fill="none" stroke="black" stroke-width="1" d="M255.86,621.20C255.86,698.50 437.20,698.50 437.20,765.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="433.70,765.80 437.20,775.80 440.70,765.80 433.70,765.80"/>
+</g>
+<g id="node1" class="node"><title>__start__</title>
+<rect fill="white" stroke="#0077ff" stroke-width="2" x="154.97" y="8.00" width="201.78" height="36.00" rx="6"/>
+<text text-anchor="middle" x="255.86" y="30.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Desktop Flow: Invoice reader</text>
+</g>
+<g id="node2" class="node"><title>action_1</title>
+<rect fill="white" stroke="#770bd6" stroke-width="2" x="187.87" y="114.00" width="135.98" height="42.80" rx="6"/>
+<text text-anchor="middle" x="255.86" y="131.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">#1  SET Password</text>
+<text text-anchor="middle" x="255.86" y="148.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Output: Password</text>
+</g>
+<g id="node3" class="node"><title>action_2</title>
+<rect fill="white" stroke="#217346" stroke-width="2" x="52.28" y="226.80" width="407.16" height="93.20" rx="6"/>
+<text text-anchor="middle" x="255.86" y="244.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">#2  Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess</text>
+<text text-anchor="middle" x="255.86" y="261.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Path: InputFile</text>
+<text text-anchor="middle" x="255.86" y="278.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Visible: True</text>
+<text text-anchor="middle" x="255.86" y="295.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">ReadOnly: False</text>
+<text text-anchor="middle" x="255.86" y="311.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Output: ExcelInstance</text>
+</g>
+<g id="node4" class="node"><title>action_3</title>
+<rect fill="white" stroke="#217346" stroke-width="2" x="123.33" y="390.00" width="265.06" height="93.20" rx="6"/>
+<text text-anchor="middle" x="255.86" y="407.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">#3  Excel.ReadFromExcel.ReadAllCells</text>
+<text text-anchor="middle" x="255.86" y="424.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Instance: ExcelInstance</text>
+<text text-anchor="middle" x="255.86" y="441.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">ReadAsText: False</text>
+<text text-anchor="middle" x="255.86" y="458.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">FirstLineIsHeader: True</text>
+<text text-anchor="middle" x="255.86" y="475.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Output: Rows</text>
+</g>
+<g id="node5" class="node"><title>cf_1</title>
+<rect fill="white" stroke="#486991" stroke-width="2" x="123.19" y="567.20" width="265.34" height="36.00" rx="6"/>
+<text text-anchor="middle" x="255.86" y="590.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">LOOP: FOREACH CurrentRow IN Rows</text>
+</g>
+<g id="node6" class="node"><title>cf_2</title>
+<rect fill="white" stroke="#217346" stroke-width="2" x="43.55" y="715.20" width="267.58" height="36.00" rx="6"/>
+<text text-anchor="middle" x="177.34" y="738.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">IF: CurrentRow[&#39;Amount&#39;] &gt; 1000 THEN</text>
+</g>
+<g id="node7" class="node"><title>action_4</title>
+<rect fill="white" stroke="#484f58" stroke-width="2" x="18.00" y="765.20" width="318.68" height="93.20" rx="6"/>
+<text text-anchor="middle" x="177.34" y="783.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">#4  Display.ShowMessageDialog.ShowMessage</text>
+<text text-anchor="middle" x="177.34" y="799.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Title: $&#39;&#39;&#39;Large amount&#39;&#39;&#39;</text>
+<text text-anchor="middle" x="177.34" y="816.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Message: CurrentRow[&#39;Name&#39;]</text>
+<text text-anchor="middle" x="177.34" y="833.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Icon: Display.Icon.Warning</text>
+<text text-anchor="middle" x="177.34" y="850.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Output: Button</text>
+</g>
+<g id="node8" class="node"><title>else_3</title>
+<rect fill="white" stroke="#c04030" stroke-width="2" x="228.86" y="970.40" width="54.00" height="36.00" rx="6"/>
+<text text-anchor="middle" x="255.86" y="993.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">ELSE</text>
+</g>
+<g id="node9" class="node"><title>action_5</title>
+<rect fill="white" stroke="#008080" stroke-width="2" x="134.46" y="1020.40" width="242.80" height="76.40" rx="6"/>
+<text text-anchor="middle" x="255.86" y="1038.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">#5  Text.AppendLine</text>
+<text text-anchor="middle" x="255.86" y="1055.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Text: Log</text>
+<text text-anchor="middle" x="255.86" y="1071.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">LineToAppend: CurrentRow[&#39;Name&#39;]</text>
+<text text-anchor="middle" x="255.86" y="1088.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Output: Log</text>
+</g>
+<g id="node12" class="node"><title>action_6</title>
+<rect fill="white" stroke="#0077ff" stroke-width="2" x="370.68" y="775.80" width="133.04" height="36.00" rx="6"/>
+<text text-anchor="middle" x="437.20" y="798.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">#6  CALL Cleanup</text>
+</g>
+</g>
+</svg>

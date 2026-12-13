@@ -1,11 +1,17 @@
+pub mod ai_model;
 pub mod app;
 pub mod app_defaults;
+pub mod bpf;
+pub mod classic_workflow;
 pub mod component_graph;
+pub mod dataflow;
 pub mod dataverse_graph;
+pub mod desktop_flow;
 pub mod expr_html;
 pub mod flow;
 pub mod flow_graph;
 pub mod form_svg;
+pub mod mda;
 pub mod relationships;
 pub mod solution;
 pub mod webresources;

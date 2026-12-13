@@ -14,13 +14,13 @@ pub struct Context {
     /// Canvas app names (filled by the app documenter).
     pub apps: Vec<crate::entities::app::App>,
     /// Model-driven apps: (unique name, display name).
-    pub app_modules: Vec<(String, String)>,
+    pub app_modules: Vec<crate::entities::app_module::AppModule>,
     /// Agents: (schema name, name).
     pub agents: Vec<(String, String)>,
-    /// Business process flows: (name, primary entity, stage count, state label).
-    pub business_process_flows: Vec<(String, String, usize, String)>,
-    /// Dataflows: (name, query count, state label).
-    pub dataflows: Vec<(String, usize, String)>,
+    pub business_process_flows: Vec<crate::entities::bpf::Bpf>,
+    pub dataflows: Vec<crate::entities::dataflow::Dataflow>,
+    pub classic_workflows: Vec<crate::entities::classic_workflow::ClassicWorkflow>,
+    pub desktop_flows: Vec<crate::entities::desktop_flow::DesktopFlow>,
 }
 
 impl Context {
@@ -115,12 +115,12 @@ impl Context {
             return format!("{name} {label}");
         }
         if c.kind == "Model-Driven App"
-            && let Some((_, display)) = self
+            && let Some(m) = self
                 .app_modules
                 .iter()
-                .find(|(u, _)| u.eq_ignore_ascii_case(&c.schema_name))
+                .find(|m| m.unique_name.eq_ignore_ascii_case(&c.schema_name))
         {
-            return display.clone();
+            return m.display_name();
         }
         solution.display_name_for_component(c)
     }

@@ -58,11 +58,14 @@ pub fn analyze(ctx: &Context) -> (Vec<Relationship>, Vec<ComponentNode>) {
     for a in &ctx.apps {
         add(node("Canvas App", &a.name));
     }
-    for (_, d) in &ctx.app_modules {
-        add(node("Model-Driven App", d));
+    for m in &ctx.app_modules {
+        add(node("Model-Driven App", &m.display_name()));
     }
     for b in &ctx.business_process_flows {
-        add(node("Business Process Flow", &b.0));
+        add(node("Business Process Flow", &b.display_name()));
+    }
+    for d in &ctx.desktop_flows {
+        add(node("Desktop Flow", &d.display_name()));
     }
     if let Some(c) = s.customizations.as_ref() {
         for t in c.entities() {
@@ -231,6 +234,75 @@ pub fn analyze(ctx: &Context) -> (Vec<Relationship>, Vec<ComponentNode>) {
                         &ds.name,
                         "data source",
                     )),
+                }
+            }
+        }
+    }
+
+    // CollectModelDrivenAppRelationships
+    for m in &ctx.app_modules {
+        let app = m.display_name();
+        for t in m.tables() {
+            let mut n = ctx.table_display_name(&t.schema_name);
+            if n.is_empty() {
+                n = t.schema_name.clone();
+            }
+            rels.push(rel("Model-Driven App", &app, "Table", &n, "uses table"));
+        }
+        if let Some(sm) = &m.site_map {
+            for a in &sm.areas {
+                for g in &a.groups {
+                    for sa in &g.sub_areas {
+                        if !sa.entity.is_empty() {
+                            let mut n = ctx.table_display_name(&sa.entity);
+                            if n.is_empty() {
+                                n = sa.entity.clone();
+                            }
+                            rels.push(rel("Model-Driven App", &app, "Table", &n, "navigates to"));
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // CollectBPFRelationships
+    {
+        let by_schema = |schema: &str| -> String {
+            match ctx
+                .tables()
+                .iter()
+                .find(|t| t.name().eq_ignore_ascii_case(schema))
+            {
+                Some(t) if !t.localized_name().is_empty() => t.localized_name(),
+                Some(t) => t.name(),
+                None => schema.to_string(),
+            }
+        };
+        for b in &ctx.business_process_flows {
+            let name = b.display_name();
+            let mut added: HashSet<String> = HashSet::new();
+            if let Some(pe) = b.primary_entity.as_ref().filter(|p| !p.is_empty()) {
+                rels.push(rel(
+                    "Business Process Flow",
+                    &name,
+                    "Table",
+                    &by_schema(pe),
+                    "primary entity",
+                ));
+                added.insert(pe.to_lowercase());
+            }
+            for st in &b.stages {
+                if let Some(e) = st.entity_name.as_ref().filter(|e| !e.is_empty())
+                    && added.insert(e.to_lowercase())
+                {
+                    rels.push(rel(
+                        "Business Process Flow",
+                        &name,
+                        "Table",
+                        &by_schema(e),
+                        "stage entity",
+                    ));
                 }
             }
         }

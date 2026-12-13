@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solution - ProcessSamples</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">ProcessSamples</div>
+<ul class="nav-list">
+  <li><a href="solution-ProcessSamples.html">Solution Overview</a></li>
+  <li><a href="solution-ProcessSamples.html#publisher-details">Publisher Details</a></li>
+  <li><a href="solution-ProcessSamples.html#statistics">Statistics</a></li>
+  <li class="nav-parent collapsed">
+    <div class="nav-parent-row"><a href="solution-ProcessSamples.html#solution-components">Solution Components</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+    <ul class="nav-children">
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-ProcessSamples.html#dataflows">Dataflows</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-ProcessSamples.html#dataflow-load-accounts">Load accounts</a></li>
+        </ul>
+      </li>
+      <li class="nav-parent collapsed">
+        <div class="nav-parent-row"><a href="solution-ProcessSamples.html#workflow">Workflow</a><button class="nav-toggle" aria-label="Toggle">&#9662;</button></div>
+        <ul class="nav-children">
+          <li class="nav-sub-2"><a href="solution-ProcessSamples.html#comp-invoice-reader-cloud-flow">Invoice reader [Cloud Flow]</a></li>
+          <li class="nav-sub-2"><a href="solution-ProcessSamples.html#comp-key-account-check-cloud-flow">Key account check [Cloud Flow]</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li><a href="solution-ProcessSamples.html#component-relationships">Component Relationships</a></li>
+  <li><a href="solution-ProcessSamples.html#dependencies">Dependencies</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>ProcessSamples</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Status</td><td>Unmanaged</td></tr><tr><td>Version</td><td>1.0.0.0</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 8:27 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0)</td></tr></tbody></table>
+<h2 id="publisher-details">Publisher Details</h2>
+<table>
+<thead><tr>
+  <th>Publisher</th>
+  <th>Details</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>contoso</td></tr><tr><td>Email</td><td></td></tr><tr><td>CustomizationPrefix</td><td>cts</td></tr><tr><td>CustomizationOptionValuePrefix</td><td>10000</td></tr><tr><td>SupportingWebsiteUrl</td><td></td></tr></tbody></table>
+<p>Localized Names:</p>
+<table>
+<thead><tr>
+  <th>Language Code</th>
+  <th>Description</th>
+</tr></thead>
+<tbody>
+<tr><td>1033</td><td>Contoso</td></tr></tbody></table>
+<h2 id="statistics">Statistics</h2>
+<table>
+<thead><tr>
+  <th>Component Type</th>
+  <th>Number of Components</th>
+</tr></thead>
+<tbody>
+<tr><td><a href="#dataflows">Dataflows</a></td><td>1</td></tr><tr><td><a href="#workflow">Workflow</a></td><td>2</td></tr></tbody></table>
+<h2 id="solution-components">Solution Components</h2>
+<p>This solution contains the following components</p>
+<h3 id="dataflows">Dataflows</h3>
+<table>
+<thead><tr>
+  <th>Dataflow</th>
+  <th>Queries</th>
+  <th>State</th>
+</tr></thead>
+<tbody>
+<tr id="dataflow-load-accounts"><td><a href="DataflowDoc Load accounts/dataflow-Load-accounts.html">Load accounts</a></td><td>1</td><td>Active</td></tr></tbody></table>
+<h3 id="workflow">Workflow</h3>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Trigger Type</th>
+  <th>Flow Type</th>
+</tr></thead>
+<tbody>
+<tr id="comp-invoice-reader"><td>Invoice reader</td><td></td><td>Cloud Flow</td></tr><tr id="comp-key-account-check"><td>Key account check</td><td></td><td>Cloud Flow</td></tr></tbody></table>
+<h2 id="component-relationships">Solution Component Relationships</h2>
+<p><img src="solution-components.svg" alt="Solution Component Relationships" /></p>
+<h2 id="dependencies">Solution Component Dependencies</h2>
+<p>This solution has no dependencies.</p>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

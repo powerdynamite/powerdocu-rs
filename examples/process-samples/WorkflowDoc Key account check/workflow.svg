@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="484pt" height="459pt" viewBox="0.00 0.00 484.22 458.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph"><title>Key account check</title>
+<rect x="0" y="0" width="484.22" height="458.80" fill="white" stroke="none"/>
+<g id="clust1" class="cluster"><title>cluster_step_1</title>
+<rect x="168.25" y="90.80" width="147.72" height="60.00" rx="0" fill="#f5f5f5" stroke="#484f58" stroke-width="1"/>
+</g>
+<g id="clust2" class="cluster"><title>cluster_branch_2</title>
+<rect x="8.00" y="190.80" width="167.18" height="177.20" rx="0" fill="#edf9ee" stroke="#88da8d" stroke-width="1"/>
+<text text-anchor="middle" x="91.59" y="207.80" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Yes</text>
+</g>
+<g id="clust3" class="cluster"><title>cluster_branch_5</title>
+<rect x="199.18" y="227.60" width="127.98" height="103.60" rx="0" fill="#feedec" stroke="#fb8981" stroke-width="1"/>
+<text text-anchor="middle" x="263.17" y="244.60" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Otherwise</text>
+</g>
+<g id="edge1" class="edge"><title>trigger&#45;&#45;step_1</title>
+<path fill="none" stroke="black" stroke-width="1" d="M242.11,50.80C242.11,77.80 242.11,77.80 242.11,94.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="238.61,94.80 242.11,104.80 245.61,94.80 238.61,94.80"/>
+</g>
+<g id="edge2" class="edge"><title>step_1&#45;&#45;step_3</title>
+<path fill="none" stroke="black" stroke-width="1" d="M219.76,140.80C219.76,182.80 91.59,182.80 91.59,214.80"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="88.09,214.80 91.59,224.80 95.09,214.80 88.09,214.80"/>
+</g>
+<g id="edge3" class="edge"><title>step_3&#45;&#45;step_4</title>
+<path fill="none" stroke="black" stroke-width="1" d="M91.59,284.40C91.59,291.40 91.59,291.40 91.59,288.40"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="88.09,288.40 91.59,298.40 95.09,288.40 88.09,288.40"/>
+</g>
+<g id="edge4" class="edge"><title>step_1&#45;&#45;step_6</title>
+<path fill="none" stroke="black" stroke-width="1" d="M264.46,140.80C264.46,201.20 263.17,201.20 263.17,251.60"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="259.67,251.60 263.17,261.60 266.67,251.60 259.67,251.60"/>
+</g>
+<g id="edge5" class="edge"><title>step_1&#45;&#45;step_7</title>
+<path fill="none" stroke="black" stroke-width="1" d="M242.11,140.80C242.11,199.40 413.69,199.40 413.69,248.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="410.19,248.00 413.69,258.00 417.19,248.00 410.19,248.00"/>
+</g>
+<g id="edge6" class="edge"><title>step_7&#45;&#45;step_8</title>
+<path fill="none" stroke="black" stroke-width="1" d="M413.69,300.80C413.69,354.40 242.11,354.40 242.11,398.00"/>
+<polygon fill="black" stroke="black" stroke-width="1" points="238.61,398.00 242.11,408.00 245.61,398.00 238.61,398.00"/>
+</g>
+<g id="node1" class="node"><title>trigger</title>
+<rect fill="white" stroke="#0077ff" stroke-width="2" x="33.98" y="8.00" width="416.26" height="42.80" rx="6"/>
+<text text-anchor="middle" x="242.11" y="25.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Trigger: account</text>
+<text text-anchor="middle" x="242.11" y="42.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">On-Demand, Record Created, Record Updated (creditlimit,name)</text>
+</g>
+<g id="node2" class="node"><title>step_1</title>
+<rect fill="white" stroke="#484f58" stroke-width="2" x="178.25" y="104.80" width="127.72" height="36.00" rx="6"/>
+<text text-anchor="middle" x="242.11" y="127.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Check credit limit</text>
+</g>
+<g id="node3" class="node"><title>step_3</title>
+<rect fill="white" stroke="#088142" stroke-width="2" x="18.00" y="224.80" width="147.18" height="59.60" rx="6"/>
+<text text-anchor="middle" x="91.59" y="242.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Update Record</text>
+<text text-anchor="middle" x="91.59" y="259.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Mark as key account</text>
+<text text-anchor="middle" x="91.59" y="276.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">account</text>
+</g>
+<g id="node4" class="node"><title>step_4</title>
+<rect fill="white" stroke="#0078d4" stroke-width="2" x="32.77" y="298.40" width="117.64" height="59.60" rx="6"/>
+<text text-anchor="middle" x="91.59" y="316.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Send Email</text>
+<text text-anchor="middle" x="91.59" y="333.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Create Message</text>
+<text text-anchor="middle" x="91.59" y="349.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">email</text>
+</g>
+<g id="node5" class="node"><title>step_6</title>
+<rect fill="white" stroke="#8c3900" stroke-width="2" x="209.18" y="261.60" width="107.98" height="59.60" rx="6"/>
+<text text-anchor="middle" x="263.17" y="279.50" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Change Status</text>
+<text text-anchor="middle" x="263.17" y="296.30" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Deactivate</text>
+<text text-anchor="middle" x="263.17" y="313.10" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">account</text>
+</g>
+<g id="node6" class="node"><title>step_7</title>
+<rect fill="white" stroke="#486991" stroke-width="2" x="351.16" y="258.00" width="125.06" height="42.80" rx="6"/>
+<text text-anchor="middle" x="413.69" y="275.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">ToUpper</text>
+<text text-anchor="middle" x="413.69" y="292.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Upper-case name</text>
+</g>
+<g id="node7" class="node"><title>step_8</title>
+<rect fill="white" stroke="#f41700" stroke-width="2" x="188.05" y="408.00" width="108.12" height="42.80" rx="6"/>
+<text text-anchor="middle" x="242.11" y="425.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Stop</text>
+<text text-anchor="middle" x="242.11" y="442.70" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="black">Stop Workflow</text>
+</g>
+</g>
+</svg>

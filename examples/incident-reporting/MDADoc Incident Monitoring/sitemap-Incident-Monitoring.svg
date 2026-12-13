@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 302 462" width="302" height="462">
+<defs>
+  <style>
+    .area-header { font-family: 'Segoe UI', sans-serif; font-size: 14px; font-weight: 600; fill: #ffffff; }
+    .group-header { font-family: 'Segoe UI', sans-serif; font-size: 12px; font-weight: 600; fill: #323130; }
+    .subarea-title { font-family: 'Segoe UI', sans-serif; font-size: 11px; fill: #323130; }
+    .subarea-detail { font-family: 'Segoe UI', sans-serif; font-size: 9px; fill: #605e5c; }
+  </style>
+</defs>
+<rect width="302" height="462" fill="#ffffff" rx="4" />
+<rect x="20" y="20" width="262" height="422" rx="4" fill="none" stroke="#d2d0ce" stroke-width="1" />
+<rect x="20" y="20" width="262" height="36" rx="4" fill="#0078d4" />
+<rect x="20" y="52" width="262" height="4" fill="#0078d4" />
+<text x="30" y="43" class="area-header">Area1</text>
+<rect x="30" y="66" width="242" height="74" rx="2" fill="none" stroke="#edebe9" stroke-width="1" />
+<rect x="30" y="66" width="242" height="28" rx="2" fill="#f3f2f1" />
+<rect x="30" y="92" width="242" height="2" fill="#f3f2f1" />
+<text x="38" y="84" class="group-header">Analytics</text>
+<rect x="31" y="94" width="240" height="38" fill="#ffffff" />
+<path d="M38,104 L44,108 L38,112" fill="#605e5c" />
+<text x="50" y="108" class="subarea-title">Incident Report</text>
+<text x="50" y="122" class="subarea-detail">URL: /workplace/home_dashboards.aspx</text>
+<rect x="30" y="152" width="242" height="112" rx="2" fill="none" stroke="#edebe9" stroke-width="1" />
+<rect x="30" y="152" width="242" height="28" rx="2" fill="#f3f2f1" />
+<rect x="30" y="178" width="242" height="2" fill="#f3f2f1" />
+<text x="38" y="170" class="group-header">Members</text>
+<rect x="31" y="180" width="240" height="38" fill="#ffffff" />
+<path d="M38,190 L44,194 L38,198" fill="#605e5c" />
+<text x="50" y="194" class="subarea-title">subarea_954fafc3</text>
+<text x="50" y="208" class="subarea-detail">Table: systemuser</text>
+<rect x="31" y="218" width="240" height="38" fill="#ffffff" />
+<path d="M38,228 L44,232 L38,236" fill="#605e5c" />
+<text x="50" y="232" class="subarea-title">subarea_8964e167</text>
+<text x="50" y="246" class="subarea-detail">Table: csa_csincident</text>
+<rect x="30" y="276" width="242" height="36" rx="2" fill="none" stroke="#edebe9" stroke-width="1" />
+<rect x="30" y="276" width="242" height="28" rx="2" fill="#f3f2f1" />
+<rect x="30" y="302" width="242" height="2" fill="#f3f2f1" />
+<text x="38" y="294" class="group-header"></text>
+<rect x="30" y="324" width="242" height="74" rx="2" fill="none" stroke="#edebe9" stroke-width="1" />
+<rect x="30" y="324" width="242" height="28" rx="2" fill="#f3f2f1" />
+<rect x="30" y="350" width="242" height="2" fill="#f3f2f1" />
+<text x="38" y="342" class="group-header">Departments</text>
+<rect x="31" y="352" width="240" height="38" fill="#ffffff" />
+<path d="M38,362 L44,366 L38,370" fill="#605e5c" />
+<text x="50" y="366" class="subarea-title">subarea_2c67c8ca</text>
+<text x="50" y="380" class="subarea-detail">Table: team</text>
+</svg>

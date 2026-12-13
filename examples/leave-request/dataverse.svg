@@ -23,32 +23,32 @@
 <text text-anchor="middle" x="152.83" y="283.00" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Leave Requests (ad_LeaveRequests)</text>
 </g>
 <g id="edge1" class="edge"><title>ad_LeaveApprovers-Name&#45;&#45;SystemUser</title>
-<path fill="none" stroke="#d35400" stroke-width="3" d="M179.83,60.00C319.39,60.00 319.39,179.44 458.95,179.44"/>
-<text text-anchor="middle" x="287.05" y="90.65" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
+<path fill="none" stroke="#d35400" stroke-width="3" d="M179.83,60.00C319.41,60.00 319.41,179.44 458.99,179.44"/>
+<text text-anchor="middle" x="287.06" y="90.65" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
 </g>
 <g id="edge2" class="edge"><title>ad_LeaveBalances-Employee&#45;&#45;SystemUser</title>
-<path fill="none" stroke="#008000" stroke-width="3" d="M191.84,164.00C325.39,164.00 325.39,184.48 458.95,184.48"/>
-<text text-anchor="middle" x="294.44" y="166.77" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
+<path fill="none" stroke="#008000" stroke-width="3" d="M191.84,164.00C325.41,164.00 325.41,184.48 458.99,184.48"/>
+<text text-anchor="middle" x="294.46" y="166.77" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
 </g>
 <g id="edge3" class="edge"><title>ad_LeaveBalances-Leave Type&#45;&#45;ad_LeaveTypes-Title</title>
 <path fill="none" stroke="#3455DB" stroke-width="3" d="M198.49,214.00C321.40,214.00 321.40,286.80 444.32,286.80"/>
 <text text-anchor="middle" x="292.92" y="231.51" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
 </g>
 <g id="edge4" class="edge"><title>ad_LeaveRequests-Employee&#45;&#45;SystemUser</title>
-<path fill="none" stroke="#008000" stroke-width="3" d="M191.84,318.00C325.39,318.00 325.39,189.52 458.95,189.52"/>
-<text text-anchor="middle" x="294.44" y="278.80" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
+<path fill="none" stroke="#008000" stroke-width="3" d="M191.84,318.00C325.41,318.00 325.41,189.52 458.99,189.52"/>
+<text text-anchor="middle" x="294.46" y="278.80" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
 </g>
 <g id="edge5" class="edge"><title>ad_LeaveRequests-Leave Type&#45;&#45;ad_LeaveTypes-Title</title>
 <path fill="none" stroke="#3455DB" stroke-width="3" d="M198.49,368.00C321.40,368.00 321.40,295.20 444.32,295.20"/>
 <text text-anchor="middle" x="292.92" y="344.49" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
 </g>
 <g id="edge6" class="edge"><title>ad_LeaveRequests-Manager&#45;&#45;SystemUser</title>
-<path fill="none" stroke="#9400d3" stroke-width="3" d="M187.50,418.00C323.22,418.00 323.22,194.56 458.95,194.56"/>
-<text text-anchor="middle" x="291.77" y="352.05" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
+<path fill="none" stroke="#9400d3" stroke-width="3" d="M187.50,418.00C323.24,418.00 323.24,194.56 458.99,194.56"/>
+<text text-anchor="middle" x="291.79" y="352.05" font-family="Times,serif" font-size="14.00" fill="black">*|1</text>
 </g>
 <g id="node1" class="node"><title>SystemUser</title>
-<rect fill="#9400d3" stroke="#000090" stroke-width="1" x="458.95" y="169.00" width="54.08" height="36.00"/>
-<text text-anchor="middle" x="485.99" y="191.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="#ffffff"> (Key)</text>
+<rect fill="#9400d3" stroke="#000090" stroke-width="1" x="458.99" y="169.00" width="54.00" height="36.00"/>
+<text text-anchor="middle" x="485.99" y="191.90" font-family="Helvetica,Arial,sans-serif" font-size="14.00" fill="#ffffff">(Key)</text>
 </g>
 <g id="node2" class="node"><title>ad_LeaveApprovers-Name</title>
 <rect fill="#d35400" stroke="#000090" stroke-width="1" x="125.83" y="42.00" width="54.00" height="36.00"/>

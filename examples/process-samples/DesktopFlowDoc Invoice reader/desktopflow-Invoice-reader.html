@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desktop Flow - Invoice reader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">Invoice reader</div>
+<ul class="nav-list">
+  <li><a href="../solution-ProcessSamples.html">Solution</a></li>
+  <li><a href="#overview">Overview</a></li>
+  <li><a href="#flow-diagram">Flow Diagram</a></li>
+  <li><a href="#action-steps">Action Steps</a></li>
+  <li><a href="#variables">Variables</a></li>
+  <li><a href="#control-flow">Control Flow</a></li>
+  <li><a href="#subflows">Subflows</a></li>
+  <li><a href="#subflow-cleanup">  Cleanup</a></li>
+  <li><a href="#modules">Modules</a></li>
+  <li><a href="#properties">Properties</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1 id="overview">Invoice reader</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Invoice reader</td></tr><tr><td>State</td><td>Active</td></tr><tr><td>Action Steps</td><td>6</td></tr><tr><td>Variables</td><td>6</td></tr><tr><td>Modules Used</td><td>4</td></tr><tr><td>Subflows</td><td>1</td></tr><tr><td>Power Fx</td><td>Enabled (v1.2)</td></tr><tr><td>Description</td><td>Reads invoices from Excel.</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 8:27 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0)</td></tr></tbody></table>
+<h2 id="flow-diagram">Flow Diagram</h2>
+<p><a href="desktopflow-detailed.svg" target="_blank"><img src="desktopflow-detailed.svg" alt="Desktop Flow Diagram" /></a></p>
+<h2 id="action-steps">Action Steps</h2>
+<p>This Desktop Flow has 6 action step(s).</p>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Module</th>
+  <th>Action</th>
+  <th>Parameters</th>
+  <th>Output Variables</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Variables</td><td>SET Password</td><td></td><td>Password</td></tr><tr><td>2</td><td>Excel</td><td>Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess</td><td>Path: InputFile, Visible: True, ReadOnly: False</td><td>ExcelInstance</td></tr><tr><td>3</td><td>Excel</td><td>Excel.ReadFromExcel.ReadAllCells</td><td>Instance: ExcelInstance, ReadAsText: False, FirstLineIsHeader: True</td><td>Rows</td></tr><tr><td>4</td><td>Display</td><td>        Display.ShowMessageDialog.ShowMessage</td><td>Title: $&#39;&#39;&#39;Large amount&#39;&#39;&#39;, Message: CurrentRow[&#39;Name&#39;], Icon: Display.Icon.Warning</td><td>Button</td></tr><tr><td>5</td><td>Text</td><td>        Text.AppendLine</td><td>Text: Log, LineToAppend: CurrentRow[&#39;Name&#39;]</td><td>Log</td></tr><tr><td>6</td><td>Flow</td><td>CALL Cleanup</td><td></td><td></td></tr></tbody></table>
+<h2 id="variables">Variables</h2>
+<p>This Desktop Flow has 6 variable(s).</p>
+<table>
+<thead><tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Input</th>
+  <th>Output</th>
+  <th>Sensitive</th>
+  <th>Initial Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Button</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>ExcelInstance</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>InputFile</td><td>String</td><td>Yes</td><td></td><td></td><td></td></tr><tr><td>Log</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Password</td><td></td><td></td><td></td><td>Yes</td><td>$&#39;&#39;&#39;secret&#39;&#39;&#39;</td></tr><tr><td>Rows</td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>
+<h2 id="control-flow">Control Flow</h2>
+<p>This Desktop Flow has 3 control flow block(s).</p>
+<table>
+<thead><tr>
+  <th>Type</th>
+  <th>Condition</th>
+  <th>Line</th>
+  <th>Nesting Level</th>
+</tr></thead>
+<tbody>
+<tr><td>LOOP</td><td>FOREACH CurrentRow IN Rows</td><td>7</td><td>0</td></tr><tr><td>IF</td><td>CurrentRow[&#39;Amount&#39;] &gt; 1000 THEN</td><td>8</td><td>1</td></tr><tr><td>ELSE</td><td></td><td>10</td><td>1</td></tr></tbody></table>
+<h2 id="subflows">Subflows</h2>
+<p>This Desktop Flow has 1 subflow(s).</p>
+<h3 id="subflow-cleanup">Cleanup (Global)</h3>
+<p><a href="desktopflow-subflow-Cleanup-detailed.svg" target="_blank"><img src="desktopflow-subflow-Cleanup-detailed.svg" alt="Subflow Diagram: Cleanup" /></a></p>
+<p>2 action step(s).</p>
+<table>
+<thead><tr>
+  <th>#</th>
+  <th>Module</th>
+  <th>Action</th>
+  <th>Parameters</th>
+  <th>Output Variables</th>
+</tr></thead>
+<tbody>
+<tr><td>1</td><td>Excel</td><td>Excel.CloseExcel.Close</td><td>Instance: ExcelInstance</td><td></td></tr><tr><td>2</td><td>System</td><td>WAIT</td><td>Duration: 2</td><td></td></tr></tbody></table>
+<h2 id="modules">Modules</h2>
+<p>This Desktop Flow references 4 module(s).</p>
+<table>
+<thead><tr>
+  <th>Module</th>
+  <th>Assembly</th>
+  <th>Version</th>
+  <th>Actions Used</th>
+</tr></thead>
+<tbody>
+<tr><td>Display</td><td></td><td></td><td>1</td></tr><tr><td>Excel</td><td></td><td></td><td>2</td></tr><tr><td>Text</td><td></td><td></td><td>1</td></tr><tr><td>Variables</td><td></td><td></td><td>1</td></tr></tbody></table>
+<h2 id="properties">Properties</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>ID</td><td>0a1b2c3d-0000-0000-0000-000000000002</td></tr><tr><td>Schema Version</td><td>2.0</td></tr><tr><td>UI Flow Type</td><td>0</td></tr><tr><td>State</td><td>Active</td></tr><tr><td>Is Customizable</td><td>Yes</td></tr><tr><td>Introduced Version</td><td>1.0.0.0</td></tr><tr><td>Power Fx Version</td><td>1.2</td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>

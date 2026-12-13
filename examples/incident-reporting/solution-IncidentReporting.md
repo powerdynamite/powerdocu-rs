@@ -4,7 +4,7 @@
 | -------------------------- | ----------------------------------------------------------------------------------- |
 | Status                     | Unmanaged                                                                           |
 | Version                    | 1.0.0.4                                                                             |
-| Documentation generated at | Sunday, December 13, 2026 7:23 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.4.0) |
+| Documentation generated at | Sunday, December 13, 2026 8:27 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0) |
 
 ## Publisher Details
 
@@ -87,9 +87,9 @@ This solution contains the following components
 
 ### Model-Driven App
 
-| Model-Driven App        |
-| ----------------------- |
-| csa\_HealthandSafetyApp |
+| Model-Driven App                                                                 |
+| -------------------------------------------------------------------------------- |
+| [Incident Monitoring](MDADoc%20Incident%20Monitoring/mda-Incident-Monitoring.md) |
 
 ### Option Sets
 

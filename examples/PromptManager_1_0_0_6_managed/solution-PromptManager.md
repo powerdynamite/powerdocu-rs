@@ -4,7 +4,7 @@
 | -------------------------- | ----------------------------------------------------------------------------------- |
 | Status                     | Managed                                                                             |
 | Version                    | 1.0.0.6                                                                             |
-| Documentation generated at | Sunday, December 13, 2026 7:23 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.4.0) |
+| Documentation generated at | Sunday, December 13, 2026 8:27 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0) |
 
 ## Publisher Details
 
@@ -44,9 +44,9 @@ This solution contains the following components
 
 ### Model-Driven App
 
-| Model-Driven App                 |
-| -------------------------------- |
-| ppa\_PromptManagerAdministration |
+| Model-Driven App                                                                                                 |
+| ---------------------------------------------------------------------------------------------------------------- |
+| [Prompt Manager Administration](MDADoc%20Prompt%20Manager%20Administration/mda-Prompt-Manager-Administration.md) |
 
 ### Security Roles
 

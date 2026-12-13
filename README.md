@@ -4,7 +4,7 @@ A Rust port of **[PowerDocu](https://github.com/modery/PowerDocu)** by Rene Mode
 
 All credit for the original tool, its parsing logic and its document structure goes to PowerDocu (MIT license). This port keeps the same output layout, the same command-line options and the same config file, and runs as one small binary on Windows, macOS and Linux without the .NET runtime.
 
-> **Status: work in progress.** The port is done in stages. Stages 1 to 3 (solution documentation, cloud flows, canvas apps) are complete, in Markdown and HTML. See [Port status](#port-status).
+> **Status: work in progress.** The port is done in stages. Stages 1 to 4 (solution documentation, cloud flows, canvas apps, model-driven apps and process components) are complete, in Markdown and HTML. See [Port status](#port-status).
 
 ## Why a Rust port?
 
@@ -69,19 +69,27 @@ The same layout as PowerDocu ([OUTPUT-STRUCTURE.MD](https://github.com/modery/Po
 │   ├── datasource-<name>-<app>.md / .html one page per data source
 │   ├── ScreenNavigation.svg / .png        screen navigation diagram
 │   └── resources/                  control icons, app logo, image resources
+├── MDADoc <app name>/              model-driven app: properties, site map (with sitemap SVG), tables, forms, views, roles
+├── BPFDoc <process name>/          business process flow: stages, steps, branches, diagram
+├── AIModelDoc <model name>/        AI Builder model: properties, configuration
+├── WorkflowDoc <workflow name>/    classic (background/real-time) workflow: trigger, steps, conditions, diagram
+├── DesktopFlowDoc <flow name>/     desktop flow (Power Automate Desktop): actions, variables, subflows, diagrams
+├── DataflowDoc <dataflow name>/    dataflow: queries, M code, field mappings, refresh settings
 ├── dataverse.svg / .png            table relationship diagram
 ├── solution-components.svg / .png  solution component relationship diagram
 ├── style.css                       HTML stylesheet (the same as PowerDocu)
 └── .order                          page order for Azure DevOps wikis
 ```
 
-The [`examples`](examples) folder has the output for four public [PnP Power Platform samples](https://github.com/pnp/powerplatform-samples) (MIT license):
+The [`examples`](examples) folder has the output for four public [PnP Power Platform samples](https://github.com/pnp/powerplatform-samples) (MIT license), and one small synthetic solution:
 
 - [Leave Request](examples/leave-request/solution-LeaveRequestTemplateDataverse.md): 6 tables, lookups, forms, views
 - [Prompt Manager](examples/PromptManager_1_0_0_6_managed/solution-PromptManager.md): security roles, managed solution
 - [Incident Reporting](examples/incident-reporting/solution-IncidentReporting.md): option sets, environment variables, forms, a cloud flow with a switch ([flow](examples/incident-reporting/FlowDoc%20IncidentAssignment/index-IncidentAssignment.md))
 - [Contoso School](examples/ContosoSchool/solution-ContosoSchool.md): cloud flows with variables, scopes and a switch ([flow](examples/ContosoSchool/FlowDoc%20CreateTemplate/index-CreateTemplate.md)), and a canvas app ([app](examples/ContosoSchool/AppDoc%20Contoso%20School/index-Contoso-School.md))
 - The Leave Request canvas app: [app](examples/leave-request/AppDoc%20Leave%20Request%20Template%20-%20Dataverse/index-Leave-Request-Template---Dataverse.md), with 8 screens, variables, collections and a screen navigation diagram
+- Model-driven apps: [Leave Request Management](examples/leave-request/MDADoc%20Leave%20Request%20Management/mda-Leave-Request-Management.md), [Incident Monitoring](examples/incident-reporting/MDADoc%20Incident%20Monitoring/mda-Incident-Monitoring.md)
+- [Process samples](examples/process-samples/solution-ProcessSamples.md) (made for this project): a classic workflow ([workflow](examples/process-samples/WorkflowDoc%20Key%20account%20check/index-Key-account-check.md)), a desktop flow ([desktop flow](examples/process-samples/DesktopFlowDoc%20Invoice%20reader/desktopflow-Invoice-reader.md)) and a dataflow ([dataflow](examples/process-samples/DataflowDoc%20Load%20accounts/dataflow-Load-accounts.md))
 
 ### Diagrams
 
@@ -94,7 +102,7 @@ PowerDocu uses Graphviz for its diagrams. powerdocu-rs uses the Graphviz `dot` p
 | 1 | Solution page (Markdown + HTML): publisher, statistics, environment variables, security roles, tables with columns, forms (wireframes) and views, option sets, workflows, AI models, web resources, command bar buttons, setting definitions, formulas, dependencies; Dataverse and component graphs; PowerDocu CLI options and config file | Done |
 | 2 | Cloud flows: overview, connections, variables, trigger and action pages with inputs and expressions, run-after conditions, top-level and detailed flow diagrams; flow links in the component graph | Done |
 | 3 | Canvas apps (.msapp, in a solution or alone): app properties and preview flags, statistics, variables and collections with their use, data sources with table definitions, resources, controls by screen with properties, colours and default values, control icons, app logo, screen navigation diagram; canvas app links in the component graph | Done |
-| 4 | Model-driven apps, business process flows, classic workflows, desktop flows, dataflows, AI models | Planned |
+| 4 | Model-driven apps (site map, tables, forms, views, roles), business process flows (stages, steps, diagram), classic workflows (XAML steps, conditions, field values, diagram), desktop flows (Robin script actions, variables, subflows, diagrams), dataflows (queries, M code, mappings, refresh), AI models; their links in the component graph | Done |
 | 5 | Copilot Studio agents | Planned |
 | 6 | Word (.docx) output | Planned |
 | 7 | Browser app (WebAssembly) | Planned |
@@ -107,6 +115,8 @@ Differences from PowerDocu that are known:
 - The trigger page HTML closes its tables correctly (PowerDocu writes one `</table>` too many for some inputs).
 - Canvas app formulas are read with a small Power Fx tokenizer (PowerDocu uses the Power Fx engine) to find variables, collections and screen navigation. Usual formulas give the same result.
 - Canvas app HTML pages close the first control table before the first property category (PowerDocu leaves it open). Markdown links to data source pages use the file name that is written (PowerDocu links to an unsafe name when the data source name has special characters).
+- The built-in diagram layout does not put containers inside other containers (Graphviz does). Install Graphviz for the same workflow and desktop flow diagrams as PowerDocu.
+- Dataflow dates are shown in UTC in the format `MM/dd/yyyy HH:mm:ss`. As in PowerDocu, dataflows are read only when classic workflows are documented.
 - Text in Markdown tables is escaped and padded in the same way as PowerDocu's Markdown library, but the files are not identical byte by byte.
 
 ## Build

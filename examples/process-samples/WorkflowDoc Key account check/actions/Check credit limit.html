@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Check Condition - Check credit limit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <nav class="sidebar">
+<div class="nav-title">Key account check</div>
+<ul class="nav-list">
+  <li><a href="../../solution-ProcessSamples.html">Solution</a></li>
+  <li><a href="../workflow-Key-account-check.html">Overview</a></li>
+  <li><a href="../triggersactions-Key-account-check.html">Triggers &amp; Actions</a></li>
+  <li><a href="../workflow-Key-account-check.html#table-relationships">Table Relationships</a></li>
+</ul>
+
+  </nav>
+  <main class="content">
+<h1>Key account check</h1>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Key account check</td></tr><tr><td>Primary Table</td><td>account</td></tr><tr><td>Category</td><td>Workflow</td></tr><tr><td>Mode</td><td>Background</td></tr><tr><td>Scope</td><td>Organization</td></tr><tr><td>Run As</td><td>Calling User</td></tr><tr><td>State</td><td>Active</td></tr><tr><td>Is Customizable</td><td>Yes</td></tr><tr><td>ID</td><td>0a1b2c3d-0000-0000-0000-000000000001</td></tr><tr><td>Description</td><td>Marks accounts with a high credit limit.</td></tr><tr><td>Version</td><td>1.0</td></tr><tr><td>Number of Actions</td><td>8</td></tr><tr><td>Number of Conditions</td><td>1</td></tr><tr><td>Documentation generated at</td><td>Sunday, December 13, 2026 8:27 PM with PowerDocu version 3.0.1 (powerdocu-rs 0.5.0)</td></tr></tbody></table>
+<h2>Check credit limit</h2>
+<table>
+<thead><tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr></thead>
+<tbody>
+<tr><td>Name</td><td>Check credit limit</td></tr><tr><td>Type</td><td>Check Condition</td></tr></tbody></table>
+<div style="border-left:4px solid #0078d4; margin:12px 0; padding:8px 16px; background:#fafafa; border-radius:3px;">
+<h3 style="margin-top:0; color:#0078d4;">If</h3>
+<div style="border:1px solid #e0e0e0; border-radius:4px; overflow:hidden; background:#fafafa;">
+<div style="font-weight:bold; color:white; background:#0078d4; padding:6px 12px; font-size:13px;">▼ AND</div>
+<table style="border-collapse:collapse; width:100%;">
+<tr style="background:#f0f0f0; font-weight:bold; font-size:12px;">
+<td style="padding:4px 8px;">Entity</td>
+<td style="padding:4px 8px;">Field</td>
+<td style="padding:4px 8px;">Operator</td>
+<td style="padding:4px 8px;">Value</td>
+</tr>
+<tr>
+<td style="padding:4px 8px; color:#0078d4;">account</td>
+<td style="padding:4px 8px; font-weight:500;">creditlimit</td>
+<td style="padding:4px 8px; color:#0078d4;">&gt;</td>
+<td style="padding:4px 8px;">&quot;10000&quot;</td>
+</tr>
+<tr>
+<td style="padding:4px 8px; color:#0078d4;">account</td>
+<td style="padding:4px 8px; font-weight:500;">statecode</td>
+<td style="padding:4px 8px; color:#0078d4;">Contains Data</td>
+<td style="padding:4px 8px;"></td>
+</tr>
+</table>
+</div>
+<p style="margin-top:8px; font-weight:bold; font-size:13px;">Actions:</p>
+<ul>
+<li><a href="Mark as key account.html">Mark as key account</a> <em>(Update Record)</em></li>
+<li><a href="Create Message.html">Create Message</a> <em>(Send Email)</em></li>
+</ul>
+</div>
+<div style="border-left:4px solid #888; margin:12px 0; padding:8px 16px; background:#fafafa; border-radius:3px;">
+<h3 style="margin-top:0; color:#888;">Otherwise (Default)</h3>
+<p style="margin-top:8px; font-weight:bold; font-size:13px;">Actions:</p>
+<ul>
+<li><a href="Deactivate.html">Deactivate</a> <em>(Change Status)</em></li>
+</ul>
+</div>
+<h3>Next Action(s)</h3>
+<table>
+<thead><tr>
+  <th>Next Action</th>
+</tr></thead>
+<tbody>
+<tr><td><a href="Upper-case name.html">Upper-case name</a> <em>(ToUpper)</em></td></tr></tbody></table>
+
+  </main>
+</div>
+<script>
+document.querySelectorAll('.nav-toggle').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var parent=this.closest('.nav-parent');
+    parent.classList.toggle('collapsed');
+  });
+});
+</script>
+</body>
+</html>
