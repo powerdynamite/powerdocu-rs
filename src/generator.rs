@@ -157,6 +157,9 @@ pub fn document_apps(ctx: &Context, base: &Path) -> Result<()> {
         }
         if ctx.full_documentation {
             let content = app::Content::new(ctx, a, base);
+            if ctx.config.word() {
+                crate::word::app::write(&content)?;
+            }
             if ctx.config.markdown() {
                 app::write_markdown(&content)?;
             }
@@ -237,6 +240,9 @@ pub fn generate(
                 eprintln!("Could not create the graphs for flow {}: {e}", f.name);
             }
             if opts.full_documentation {
+                if config.word() {
+                    crate::word::flow::write(&content)?;
+                }
                 if config.markdown() {
                     flow::write_markdown(&content)?;
                 }
@@ -260,6 +266,9 @@ pub fn generate(
     // AIModelDocumentationGenerator.GenerateOutput
     if config.documentSolution && opts.full_documentation {
         for m in ai_model::ai_models(&ctx) {
+            if config.word() {
+                crate::word::ai_model::write(&ctx, &m, &folder)?;
+            }
             ai_model::write(&ctx, &m, &folder)?;
         }
     }
@@ -267,6 +276,9 @@ pub fn generate(
     // BPFDocumentationGenerator.GenerateOutput
     if config.documentBusinessProcessFlows && opts.full_documentation {
         for b in &ctx.business_process_flows {
+            if config.word() {
+                crate::word::bpf::write(&ctx, b, &folder)?;
+            }
             bpf::write(&ctx, b, &folder)?;
         }
     }
@@ -275,6 +287,9 @@ pub fn generate(
     if config.documentDesktopFlows && opts.full_documentation {
         for d in &ctx.desktop_flows {
             desktop_flow::write(&ctx, d, &folder)?;
+            if config.word() {
+                crate::word::desktop_flow::write(&ctx, d, &folder)?;
+            }
         }
     }
 
@@ -288,6 +303,9 @@ pub fn generate(
     // DataflowDocumentationGenerator.GenerateOutput
     if config.documentDataflows && opts.full_documentation {
         for d in &ctx.dataflows {
+            if config.word() {
+                crate::word::dataflow::write(&ctx, d, &folder)?;
+            }
             dataflow::write(&ctx, d, &folder)?;
         }
     }
@@ -312,7 +330,8 @@ pub fn generate(
             hide_publisher_contact: opts.hide_publisher_contact,
         };
         if config.word() {
-            eprintln!("Word output is not available yet in powerdocu-rs. Markdown and HTML are.");
+            crate::word::solution::write(&ctx, &folder, &sopts)?;
+            crate::word::webresources::write(&ctx, &folder)?;
         }
         if config.markdown() {
             solution::write(&ctx, &folder, false, &sopts)?;
@@ -389,6 +408,42 @@ mod tests {
         assert!(html.contains("<div class=\"nav-title\">LeaveRequestTemplateDataverse</div>"));
         let svg = std::fs::read_to_string(dir.join("dataverse.svg")).unwrap();
         assert!(svg.contains("Leave Requests (ad_LeaveRequests)"));
+    }
+
+    fn docx_body(path: &Path) -> String {
+        use std::io::Read;
+        let f = std::fs::File::open(path).unwrap_or_else(|_| panic!("{path:?} is missing"));
+        let mut z = zip::ZipArchive::new(f).unwrap();
+        let mut s = String::new();
+        z.by_name("word/document.xml")
+            .unwrap()
+            .read_to_string(&mut s)
+            .unwrap();
+        assert!(z.by_name("[Content_Types].xml").is_ok());
+        assert!(z.by_name("word/styles.xml").is_ok());
+        s
+    }
+
+    #[test]
+    fn word_documentation() {
+        let dir = run("leave-request.zip", "Word");
+        assert!(
+            !dir.join("solution-LeaveRequestTemplateDataverse.md")
+                .exists()
+        );
+        let sol = docx_body(&dir.join("Solution - LeaveRequestTemplateDataverse.docx"));
+        assert!(sol.contains("<w:t>Statistics</w:t>"));
+        assert!(sol.contains("Table Relationships"));
+        assert!(sol.contains("Solution Component Dependencies"));
+        let mda =
+            docx_body(&dir.join("MDADoc Leave Request Management/Leave Request Management.docx"));
+        assert!(mda.contains("Leave Request Management"));
+        let app = dir.join("AppDoc Leave Request Template - Dataverse");
+        let main = docx_body(&app.join("Leave Request Template - Dataverse.docx"));
+        assert!(main.contains("App Statistics") || main.contains("Statistics"));
+        let screen =
+            docx_body(&app.join("Leave Request Template - Dataverse - Landing Screen.docx"));
+        assert!(screen.contains("Landing"));
     }
 
     #[test]

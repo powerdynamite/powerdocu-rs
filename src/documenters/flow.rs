@@ -149,11 +149,11 @@ impl<'a> Content<'a> {
         }
     }
 
-    fn node(&self, i: usize) -> &ActionNode {
+    pub(crate) fn node(&self, i: usize) -> &ActionNode {
         &self.flow.actions.nodes[i]
     }
 
-    fn sorted_by_name(&self, list: &[usize]) -> Vec<usize> {
+    pub(crate) fn sorted_by_name(&self, list: &[usize]) -> Vec<usize> {
         let mut l = list.to_vec();
         l.sort_by(|&a, &b| culture_cmp(&self.node(a).name, &self.node(b).name));
         l

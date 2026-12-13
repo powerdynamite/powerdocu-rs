@@ -4,7 +4,7 @@ A Rust port of **[PowerDocu](https://github.com/modery/PowerDocu)** by Rene Mode
 
 All credit for the original tool, its parsing logic and its document structure goes to PowerDocu (MIT license). This port keeps the same output layout, the same command-line options and the same config file, and runs as one small binary on Windows, macOS and Linux without the .NET runtime.
 
-> **Status: work in progress.** The port is done in stages. Stages 1 to 5 (solution documentation, cloud flows, canvas apps, model-driven apps, process components and Copilot Studio agents) are complete, in Markdown and HTML. See [Port status](#port-status).
+> **Status: work in progress.** The port is done in stages. Stages 1 to 6 (solution documentation, cloud flows, canvas apps, model-driven apps, process components, Copilot Studio agents and Word output) are complete, in Markdown, HTML and Word. See [Port status](#port-status).
 
 ## Why a Rust port?
 
@@ -97,6 +97,21 @@ The [`examples`](examples) folder has the output for five public [PnP Power Plat
 - Copilot Studio agent: [VARify Bot](examples/varify-bot/AgentDoc%20VARify%20Bot/index-VARify-Bot.md) with connector and flow tools, topics with conditions and questions ([topics](examples/varify-bot/AgentDoc%20VARify%20Bot/topics-VARify-Bot.md), [tools](examples/varify-bot/AgentDoc%20VARify%20Bot/tools-VARify-Bot.md))
 - [Process samples](examples/process-samples/solution-ProcessSamples.md) (made for this project): a classic workflow ([workflow](examples/process-samples/WorkflowDoc%20Key%20account%20check/index-Key-account-check.md)), a desktop flow ([desktop flow](examples/process-samples/DesktopFlowDoc%20Invoice%20reader/desktopflow-Invoice-reader.md)) and a dataflow ([dataflow](examples/process-samples/DataflowDoc%20Load%20accounts/dataflow-Load-accounts.md))
 
+### Word output
+
+With `-w`, powerdocu-rs writes the same Word documents as PowerDocu, in the same folders:
+
+```
+<output>/<solution file name>/
+├── Solution - <Name>.docx              solution overview, components, diagrams, dependencies
+├── WebResources - <Name>.docx          web resources with image previews and source code
+├── FlowDoc <flow>/<flow>.docx          cloud flow
+├── AppDoc <app>/<app>.docx             canvas app, and <app> - <screen> Screen.docx per screen
+├── MDADoc, BPFDoc, WorkflowDoc, DesktopFlowDoc, DataflowDoc, AIModelDoc, AgentDoc <name>/<name>.docx
+```
+
+The documents use PowerDocu's styles, or the styles of the Word template given with `-t`. Examples are in [`examples/word`](examples/word).
+
 ### Diagrams
 
 PowerDocu uses Graphviz for its diagrams. powerdocu-rs uses the Graphviz `dot` program if it is installed, so the diagrams are the same. If Graphviz is not installed, a built-in layout makes the diagrams, so no other software is necessary. PNG files are made from the SVG files with [resvg](https://github.com/linebender/resvg).
@@ -110,7 +125,7 @@ PowerDocu uses Graphviz for its diagrams. powerdocu-rs uses the Graphviz `dot` p
 | 3 | Canvas apps (.msapp, in a solution or alone): app properties and preview flags, statistics, variables and collections with their use, data sources with table definitions, resources, controls by screen with properties, colours and default values, control icons, app logo, screen navigation diagram; canvas app links in the component graph | Done |
 | 4 | Model-driven apps (site map, tables, forms, views, roles), business process flows (stages, steps, diagram), classic workflows (XAML steps, conditions, field values, diagram), desktop flows (Robin script actions, variables, subflows, diagrams), dataflows (queries, M code, mappings, refresh), AI models; their links in the component graph | Done |
 | 5 | Copilot Studio agents: overview, instructions, knowledge sources (with Dataverse tables and glossary), tools (connectors with OpenAPI definitions, flows, prompts, MCP servers), connected agents, topics with trigger phrases, variables and actions, topic flow diagrams (cards for messages, questions, conditions, adaptive cards and more), topic data flow diagram, entities, global variables with their use, settings; agent links in the component graph | Done |
-| 6 | Word (.docx) output | Planned |
+| 6 | Word (.docx) output for all document types: solution, web resources, cloud flows, canvas apps (main document and one document per screen), model-driven apps, business process flows, classic workflows, desktop flows, dataflows, AI models, agents; Word template (`-t`, .dotx/.docm), table of contents option, SVG diagrams with PNG copies | Done |
 | 7 | Browser app (WebAssembly) | Planned |
 
 Differences from PowerDocu that are known:
@@ -124,6 +139,8 @@ Differences from PowerDocu that are known:
 - The built-in diagram layout does not put containers inside other containers (Graphviz does). Install Graphviz for the same workflow and desktop flow diagrams as PowerDocu.
 - Dataflow dates are shown in UTC in the format `MM/dd/yyyy HH:mm:ss`. As in PowerDocu, dataflows are read only when classic workflows are documented.
 - Agent topic diagrams with the built-in layout put condition branches one below the other (Graphviz puts them side by side). Card icons are shown only in Graphviz diagrams.
+- Word documents: diagrams are added as SVG with a PNG copy, so that all Word versions and LibreOffice can show them (PowerDocu adds some diagrams as SVG only). Part ids are fixed values (PowerDocu uses random numbers), so the same input gives the same document. Colour fills are written without `#`, as Word expects.
+- The desktop flow Word document has no connector, environment variable and engine version sections, because PowerDocu's parser never fills them.
 - Text in Markdown tables is escaped and padded in the same way as PowerDocu's Markdown library, but the files are not identical byte by byte.
 
 ## Build

@@ -43,8 +43,8 @@ pub const COLOUR_PROPERTIES: [&str; 17] = [
     "SelectionColor",
     "SelectionFill",
 ];
-const PROPERTIES_TO_SKIP: [&str; 2] = ["AppPreviewFlagsMap", "ControlCount"];
-const CONTROL_PROPERTIES_TO_SKIP: [&str; 3] = ["X", "Y", "ZIndex"];
+pub(crate) const PROPERTIES_TO_SKIP: [&str; 2] = ["AppPreviewFlagsMap", "ControlCount"];
+pub(crate) const CONTROL_PROPERTIES_TO_SKIP: [&str; 3] = ["X", "Y", "ZIndex"];
 const APP_LOGO_WIDTH: u32 = 250;
 
 const HEADER_APP_PROPERTIES: &str = "App Properties";
@@ -60,9 +60,9 @@ const HEADER_DATASOURCES: &str = "DataSources";
 const HEADER_RESOURCES: &str = "Resources";
 const HEADER_CONTROLS_OVERVIEW: &str = "Controls Overview";
 const HEADER_SCREEN_NAVIGATION: &str = "Screen Navigation";
-const INFO_SCREEN_NAVIGATION: &str =
+pub(crate) const INFO_SCREEN_NAVIGATION: &str =
     "The following diagram shows the navigation between the different screens.";
-const IMAGE_SCREEN_NAVIGATION: &str = "ScreenNavigation";
+pub(crate) const IMAGE_SCREEN_NAVIGATION: &str = "ScreenNavigation";
 
 /// `<base>/AppDoc <name>`: GetSafeName(@"\AppDoc " + name + @"\")
 pub fn app_folder(base: &Path, app_name: &str) -> PathBuf {
@@ -76,25 +76,25 @@ pub struct Content<'a> {
     pub folder: PathBuf,
     pub filename: String,
     pub header: String,
-    logo: Option<String>,
-    background: Option<String>,
-    statistics: Vec<(&'static str, String)>,
-    properties: Vec<&'a Expression>,
-    preview_flags: Option<&'a Expression>,
-    variables_info: String,
-    global_variables: Vec<String>,
-    context_variables: Vec<String>,
-    collections: Vec<String>,
-    data_sources: Vec<&'a DataSource>,
-    data_sources_info: String,
-    resources_info: String,
+    pub(crate) logo: Option<String>,
+    pub(crate) background: Option<String>,
+    pub(crate) statistics: Vec<(&'static str, String)>,
+    pub(crate) properties: Vec<&'a Expression>,
+    pub(crate) preview_flags: Option<&'a Expression>,
+    pub(crate) variables_info: String,
+    pub(crate) global_variables: Vec<String>,
+    pub(crate) context_variables: Vec<String>,
+    pub(crate) collections: Vec<String>,
+    pub(crate) data_sources: Vec<&'a DataSource>,
+    pub(crate) data_sources_info: String,
+    pub(crate) resources_info: String,
     /// Top-level controls, sorted by name.
-    controls: Vec<usize>,
+    pub(crate) controls: Vec<usize>,
     /// Top-level controls and all their children.
-    all_controls: Vec<usize>,
-    screens_info: String,
-    controls_info: String,
-    rendered_icons: RefCell<HashSet<String>>,
+    pub(crate) all_controls: Vec<usize>,
+    pub(crate) screens_info: String,
+    pub(crate) controls_info: String,
+    pub(crate) rendered_icons: RefCell<HashSet<String>>,
 }
 
 fn sorted(v: &[String]) -> Vec<String> {
@@ -200,33 +200,33 @@ impl<'a> Content<'a> {
         }
     }
 
-    fn kind(&self, c: usize) -> &str {
+    pub(crate) fn kind(&self, c: usize) -> &str {
         &self.app.controls[c].kind
     }
-    fn name(&self, c: usize) -> &str {
+    pub(crate) fn name(&self, c: usize) -> &str {
         &self.app.controls[c].name
     }
-    fn screen_name(&self, c: usize) -> String {
+    pub(crate) fn screen_name(&self, c: usize) -> String {
         self.app
             .screen_of(c)
             .map(|s| self.app.controls[s].name.clone())
             .unwrap_or_default()
     }
-    fn screens(&self) -> Vec<usize> {
+    pub(crate) fn screens(&self) -> Vec<usize> {
         self.controls
             .iter()
             .copied()
             .filter(|&c| self.kind(c) == "screen")
             .collect()
     }
-    fn appinfo(&self) -> Option<usize> {
+    pub(crate) fn appinfo(&self) -> Option<usize> {
         self.controls
             .iter()
             .copied()
             .find(|&c| self.kind(c) == "appinfo")
     }
     /// Controls of a screen (not the screen itself), sorted by name.
-    fn screen_controls(&self, screen: usize) -> Vec<usize> {
+    pub(crate) fn screen_controls(&self, screen: usize) -> Vec<usize> {
         let mut v: Vec<usize> = self
             .all_controls
             .iter()
@@ -240,7 +240,7 @@ impl<'a> Content<'a> {
         v.sort_by(|&a, &b| culture_cmp(self.name(a), self.name(b)));
         v
     }
-    fn sorted_rules(&self, c: usize) -> Vec<&Rule> {
+    pub(crate) fn sorted_rules(&self, c: usize) -> Vec<&Rule> {
         let mut rules: Vec<&Rule> = self.app.controls[c].rules.iter().collect();
         rules.sort_by(|a, b| {
             culture_cmp(&a.category, &b.category)
@@ -248,14 +248,14 @@ impl<'a> Content<'a> {
         });
         rules
     }
-    fn sorted_children(&self, c: usize) -> Vec<usize> {
+    pub(crate) fn sorted_children(&self, c: usize) -> Vec<usize> {
         let mut v = self.app.controls[c].children.clone();
         v.sort_by(|&a, &b| culture_cmp(self.name(a), self.name(b)));
         v
     }
 
     /// EnsureControlIconSaved: resources/<type>.png, 16 px wide.
-    fn ensure_icon(&self, kind: &str) {
+    pub(crate) fn ensure_icon(&self, kind: &str) {
         if !self.rendered_icons.borrow_mut().insert(kind.to_string()) {
             return;
         }
@@ -270,7 +270,7 @@ impl<'a> Content<'a> {
 
     /// Writes resources/applogo.png (and applogoSmall.png when the logo is wider
     /// than 250 px). Returns the image to show.
-    fn write_logo(&self) -> Option<String> {
+    pub(crate) fn write_logo(&self) -> Option<String> {
         let logo = self.logo.as_deref().filter(|l| !l.is_empty())?;
         let data = self.app.resource_stream(logo)?;
         let res = self.folder.join("resources");
@@ -328,14 +328,14 @@ impl<'a> Content<'a> {
     }
 
     /// Writes LocalFile resources to resources/<FileName>; returns the file name.
-    fn write_resource(&self, name: &str, file_name: Option<String>) -> Option<String> {
+    pub(crate) fn write_resource(&self, name: &str, file_name: Option<String>) -> Option<String> {
         let data = self.app.resource_stream(name)?;
         let file = file_name?;
         std::fs::write(self.folder.join("resources").join(&file), data).ok()?;
         Some(file)
     }
 
-    fn reference_sorted(&self, var: &str) -> Option<Vec<(usize, String)>> {
+    pub(crate) fn reference_sorted(&self, var: &str) -> Option<Vec<(usize, String)>> {
         let mut refs = self.app.references_of(var)?.clone();
         refs.sort_by(|a, b| {
             culture_cmp(self.name(a.0), self.name(b.0)).then_with(|| culture_cmp(&a.1, &b.1))
@@ -344,7 +344,7 @@ impl<'a> Content<'a> {
     }
 }
 
-fn resource_file_name(r: &crate::entities::app::Resource) -> Option<String> {
+pub(crate) fn resource_file_name(r: &crate::entities::app::Resource) -> Option<String> {
     r.properties
         .iter()
         .find(|p| p.operator == "FileName")
@@ -352,12 +352,12 @@ fn resource_file_name(r: &crate::entities::app::Resource) -> Option<String> {
         .map(|o| o.display())
 }
 
-fn first_operand(e: &Expression) -> String {
+pub(crate) fn first_operand(e: &Expression) -> String {
     e.operands.first().map(|o| o.display()).unwrap_or_default()
 }
 
 /// Colour part of an RGBA(...) script: InvariantScript[..(IndexOf(')') + 1)]
-fn colour_of(script: &str) -> Option<String> {
+pub(crate) fn colour_of(script: &str) -> Option<String> {
     let end = script.find(')').map(|i| i + 1).unwrap_or(0);
     parse_color(&script[..end])
 }

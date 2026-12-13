@@ -37,7 +37,7 @@ impl<'a> Content<'a> {
         }
     }
 
-    fn table_display_name(&self, schema: Option<&str>) -> String {
+    pub(crate) fn table_display_name(&self, schema: Option<&str>) -> String {
         let Some(s) = schema.filter(|s| !s.is_empty()) else {
             return schema.unwrap_or("").to_string();
         };
@@ -49,7 +49,7 @@ impl<'a> Content<'a> {
         }
     }
 
-    fn field_display_name(&self, field: &str) -> String {
+    pub(crate) fn field_display_name(&self, field: &str) -> String {
         if field.is_empty() {
             return field.to_string();
         }
@@ -62,15 +62,15 @@ impl<'a> Content<'a> {
     }
 }
 
-fn step_name(s: &Step) -> String {
+pub(crate) fn step_name(s: &Step) -> String {
     s.name.clone().unwrap_or_else(|| s.step_type_label())
 }
 
-fn count_all(steps: &[Step]) -> usize {
+pub(crate) fn count_all(steps: &[Step]) -> usize {
     steps.iter().map(|s| 1 + count_all(&s.child_steps)).sum()
 }
 
-fn count_conditions(steps: &[Step]) -> usize {
+pub(crate) fn count_conditions(steps: &[Step]) -> usize {
     steps
         .iter()
         .map(|s| {
@@ -92,6 +92,9 @@ pub fn write(c: &Content) -> Result<()> {
         && let Err(e) = build_graph(c.wf, &c.folder)
     {
         eprintln!("  - Warning: Could not create workflow graph: {e}");
+    }
+    if c.ctx.config.word() {
+        crate::word::classic_workflow::write(c)?;
     }
     if c.ctx.config.markdown() {
         write_markdown(c)?;
@@ -411,7 +414,7 @@ fn step_detail_rows(c: &Content, s: &Step) -> Vec<(String, String)> {
     rows
 }
 
-fn inputs_label(t: StepType) -> &'static str {
+pub(crate) fn inputs_label(t: StepType) -> &'static str {
     match t {
         StepType::Custom => "Inputs",
         StepType::SendEmail => "Email Properties",

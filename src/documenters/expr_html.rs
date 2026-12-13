@@ -209,7 +209,7 @@ impl ExprFmt {
 }
 
 /// object.ToString() of an operand as PowerDocu sorts by it.
-fn sort_key(o: &Operand) -> String {
+pub(crate) fn sort_key(o: &Operand) -> String {
     match o {
         Operand::List(_) => "System.Collections.Generic.List`1[System.Object]".into(),
         o => o.display(),

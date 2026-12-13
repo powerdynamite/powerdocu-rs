@@ -10,9 +10,11 @@ mod common;
 mod context;
 mod doc;
 mod documenters;
+mod docx;
 mod entities;
 mod generator;
 mod graph;
+mod word;
 
 use std::path::PathBuf;
 

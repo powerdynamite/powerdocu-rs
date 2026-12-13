@@ -22,12 +22,12 @@ use crate::entities::agent::{
 use crate::entities::expression::json_prettify;
 use crate::entities::table::culture_cmp;
 
-const NOT_IN_EXPORT: &str = "This setting is not available in the solution export.";
-const ORCHESTRATION_TEXT: &str =
+pub(crate) const NOT_IN_EXPORT: &str = "This setting is not available in the solution export.";
+pub(crate) const ORCHESTRATION_TEXT: &str =
     "Use generative AI to determine how best to respond to users and events.";
-const SUGGESTED_PROMPTS_TEXT: &str =
+pub(crate) const SUGGESTED_PROMPTS_TEXT: &str =
     "Suggest ways of starting conversations for Teams and Microsoft 365 channels.";
-const DATA_FLOW_TEXT: &str = "Visualization of how topics call each other via BeginDialog/ReplaceDialog, with data passed between them.";
+pub(crate) const DATA_FLOW_TEXT: &str = "Visualization of how topics call each other via BeginDialog/ReplaceDialog, with data passed between them.";
 
 pub fn agent_folder(base: &Path, name: &str) -> PathBuf {
     let safe = get_safe_name(&format!("\\AgentDoc {name}\\"));
@@ -51,6 +51,9 @@ pub fn write(ctx: &Context, agent: &Agent, base: &Path, full: bool) -> Result<()
         &content.topic_data_flow_info(),
         &content.folder,
     )?;
+    if ctx.config.word() {
+        crate::word::agent::write(&content)?;
+    }
     if ctx.config.markdown() {
         write_markdown(&content)?;
     }
@@ -71,10 +74,10 @@ pub struct Content<'a> {
     pub filename: String,
 }
 
-fn ne(s: &Option<String>) -> bool {
+pub(crate) fn ne(s: &Option<String>) -> bool {
     s.as_deref().is_some_and(|s| !s.is_empty())
 }
-fn s(o: &Option<String>) -> String {
+pub(crate) fn s(o: &Option<String>) -> String {
     o.clone().unwrap_or_default()
 }
 
@@ -201,13 +204,13 @@ impl<'a> Content<'a> {
         map
     }
 
-    fn sorted_topics(&self) -> Vec<&'a BotComponent> {
+    pub(crate) fn sorted_topics(&self) -> Vec<&'a BotComponent> {
         let mut v = self.agent.topics();
         order_by(&mut v, |t| t.name.clone());
         v
     }
 
-    fn logo_file(&self) -> Option<String> {
+    pub(crate) fn logo_file(&self) -> Option<String> {
         let b64 = self
             .agent
             .icon_base64
@@ -228,7 +231,7 @@ impl<'a> Content<'a> {
     }
 
     /// Global variables sorted with orchestrator-visible ones first.
-    fn sorted_usage(&self) -> Vec<(String, bool, Vec<VariableUsageEntry>)> {
+    pub(crate) fn sorted_usage(&self) -> Vec<(String, bool, Vec<VariableUsageEntry>)> {
         let vars = self.agent.variables();
         let visible = |k: &str| -> bool {
             vars.iter()
@@ -257,14 +260,14 @@ impl<'a> Content<'a> {
     }
 }
 
-fn access_rank(a: Access) -> u8 {
+pub(crate) fn access_rank(a: Access) -> u8 {
     match a {
         Access::Read => 0,
         Access::Write => 1,
     }
 }
 
-fn description_preview(d: &Option<String>) -> String {
+pub(crate) fn description_preview(d: &Option<String>) -> String {
     match d {
         Some(d) if d.encode_utf16().count() > 100 => {
             let u: Vec<u16> = d.encode_utf16().take(100).collect();
@@ -275,14 +278,14 @@ fn description_preview(d: &Option<String>) -> String {
     }
 }
 
-fn mime_suffix(k: &BotComponent) -> String {
+pub(crate) fn mime_suffix(k: &BotComponent) -> String {
     match &k.file_data_mime_type {
         Some(m) if !m.is_empty() => format!(" ({m})"),
         _ => String::new(),
     }
 }
 
-fn tool_filter_label(kind: &str) -> &str {
+pub(crate) fn tool_filter_label(kind: &str) -> &str {
     match kind {
         "UseSpecificTools" => "Specific Tools",
         "UseAllTools" => "All Tools",
@@ -290,7 +293,7 @@ fn tool_filter_label(kind: &str) -> &str {
     }
 }
 
-fn connector_type(n: i32) -> String {
+pub(crate) fn connector_type(n: i32) -> String {
     if n == 1 {
         "Custom".into()
     } else {
@@ -298,7 +301,7 @@ fn connector_type(n: i32) -> String {
     }
 }
 
-fn variable_scope(name: &str) -> &'static str {
+pub(crate) fn variable_scope(name: &str) -> &'static str {
     if name.starts_with("Global.") {
         "Global"
     } else if name.starts_with("System.") {
@@ -309,14 +312,14 @@ fn variable_scope(name: &str) -> &'static str {
 }
 
 /// The text between the last '(' and the last ')' of a usage context.
-fn context_key(context: &str) -> Option<&str> {
+pub(crate) fn context_key(context: &str) -> Option<&str> {
     let open = context.rfind('(')?;
     let close = context.rfind(')')?;
     (close > open).then(|| &context[open + 1..close])
 }
 
 /// GroupBy(v => v.Variable), in order of first occurrence.
-fn group_variables(vars: Vec<(String, String)>) -> Vec<(String, Vec<String>)> {
+pub(crate) fn group_variables(vars: Vec<(String, String)>) -> Vec<(String, Vec<String>)> {
     let mut out: Vec<(String, Vec<String>)> = Vec::new();
     for (v, ctx) in vars {
         match out.iter_mut().find(|(k, _)| *k == v) {
@@ -327,7 +330,7 @@ fn group_variables(vars: Vec<(String, String)>) -> Vec<(String, Vec<String>)> {
     out
 }
 
-fn topic_kind_label(t: &BotComponent) -> String {
+pub(crate) fn topic_kind_label(t: &BotComponent) -> String {
     let k = t.topic_kind();
     if k == "KnowledgeSourceConfiguration" {
         "Knowledge".into()
@@ -336,7 +339,7 @@ fn topic_kind_label(t: &BotComponent) -> String {
     }
 }
 
-fn trigger_label(trigger: &BotComponent) -> String {
+pub(crate) fn trigger_label(trigger: &BotComponent) -> String {
     let (_, _, connection) = trigger.trigger_details();
     if connection.is_empty() {
         trigger.name.clone()
@@ -345,29 +348,29 @@ fn trigger_label(trigger: &BotComponent) -> String {
     }
 }
 
-fn sorted_triggers(agent: &Agent) -> Vec<&BotComponent> {
+pub(crate) fn sorted_triggers(agent: &Agent) -> Vec<&BotComponent> {
     let mut v = agent.triggers();
     order_by(&mut v, |t| t.name.clone());
     v
 }
 
-fn sorted_agents(mut v: Vec<ConnectedAgentInfo>) -> Vec<ConnectedAgentInfo> {
+pub(crate) fn sorted_agents(mut v: Vec<ConnectedAgentInfo>) -> Vec<ConnectedAgentInfo> {
     order_by(&mut v, |a| a.name.clone());
     v
 }
 
-fn sorted_prompts(agent: &Agent) -> Vec<(String, String)> {
+pub(crate) fn sorted_prompts(agent: &Agent) -> Vec<(String, String)> {
     let mut v = agent.suggested_prompts();
     order_by(&mut v, |p| p.0.clone());
     v
 }
 
-fn by_name(mut v: Vec<&BotComponent>) -> Vec<&BotComponent> {
+pub(crate) fn by_name(mut v: Vec<&BotComponent>) -> Vec<&BotComponent> {
     order_by(&mut v, |k| k.name.clone());
     v
 }
 
-fn response_model_text(agent: &Agent) -> String {
+pub(crate) fn response_model_text(agent: &Agent) -> String {
     let mut text = agent.response_model_display_name();
     let hint = agent.model_name_hint();
     if !hint.is_empty() {
@@ -376,7 +379,7 @@ fn response_model_text(agent: &Agent) -> String {
     text
 }
 
-fn settings_rows(agent: &Agent) -> Vec<(&'static str, String)> {
+pub(crate) fn settings_rows(agent: &Agent) -> Vec<(&'static str, String)> {
     let yn = |b: bool| if b { "Yes" } else { "No" }.to_string();
     let en = |b: bool| if b { "Enabled" } else { "Disabled" }.to_string();
     let mut rows = vec![
@@ -413,11 +416,11 @@ fn settings_rows(agent: &Agent) -> Vec<(&'static str, String)> {
 }
 
 /// JToken.Parse(json).ToString(Indented), or the text as it is.
-fn pretty_json(json: &str) -> String {
+pub(crate) fn pretty_json(json: &str) -> String {
     json_prettify(json)
 }
 
-fn connector_icon_file(name: &Option<String>) -> String {
+pub(crate) fn connector_icon_file(name: &Option<String>) -> String {
     format!(
         "connector-{}.png",
         name.as_deref().unwrap_or("icon").replace(' ', "-")
@@ -955,7 +958,7 @@ fn c_(s: &str) -> doc::Cell {
     c(s)
 }
 
-fn bindings_keys(call: &TopicCallInfo, sep: &str) -> String {
+pub(crate) fn bindings_keys(call: &TopicCallInfo, sep: &str) -> String {
     call.input_bindings
         .iter()
         .map(|(k, _)| k.as_str())
@@ -1138,7 +1141,7 @@ fn md_topic_details(c: &Content, d: &mut Doc, topic: &BotComponent) {
     }
 }
 
-fn node_details(node: &TopicActionNode, sep: &str) -> String {
+pub(crate) fn node_details(node: &TopicActionNode, sep: &str) -> String {
     node.properties
         .iter()
         .map(|(k, v)| format!("{k}: {v}"))
@@ -1343,11 +1346,11 @@ fn md_tools(c: &Content, d: &mut Doc, tools: &[AgentToolInfo]) -> Result<()> {
     Ok(())
 }
 
-fn on_off(b: bool) -> &'static str {
+pub(crate) fn on_off(b: bool) -> &'static str {
     if b { "On" } else { "Off" }
 }
 
-fn input_rows(tool: &AgentToolInfo) -> Vec<Vec<String>> {
+pub(crate) fn input_rows(tool: &AgentToolInfo) -> Vec<Vec<String>> {
     tool.inputs
         .iter()
         .map(|i| {
@@ -1361,14 +1364,14 @@ fn input_rows(tool: &AgentToolInfo) -> Vec<Vec<String>> {
         .collect()
 }
 
-fn output_rows(tool: &AgentToolInfo) -> Vec<Vec<String>> {
+pub(crate) fn output_rows(tool: &AgentToolInfo) -> Vec<Vec<String>> {
     tool.outputs
         .iter()
         .map(|o| vec![s(&o.name), s(&o.data_type), s(&o.description)])
         .collect()
 }
 
-fn completion_rows(tool: &AgentToolInfo) -> Vec<Vec<String>> {
+pub(crate) fn completion_rows(tool: &AgentToolInfo) -> Vec<Vec<String>> {
     let mut rows = Vec::new();
     if ne(&tool.response_activity) {
         rows.push(vec![

@@ -132,7 +132,7 @@ impl<'a> Content<'a> {
         (view_id.to_string(), String::new(), String::new())
     }
 
-    fn sorted_views(&self) -> Vec<(String, (String, String, String))> {
+    pub(crate) fn sorted_views(&self) -> Vec<(String, (String, String, String))> {
         let mut v: Vec<(String, (String, String, String))> = self
             .m
             .views()
@@ -169,7 +169,7 @@ impl<'a> Content<'a> {
         }
     }
 
-    fn canvas_app_for_page(&self, page: &AppElement) -> Option<String> {
+    pub(crate) fn canvas_app_for_page(&self, page: &AppElement) -> Option<String> {
         let d = self.custom_page_display_name(page);
         self.ctx
             .apps
@@ -410,6 +410,9 @@ pub fn write(c: &Content) -> Result<()> {
         && let Some(svg) = site_map_svg(sm)
     {
         std::fs::write(c.folder.join(c.sitemap_file()), svg)?;
+    }
+    if c.ctx.config.word() {
+        crate::word::mda::write(c)?;
     }
     if c.ctx.config.markdown() {
         write_markdown(c)?;

@@ -452,6 +452,8 @@ pub struct TableDefinitionInfo {
     pub primary_id_attribute: Option<String>,
     pub primary_name_attribute: Option<String>,
     pub ownership_type: Option<String>,
+    /// (Name, PrivilegeType)
+    pub privileges: Vec<(String, String)>,
 }
 
 fn map_ownership(o: Option<String>) -> Option<String> {
@@ -481,6 +483,43 @@ impl TableDefinitionInfo {
             info.primary_id_attribute = s("PrimaryIdAttribute");
             info.primary_name_attribute = s("PrimaryNameAttribute");
             info.ownership_type = map_ownership(s("OwnershipType"));
+            if let Some(pe) = em.child("Privileges") {
+                for op in &pe.operands {
+                    match op {
+                        Operand::List(items) => {
+                            for item in items {
+                                if let Operand::List(inner) = item {
+                                    let (mut name, mut ty) = (None, None);
+                                    for x in inner {
+                                        if let Operand::Expr(x) = x {
+                                            if x.operator == "Name" && !x.operands.is_empty() {
+                                                name = x.operands.first().map(Operand::display);
+                                            }
+                                            if x.operator == "PrivilegeType"
+                                                && !x.operands.is_empty()
+                                            {
+                                                ty = x.operands.first().map(Operand::display);
+                                            }
+                                        }
+                                    }
+                                    if let Some(n) = name {
+                                        info.privileges.push((n, ty.unwrap_or_default()));
+                                    }
+                                }
+                            }
+                        }
+                        Operand::Expr(x) => {
+                            if let Some(n) = x.child_str("Name") {
+                                info.privileges.push((
+                                    n.to_string(),
+                                    x.child_str("PrivilegeType").unwrap_or("").to_string(),
+                                ));
+                            }
+                        }
+                        _ => {}
+                    }
+                }
+            }
             info.display_name = em
                 .child("DisplayCollectionName")
                 .and_then(|d| d.child("LocalizedLabels"))
@@ -544,6 +583,19 @@ impl TableDefinitionInfo {
             info.primary_id_attribute = st(&em, "PrimaryIdAttribute");
             info.primary_name_attribute = st(&em, "PrimaryNameAttribute");
             info.ownership_type = map_ownership(st(&em, "OwnershipType"));
+            if let Some(a) = em.get("Privileges").and_then(Value::as_array) {
+                for p in a {
+                    let val = |k: &str| match p.get(k) {
+                        Some(Value::String(s)) => Some(s.clone()),
+                        Some(Value::Null) | None => None,
+                        Some(o) => Some(o.to_string()),
+                    };
+                    if let Some(n) = val("Name") {
+                        info.privileges
+                            .push((n, val("PrivilegeType").unwrap_or_default()));
+                    }
+                }
+            }
             info.display_name = em
                 .get("DisplayCollectionName")
                 .and_then(|d| d.get("LocalizedLabels"))
