@@ -31,3 +31,22 @@ Copy the files of `web/dist` to any static web host (for example a folder such
 as `/powerdocu` on a web site). The server must send `.wasm` files with the
 type `application/wasm`. Compression (gzip or Brotli) makes the 9 MB `.wasm`
 file approximately 3 MB.
+
+## Host on powerdocu.kaizenai.systems (GitHub Pages)
+
+The workflow `.github/workflows/pages.yml` builds and deploys the app. It does
+nothing until you switch it on:
+
+1. Make the repository public (GitHub Pages for private repositories needs a
+   paid plan).
+2. Settings > Pages > Build and deployment > Source: **GitHub Actions**.
+3. Settings > Pages > Custom domain: `powerdocu.kaizenai.systems`. Save.
+4. At the DNS provider of kaizenai.systems, add a record:
+   `CNAME  powerdocu  ->  powerdynamite.github.io`
+5. Settings > Secrets and variables > Actions > Variables: add
+   `PAGES_ENABLED` with the value `true`.
+6. Actions > Pages > Run workflow (or push to main).
+7. When the DNS check is green in Settings > Pages, select **Enforce HTTPS**.
+
+Optional: verify the domain for your account (GitHub profile > Settings >
+Pages > Add a domain) so that no other account can use it.
